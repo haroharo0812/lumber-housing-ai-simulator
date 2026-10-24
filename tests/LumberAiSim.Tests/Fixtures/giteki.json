@@ -1,0 +1,9 @@
+{
+  "giteki": {
+    "giteki_result": {"totalCount": "2", "lastUpdateDate": "2026-10-20"},
+    "giteki_data": [
+      {"no": "1", "techCode": "RA", "number": "001-A12345", "date": "2026-09-30", "name": "株式会社ソラコム", "radioEquipmentCode": "第2条第11号の19に規定する特定無線設備", "elecPower": "0.2W", "typeName": "SORACOM GPS マルチユニット", "note": ""},
+      {"no": "2", "techCode": "RA", "number": "001-A12346", "date": "2026-10-01", "name": "株式会社ソラコム", "radioEquipmentCode": "第2条第19号の3に規定する特定無線設備", "elecPower": "0.01W", "typeName": "LTE-M Button Plus", "note": ""}
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+[
+  {"_id": "1", "id": "elyza/ELYZA-japanese-Llama-2-7b", "likes": 120, "downloads": 250000, "pipeline_tag": "text-generation", "library_name": "transformers", "lastModified": "2026-09-01T00:00:00.000Z"},
+  {"_id": "2", "id": "sbintuitions/sarashina2-7b", "likes": 50, "downloads": 9000, "pipeline_tag": "text-generation", "createdAt": "2026-10-10T00:00:00.000Z"}
+]

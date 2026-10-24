@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2022" height="636" viewBox="0 0 2022 636" font-family="'Yu Gothic UI','Meiryo UI','Segoe UI',sans-serif">
+<title>見本: 住宅営業 RAG + 見積 AI + 現場 IoT</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7b8794"/></marker></defs>
+<rect x="0" y="0" width="2022" height="636" rx="0" fill="#ffffff"/>
+<text x="24" y="44" font-size="18" fill="#1f2933" text-anchor="start" font-weight="bold">見本: 住宅営業 RAG + 見積 AI + 現場 IoT</text>
+<text x="24" y="65.5" font-size="11.5" fill="#52606d" text-anchor="start">Azure ・ LLM 標準 ・ パターン 3 ・ 月額 &#165;5,951,965 ・ 初期 &#165;174,660,000 (導入工程を含む) ・ 1 USD = 150 JPY</text>
+<rect x="826.6" y="84" width="176.4" height="64" rx="8" fill="#fbfbfe" stroke="#8e7cc3" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="834.6" y="90" width="102" height="16" rx="4" fill="#efeafb"/>
+<text x="840.6" y="100.5" font-size="10" fill="#5b3fa0">統制・セキュリティ</text>
+<text x="834.6" y="122" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold">Microsoft Entra ID …</text>
+<text x="834.6" y="137.5" font-size="9.5" fill="#52606d" text-anchor="start">Azure AI Content Safet…</text>
+<rect x="1019" y="84" width="176.4" height="64" rx="8" fill="#fbfbfe" stroke="#8e7cc3" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="1027" y="90" width="32" height="16" rx="4" fill="#efeafb"/>
+<text x="1033" y="100.5" font-size="10" fill="#5b3fa0">運用</text>
+<text x="1027" y="122" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold">Azure Monitor …</text>
+<text x="1027" y="137.5" font-size="9.5" fill="#52606d" text-anchor="start">Azure Monitor / Log Analytic…</text>
+<rect x="18" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="26" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">利用者</text>
+<rect x="24" y="188" width="196" height="114" rx="8" fill="#eef2fb" stroke="#2f4f9a" stroke-width="1.4"/>
+<rect x="32" y="194" width="42" height="16" rx="4" fill="#ffffff"/>
+<text x="38" y="204.5" font-size="10" fill="#2f4f9a">利用者</text>
+<text x="212" y="204.5" font-size="9.5" fill="#2f4f9a" text-anchor="end">社内</text>
+<text x="32" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Microsoft Teams / Web</text>
+<text x="32" y="244.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">アプリ (App Service)</text>
+<rect x="32" y="250" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="38" y="263.5" font-size="10" fill="#1e5aa8">Azure App Service P1v3 (Linux)</text>
+<rect x="32" y="272" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="38" y="285.5" font-size="10" fill="#8a4b00">月額 &#165;33,583</text>
+<rect x="24" y="316" width="196" height="114" rx="8" fill="#eef2fb" stroke="#2f4f9a" stroke-width="1.4"/>
+<rect x="32" y="322" width="42" height="16" rx="4" fill="#ffffff"/>
+<text x="38" y="332.5" font-size="10" fill="#2f4f9a">利用者</text>
+<text x="212" y="332.5" font-size="9.5" fill="#2f4f9a" text-anchor="end">社内</text>
+<text x="32" y="356.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Web サイト / LINE</text>
+<text x="32" y="372.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">公式アカウント</text>
+<rect x="32" y="378" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="38" y="391.5" font-size="10" fill="#1e5aa8">LINE 公式アカウン…</text>
+<rect x="32" y="400" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="38" y="413.5" font-size="10" fill="#8a4b00">月額 &#165;15,000</text>
+<line x1="223" y1="222" x2="273" y2="222" stroke="#7b8794" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="272" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="280" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">端末・現場</text>
+<rect x="278" y="188" width="196" height="114" rx="8" fill="#eef7ec" stroke="#2e6b2e" stroke-width="1.4"/>
+<rect x="286" y="194" width="32" height="16" rx="4" fill="#ffffff"/>
+<text x="292" y="204.5" font-size="10" fill="#2e6b2e">端末</text>
+<text x="466" y="204.5" font-size="9.5" fill="#2e6b2e" text-anchor="end">現場</text>
+<text x="286" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">ラインカメラ (GigE/産業用)</text>
+<text x="286" y="244.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">+ 照明 ほか 1</text>
+<rect x="286" y="250" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="292" y="263.5" font-size="10" fill="#1e5aa8">現場・倉庫のネットワークカメ…</text>
+<rect x="286" y="272" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="292" y="285.5" font-size="10" fill="#1e5aa8">エッジ AI 計算機 (NVIDIA Jetso…</text>
+<line x1="477" y1="222" x2="527" y2="222" stroke="#7b8794" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="526" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="534" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">IoT・接続</text>
+<rect x="532" y="188" width="196" height="142" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="540" y="194" width="32" height="16" rx="4" fill="#ffffff"/>
+<text x="546" y="204.5" font-size="10" fill="#0f5a9c">回線</text>
+<text x="720" y="204.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="540" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure IoT Edge ほか 1</text>
+<rect x="540" y="234" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="546" y="247.5" font-size="10" fill="#1e5aa8">Azure IoT Edge ランタイ…</text>
+<rect x="540" y="256" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="546" y="269.5" font-size="10" fill="#1e5aa8">Azure IoT Hub Devic…</text>
+<rect x="540" y="278" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="546" y="291.5" font-size="10" fill="#1e5aa8">Azure IoT Hub S1 (1 ユニット …</text>
+<rect x="540" y="300" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="546" y="313.5" font-size="10" fill="#8a4b00">月額 &#165;3,980</text>
+<line x1="731" y1="222" x2="781" y2="222" stroke="#7b8794" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="780" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="788" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">ネットワーク(IaaS連携)</text>
+<rect x="786" y="188" width="196" height="136" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="794" y="194" width="96" height="16" rx="4" fill="#ffffff"/>
+<text x="800" y="204.5" font-size="10" fill="#0f5a9c">接続 (IaaS 連携)</text>
+<text x="974" y="204.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="794" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure ExpressRoute / VPN</text>
+<text x="794" y="244.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Gateway ほか 1</text>
+<rect x="794" y="250" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="800" y="263.5" font-size="10" fill="#1e5aa8">Azure ExpressRoute 100 Mbp…</text>
+<rect x="794" y="272" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="800" y="285.5" font-size="10" fill="#1e5aa8">Azure Private Link (プライベー…</text>
+<rect x="794" y="294" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="800" y="307.5" font-size="10" fill="#8a4b00">月額 &#165;18,055</text>
+<rect x="786" y="338" width="196" height="114" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="794" y="344" width="96" height="16" rx="4" fill="#ffffff"/>
+<text x="800" y="354.5" font-size="10" fill="#0f5a9c">接続 (IaaS 連携)</text>
+<text x="974" y="354.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="794" y="378.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure ExpressRoute / VPN</text>
+<text x="794" y="394.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Gateway</text>
+<rect x="794" y="400" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="800" y="413.5" font-size="10" fill="#1e5aa8">Azure ExpressRoute 100 Mbp…</text>
+<rect x="794" y="422" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="800" y="435.5" font-size="10" fill="#8a4b00">月額 &#165;15,755</text>
+<line x1="985" y1="222" x2="1035" y2="222" stroke="#7b8794" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1034" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="1042" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">取込・連携</text>
+<rect x="1040" y="188" width="196" height="136" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1048" y="194" width="62" height="16" rx="4" fill="#ffffff"/>
+<text x="1054" y="204.5" font-size="10" fill="#0f5a9c">取込・連携</text>
+<text x="1228" y="204.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1048" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure AI Document</text>
+<text x="1048" y="244.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Intelligence ほか 1</text>
+<rect x="1048" y="250" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1054" y="263.5" font-size="10" fill="#1e5aa8">Azure AI Document Intelligenc…</text>
+<rect x="1048" y="272" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1054" y="285.5" font-size="10" fill="#1e5aa8">Azure Functions / Logic App…</text>
+<rect x="1048" y="294" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1054" y="307.5" font-size="10" fill="#8a4b00">月額 &#165;39,510</text>
+<rect x="1040" y="338" width="196" height="114" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1048" y="344" width="62" height="16" rx="4" fill="#ffffff"/>
+<text x="1054" y="354.5" font-size="10" fill="#0f5a9c">取込・連携</text>
+<text x="1228" y="354.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1048" y="378.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure Data Factory / Logic</text>
+<text x="1048" y="394.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Apps</text>
+<rect x="1048" y="400" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1054" y="413.5" font-size="10" fill="#1e5aa8">Azure Functions / Logic App…</text>
+<rect x="1048" y="422" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1054" y="435.5" font-size="10" fill="#8a4b00">月額 &#165;8,000</text>
+<line x1="1239" y1="222" x2="1289" y2="222" stroke="#7b8794" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1288" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="1296" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">データ基盤</text>
+<rect x="1294" y="188" width="196" height="98" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1302" y="194" width="62" height="16" rx="4" fill="#ffffff"/>
+<text x="1308" y="204.5" font-size="10" fill="#0f5a9c">データ基盤</text>
+<text x="1482" y="204.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1302" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure Blob Storage</text>
+<rect x="1302" y="234" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1308" y="247.5" font-size="10" fill="#1e5aa8">Azure Blob Storag…</text>
+<rect x="1302" y="256" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1308" y="269.5" font-size="10" fill="#8a4b00">月額 &#165;3,379</text>
+<rect x="1294" y="300" width="196" height="98" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1302" y="306" width="62" height="16" rx="4" fill="#ffffff"/>
+<text x="1308" y="316.5" font-size="10" fill="#0f5a9c">データ基盤</text>
+<text x="1482" y="316.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1302" y="340.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure Cosmos DB ほか 1</text>
+<rect x="1302" y="346" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1308" y="359.5" font-size="10" fill="#1e5aa8">Azure SQL Database (Genera…</text>
+<rect x="1302" y="368" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1308" y="381.5" font-size="10" fill="#8a4b00">月額 &#165;158,260</text>
+<rect x="1294" y="412" width="196" height="120" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1302" y="418" width="62" height="16" rx="4" fill="#ffffff"/>
+<text x="1308" y="428.5" font-size="10" fill="#0f5a9c">データ基盤</text>
+<text x="1482" y="428.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1302" y="452.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure Blob Storage ほか 1</text>
+<rect x="1302" y="458" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1308" y="471.5" font-size="10" fill="#1e5aa8">Azure Blob Storag…</text>
+<rect x="1302" y="480" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1308" y="493.5" font-size="10" fill="#1e5aa8">Microsoft Fabric 容量 F…</text>
+<rect x="1302" y="502" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1308" y="515.5" font-size="10" fill="#8a4b00">月額 &#165;196,599</text>
+<line x1="1493" y1="222" x2="1543" y2="222" stroke="#7b8794" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1542" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="1550" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">AI</text>
+<rect x="1548" y="188" width="196" height="136" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1556" y="194" width="23" height="16" rx="4" fill="#ffffff"/>
+<text x="1562" y="204.5" font-size="10" fill="#0f5a9c">AI</text>
+<text x="1736" y="204.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1556" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Foundry Agent Service ほか</text>
+<text x="1556" y="244.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">2</text>
+<rect x="1556" y="250" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1562" y="263.5" font-size="10" fill="#1e5aa8">Azure OpenAI GPT-5.4 入…</text>
+<rect x="1556" y="272" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1562" y="285.5" font-size="10" fill="#1e5aa8">Azure AI Search Standard S1</text>
+<rect x="1556" y="294" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1562" y="307.5" font-size="10" fill="#8a4b00">月額 &#165;251,015</text>
+<rect x="1548" y="338" width="196" height="114" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1556" y="344" width="23" height="16" rx="4" fill="#ffffff"/>
+<text x="1562" y="354.5" font-size="10" fill="#0f5a9c">AI</text>
+<text x="1736" y="354.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1556" y="378.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure Machine Learning</text>
+<text x="1556" y="394.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">(AutoML 画像分類/物体検出</text>
+<rect x="1556" y="400" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1562" y="413.5" font-size="10" fill="#1e5aa8">Azure Machine Learnin…</text>
+<rect x="1556" y="422" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1562" y="435.5" font-size="10" fill="#8a4b00">月額 &#165;32,850</text>
+<line x1="1747" y1="222" x2="1797" y2="222" stroke="#7b8794" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1796" y="156" width="208" height="398" rx="10" fill="#f7f8fa"/>
+<text x="1804" y="171.5" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="bold">アプリ・体験</text>
+<rect x="1802" y="188" width="196" height="98" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1810" y="194" width="42" height="16" rx="4" fill="#ffffff"/>
+<text x="1816" y="204.5" font-size="10" fill="#0f5a9c">アプリ</text>
+<text x="1990" y="204.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1810" y="228.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure API Management</text>
+<rect x="1810" y="234" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1816" y="247.5" font-size="10" fill="#1e5aa8">Azure API Management (Basi…</text>
+<rect x="1810" y="256" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1816" y="269.5" font-size="10" fill="#8a4b00">月額 &#165;24,000</text>
+<rect x="1802" y="300" width="196" height="158" rx="8" fill="#e8f3fc" stroke="#0f5a9c" stroke-width="1.4"/>
+<rect x="1810" y="306" width="42" height="16" rx="4" fill="#ffffff"/>
+<text x="1816" y="316.5" font-size="10" fill="#0f5a9c">アプリ</text>
+<text x="1990" y="316.5" font-size="9.5" fill="#0f5a9c" text-anchor="end">Azure</text>
+<text x="1810" y="340.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">Azure API Management ほか</text>
+<text x="1810" y="356.5" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">2</text>
+<rect x="1810" y="362" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1816" y="375.5" font-size="10" fill="#1e5aa8">Azure API Management (Basi…</text>
+<rect x="1810" y="384" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1816" y="397.5" font-size="10" fill="#1e5aa8">Azure Functions / Logic App…</text>
+<rect x="1810" y="406" width="180" height="19" rx="4" fill="#e6edf7"/>
+<text x="1816" y="419.5" font-size="10" fill="#1e5aa8">LINE 公式アカウン…</text>
+<rect x="1810" y="428" width="180" height="19" rx="4" fill="#fff1dc"/>
+<text x="1816" y="441.5" font-size="10" fill="#8a4b00">月額 &#165;47,000</text>
+<line x1="914.8" y1="148" x2="1646" y2="154" stroke="#8e7cc3" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="1107.2" y1="148" x2="1646" y2="154" stroke="#8e7cc3" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="24" y="618" font-size="10" fill="#52606d" text-anchor="start">青の札 = 部品 (費用計算に入っているもの)　橙の札 = その箱の月額　緑の札 = セキュリティ対策　破線 = 統制・運用 (経路の外)　箱の色 = 区域 (社内・現場・住宅・クラウド・オンプレ)</text>
+</svg>

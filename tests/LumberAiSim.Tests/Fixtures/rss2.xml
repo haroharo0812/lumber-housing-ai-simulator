@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Azure updates</title>
+    <link>https://example.com/</link>
+    <item>
+      <title>Azure IoT Hub: new message routing feature is generally available</title>
+      <link>https://example.com/iot-hub-routing</link>
+      <guid isPermaLink="false">guid-1</guid>
+      <pubDate>Tue, 20 Oct 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[<p>Route <b>telemetry</b> to Event Hubs.</p>]]></description>
+      <category>IoT</category>
+    </item>
+    <item>
+      <title>Azure Storage: price change for archive tier</title>
+      <link>https://example.com/storage</link>
+      <pubDate>Mon, 19 Oct 2026 09:00:00 PDT</pubDate>
+      <description>Archive tier pricing updated.</description>
+    </item>
+    <item>
+      <title>Azure OpenAI: GPT-5.4 available in Japan East</title>
+      <link>https://example.com/openai</link>
+      <guid>guid-3</guid>
+      <pubDate>2026年10月18日</pubDate>
+      <description>New model.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,30 @@
+{
+  "_note": "調査結果 (usecases-arch) のユースケース id → 構築パターン id。build_definitions.py が patternRefs に入れる",
+  "patternRefs": {
+    "uc-knowledge-rag": ["pat-knowledge-rag", "pat-local-llm"],
+    "uc-sales-chat": ["pat-sales-chat"],
+    "uc-contact-center": ["pat-contact-center"],
+    "uc-estimate-ai": ["pat-estimate-ai"],
+    "uc-plan-generation": ["pat-plan-generation"],
+    "uc-permit-docs": ["pat-permit-docs"],
+    "uc-invoice-contract-ocr": ["pat-invoice-ocr"],
+    "uc-demand-forecast": ["pat-demand-forecast"],
+    "uc-procurement-pricing": ["pat-demand-forecast"],
+    "uc-lumber-grading": ["pat-lumber-grading"],
+    "uc-kiln-iot": ["pat-factory-iot"],
+    "uc-precut-pdm": ["pat-factory-iot"],
+    "uc-logistics": ["pat-logistics"],
+    "uc-site-safety": ["pat-site-safety"],
+    "uc-site-progress": ["pat-site-progress"],
+    "uc-home-iot": ["pat-home-iot"],
+    "uc-inspection-planning": ["pat-logistics"],
+    "uc-forest-sensing": ["pat-forest-sensing"],
+    "uc-carbon-trace": ["pat-forest-sensing"],
+    "uc-backoffice-copilot": ["pat-backoffice-copilot"],
+    "uc-hr-recruit": ["pat-backoffice-copilot"],
+    "uc-legal-review": ["pat-legal-review"],
+    "uc-prefab-robotics": ["pat-prefab-robotics"],
+    "uc-bim-cad-ai": ["pat-bim-cad"],
+    "uc-site-agent": ["pat-site-progress"]
+  }
+}

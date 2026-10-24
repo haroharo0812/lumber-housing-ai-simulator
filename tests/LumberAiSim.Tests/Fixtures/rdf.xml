@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel rdf:about="https://www.soumu.go.jp/news.rdf"><title>総務省 新着</title><link>https://www.soumu.go.jp/</link></channel>
+  <item rdf:about="https://www.soumu.go.jp/menu_news/s-news/01.html">
+    <title>IoT 機器のセキュリティに関する報告書の公表</title>
+    <link>https://www.soumu.go.jp/menu_news/s-news/01.html</link>
+    <dc:date>2026-10-22T10:00:00+09:00</dc:date>
+    <description>報告書を公表しました。</description>
+  </item>
+</rdf:RDF>

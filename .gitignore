@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+publish/
+*.user
+.vs/
+TestResults/
+research/cache/
+research/__pycache__/

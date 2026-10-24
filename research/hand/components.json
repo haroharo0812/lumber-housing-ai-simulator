@@ -1,0 +1,2625 @@
+{
+ "_note": "構築例の部品表。単価は 2026-10-24 時点の公表価格 (Azure 小売価格 API の japaneast・JPY、AWS Price List の ap-northeast-1・USD)。priceKey があるものは ⑦ でダウンロードした価格表の最新値に置き換わる。basis に『概算』とあるものは公表の単価表から直接取れない (実行回数・容量に依存する) ため目安を置いた。",
+ "facts": [
+  {
+   "id": "f-api-az-gpt54-in",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27Foundry%20Models%27%20and%20armRegionName%20eq%20%27japaneast%27",
+   "anchor": "5.4 inp Gl 1M Tokens",
+   "ja": "Azure OpenAI GPT-5.4 入力 100 万トークン (Japan East・グローバル配置) のメーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-gpt54-out",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27Foundry%20Models%27%20and%20armRegionName%20eq%20%27japaneast%27",
+   "anchor": "5.4 opt Gl 1M Tokens",
+   "ja": "GPT-5.4 出力 100 万トークンのメーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-gpt54mini",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27Foundry%20Models%27%20and%20armRegionName%20eq%20%27japaneast%27",
+   "anchor": "5.4 mini Inp Gl 1M Tokens",
+   "ja": "GPT-5.4 mini 入力のメーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-gpt6",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27Foundry%20Models%27%20and%20armRegionName%20eq%20%27japaneast%27",
+   "anchor": "6-astra LongCo Inp Std Gl 1M Tokens",
+   "ja": "GPT-6 astra (長文脈・標準) 入力のメーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-embed",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27Foundry%20Models%27%20and%20armRegionName%20eq%20%27japaneast%27",
+   "anchor": "text embedding 3 large DZ Tokens",
+   "ja": "text-embedding-3-large (Data Zone) のメーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-search",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=armRegionName%20eq%20%27japaneast%27%20and%20contains(productName,%20%27Search%27)",
+   "anchor": "Standard S1 Unit",
+   "ja": "Azure AI Search Standard S1 の時間単価メーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-docint",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27Foundry%20Tools%27%20and%20armRegionName%20eq%20%27japaneast%27",
+   "anchor": "S0 Pre-built Pages",
+   "ja": "Azure Document Intelligence S0 事前構築モデルのページ単価メーター (1K ページ)",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-iothub",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27IoT%20Hub%27%20and%20armRegionName%20eq%20%27japaneast%27",
+   "anchor": "S1 Unit",
+   "ja": "IoT Hub S1 ユニットの月額メーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-eventhubs",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=armRegionName%20eq%20%27japaneast%27%20and%20(serviceName%20eq%20%27Event%20Hubs%27%20or%20serviceName%20eq%20%27Microsoft%20Fabric%27%20or%20(serviceName%20eq%20%27Storage%27%20and%20contains(skuName,%20%27Hot%20LRS%27)))",
+   "anchor": "Standard Throughput Unit",
+   "ja": "Event Hubs Standard スループット ユニットの時間単価メーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-fabric",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=armRegionName%20eq%20%27japaneast%27%20and%20(serviceName%20eq%20%27Event%20Hubs%27%20or%20serviceName%20eq%20%27Microsoft%20Fabric%27%20or%20(serviceName%20eq%20%27Storage%27%20and%20contains(skuName,%20%27Hot%20LRS%27)))",
+   "anchor": "Fabric Capacity",
+   "ja": "Microsoft Fabric 容量 (CU 時間) のメーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-blob",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=armRegionName%20eq%20%27japaneast%27%20and%20(serviceName%20eq%20%27Event%20Hubs%27%20or%20serviceName%20eq%20%27Microsoft%20Fabric%27%20or%20(serviceName%20eq%20%27Storage%27%20and%20contains(skuName,%20%27Hot%20LRS%27)))",
+   "anchor": "Hot LRS Data Stored",
+   "ja": "Blob (ホット・LRS) 保存容量のメーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-er",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=(serviceName%20eq%20%27ExpressRoute%27%20and%20(armRegionName%20eq%20%27japaneast%27%20or%20location%20eq%20%27Zone%202%27))%20or%20(serviceName%20eq%20%27VPN%20Gateway%27%20and%20armRegionName%20eq%20%27japaneast%27)",
+   "anchor": "Standard Metered Data 100 Mbps Circuit",
+   "ja": "ExpressRoute 100 Mbps 従量 (Standard) 回線の月額メーター (Zone 2 = 日本)",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-vpn",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=(serviceName%20eq%20%27ExpressRoute%27%20and%20(armRegionName%20eq%20%27japaneast%27%20or%20location%20eq%20%27Zone%202%27))%20or%20(serviceName%20eq%20%27VPN%20Gateway%27%20and%20armRegionName%20eq%20%27japaneast%27)",
+   "anchor": "VpnGw1",
+   "ja": "VPN Gateway VpnGw1 の時間単価メーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-az-gpu",
+   "url": "https://prices.azure.com/api/retail/prices?api-version=2023-01-01-preview&currencyCode=JPY&$filter=serviceName%20eq%20%27Virtual%20Machines%27%20and%20armRegionName%20eq%20%27japaneast%27%20and%20priceType%20eq%20%27Consumption%27%20and%20(contains(armSkuName,%20%27NC%27)%20or%20contains(armSkuName,%20%27ND%27))",
+   "anchor": "NC24ads_A100_v4",
+   "ja": "A100 80GB 1 基の GPU VM (NC24ads A100 v4) の時間単価メーター",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-nova",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/ap-northeast-1/index.json",
+   "anchor": "APN1-Nova2.0Lite-input-tokens",
+   "ja": "Amazon Nova 2.0 Lite 入力トークン (東京) の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-gptoss",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/ap-northeast-1/index.json",
+   "anchor": "APN1-gpt-oss-120b-input-tokens",
+   "ja": "gpt-oss-120b 入力トークン (東京) の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-bda",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/ap-northeast-1/index.json",
+   "anchor": "APN1-DataAutomation-Standard-PagesProcessed",
+   "ja": "Bedrock Data Automation 文書 (標準) のページ単価の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-iot",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSIoT/current/ap-northeast-1/index.json",
+   "anchor": "per million messages - first 1 billion messages/month",
+   "ja": "AWS IoT Core メッセージ単価 (東京、最初の 10 億通)",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-iot-conn",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSIoT/current/ap-northeast-1/index.json",
+   "anchor": "per million minutes of connection",
+   "ja": "AWS IoT Core 接続分単価 (東京)",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-sitewise",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSIoTSiteWise/current/ap-northeast-1/index.json",
+   "anchor": "APN1-AWSIoTSiteWise-Messaging",
+   "ja": "AWS IoT SiteWise メッセージ単価 (東京) の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-q",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonQ/current/index.json",
+   "anchor": "APN1-Amazon-Q-Business-Pro-Month",
+   "ja": "Amazon Q Business Pro (東京) のユーザー月額の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-kendra",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonKendra/current/ap-northeast-1/index.json",
+   "anchor": "APN1-Kendra-Enterprise-Edition",
+   "ja": "Amazon Kendra エンタープライズ版 (東京) の時間単価の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-dx",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDirectConnect/current/ap-northeast-1/index.json",
+   "anchor": "APN1-EqTY2-PortUsage:1G",
+   "ja": "Direct Connect 1G 専用接続 (東京 Equinix TY2) のポート時間単価の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-dx-hosted",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDirectConnect/current/ap-northeast-1/index.json",
+   "anchor": "APN1-EqTY2-HCPortUsage:100M",
+   "ja": "Direct Connect ホスト接続 100 Mbps (東京) のポート時間単価の usagetype",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-vpn",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-1/index.json",
+   "anchor": "per VPN Connection-Hour",
+   "ja": "Site-to-Site VPN 接続時間単価 (東京)",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-s3",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/ap-northeast-1/index.json",
+   "anchor": "first 50 TB / month of storage used",
+   "ja": "S3 標準ストレージ (東京) 最初の 50 TB の単価",
+   "kind": "json",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "f-api-aws-lorawan",
+   "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSIoT/current/ap-northeast-1/index.json",
+   "anchor": "per device per month for subscribing to use public LoRaWAN network",
+   "ja": "AWS IoT Core for LoRaWAN 公衆網 (Everynet) のデバイス月額",
+   "kind": "json",
+   "date": "2026-10-24"
+  }
+ ],
+ "components": [
+  {
+   "id": "cmp-az-llm-std-in",
+   "name": "Azure OpenAI GPT-5.4 入力 (標準)",
+   "cloud": "Azure",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "回答・要約・抽出の生成モデル (入力トークン)",
+   "techRef": "tech-azure-openai",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (入力)",
+    "jpy": 393.875,
+    "basis": "Azure 小売価格 API japaneast (Global 配置・標準)",
+    "factRef": "f-api-az-gpt54-in",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Models",
+     "product": "GPT5",
+     "all": [
+      "5.4 inp Gl 1M"
+     ],
+     "none": [
+      "mini",
+      "nano",
+      "pro",
+      "cd",
+      "Batch",
+      "Flex",
+      "pp",
+      "longco",
+      "Dz"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-llm-std-in"
+   },
+   "securityNotes": "Global 配置は処理が日本国外になり得る。国内限定は Data Zone/Regional 配置 (単価 +20% 程度) を選ぶ"
+  },
+  {
+   "id": "cmp-az-llm-std-out",
+   "name": "Azure OpenAI GPT-5.4 出力 (標準)",
+   "cloud": "Azure",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "生成モデル (出力トークン)",
+   "techRef": "tech-azure-openai",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (出力)",
+    "jpy": 2363.25,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": "f-api-az-gpt54-out",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Models",
+     "product": "GPT5",
+     "all": [
+      "5.4 opt Gl 1M"
+     ],
+     "none": [
+      "mini",
+      "nano",
+      "pro",
+      "Batch",
+      "Flex",
+      "pp",
+      "longco",
+      "Dz"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-llm-std-out"
+   }
+  },
+  {
+   "id": "cmp-az-llm-high-in",
+   "name": "Azure OpenAI GPT-6 astra 入力 (高性能・長文脈)",
+   "cloud": "Azure",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "難しい推論・長文書向けの上位モデル (入力)",
+   "techRef": "tech-azure-openai",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (入力)",
+    "jpy": 3151.0,
+    "basis": "Azure 小売価格 API japaneast (LongCo Std Gl)",
+    "factRef": "f-api-az-gpt6",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Models",
+     "product": "GPT6",
+     "all": [
+      "6-astra LongCo Inp Std Gl"
+     ],
+     "none": [
+      "Cd",
+      "Flex",
+      "DZ"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-llm-high-in"
+   }
+  },
+  {
+   "id": "cmp-az-llm-high-out",
+   "name": "Azure OpenAI GPT-6 astra 出力 (高性能・長文脈)",
+   "cloud": "Azure",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "上位モデル (出力)",
+   "techRef": "tech-azure-openai",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (出力)",
+    "jpy": 11816.25,
+    "basis": "Azure 小売価格 API japaneast (LongCo Std Gl)",
+    "factRef": "f-api-az-gpt6",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Models",
+     "product": "GPT6",
+     "all": [
+      "6-astra LongCo Opt Std Gl"
+     ],
+     "none": [
+      "Flex",
+      "DZ"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-llm-high-out"
+   }
+  },
+  {
+   "id": "cmp-az-llm-low-in",
+   "name": "Azure OpenAI GPT-5.4 mini 入力 (低コスト)",
+   "cloud": "Azure",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "分類・要約・定型応答向けの小型モデル (入力)",
+   "techRef": "tech-azure-openai",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (入力)",
+    "jpy": 118.1625,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": "f-api-az-gpt54mini",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Models",
+     "product": "GPT5",
+     "all": [
+      "5.4 mini Inp Gl 1M"
+     ],
+     "none": [
+      "cd",
+      "Batch",
+      "Flex",
+      "pp",
+      "Dz"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-llm-low-in"
+   }
+  },
+  {
+   "id": "cmp-az-llm-low-out",
+   "name": "Azure OpenAI GPT-5.4 mini 出力 (低コスト)",
+   "cloud": "Azure",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "小型モデル (出力)",
+   "techRef": "tech-azure-openai",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (出力)",
+    "jpy": 708.975,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": "f-api-az-gpt54mini",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Models",
+     "product": "GPT5",
+     "all": [
+      "5.4 mini Opt Gl 1M"
+     ],
+     "none": [
+      "Batch",
+      "Flex",
+      "pp",
+      "Dz"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-llm-low-out"
+   }
+  },
+  {
+   "id": "cmp-az-embed",
+   "name": "Azure OpenAI text-embedding-3-large",
+   "cloud": "Azure",
+   "kind": "embedding",
+   "layer": "AI",
+   "role": "文書のベクトル化 (RAG の索引作成・再作成)",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン",
+    "jpy": 24.578,
+    "basis": "Azure 小売価格 API japaneast (1K トークン 0.024578 円を 100 万トークンに換算)",
+    "factRef": "f-api-az-embed"
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-embed"
+   }
+  },
+  {
+   "id": "cmp-az-search-s1",
+   "name": "Azure AI Search Standard S1",
+   "cloud": "Azure",
+   "kind": "search",
+   "layer": "AI",
+   "role": "ハイブリッド検索 (ベクトル + 全文) の索引。冗長構成はレプリカ 2 以上",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間 (検索ユニット)",
+    "jpy": 69.9522,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": "f-api-az-search",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Azure Cognitive Search",
+     "product": "Azure AI Search",
+     "all": [
+      "Standard S1 Unit"
+     ],
+     "none": [
+      "CC"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-opensearch-serverless"
+   }
+  },
+  {
+   "id": "cmp-az-docint-prebuilt",
+   "name": "Azure AI Document Intelligence (事前構築モデル・レイアウト)",
+   "cloud": "Azure",
+   "kind": "doc-ai",
+   "layer": "AI",
+   "role": "図面注記・請求書・申請書類の OCR と項目抽出",
+   "pricing": {
+    "model": "per-1000-pages",
+    "unit": "1,000 ページ",
+    "jpy": 1575.5,
+    "basis": "Azure 小売価格 API japaneast (S0 Pre-built Pages)",
+    "factRef": "f-api-az-docint",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Tools",
+     "product": "Document Intelligence",
+     "all": [
+      "S0 Pre-built Pages"
+     ],
+     "none": [
+      "Batch",
+      "Commitment"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-bda-docs"
+   }
+  },
+  {
+   "id": "cmp-az-docint-custom",
+   "name": "Azure AI Document Intelligence (カスタム抽出)",
+   "cloud": "Azure",
+   "kind": "doc-ai",
+   "layer": "AI",
+   "role": "自社帳票 (見積書・納品書・検査記録) 専用の学習済み抽出",
+   "pricing": {
+    "model": "per-1000-pages",
+    "unit": "1,000 ページ",
+    "jpy": 4726.5,
+    "basis": "Azure 小売価格 API japaneast (S0 Custom Pages)",
+    "factRef": "f-api-az-docint",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Foundry Tools",
+     "product": "Document Intelligence",
+     "all": [
+      "S0 Custom Pages"
+     ],
+     "none": [
+      "Batch",
+      "Commitment",
+      "Generative"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-bda-docs"
+   }
+  },
+  {
+   "id": "cmp-az-content-safety",
+   "name": "Azure AI Content Safety (テキスト)",
+   "cloud": "Azure",
+   "kind": "security",
+   "layer": "統制・セキュリティ",
+   "role": "入力・出力の有害表現とプロンプト攻撃の検査",
+   "pricing": {
+    "model": "per-unit",
+    "unit": "1,000 テキストレコード",
+    "jpy": 236.3,
+    "basis": "公表価格 S0 (1,000 レコード 1.5 USD 相当) の概算。コミットメント枠は別",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-guardrails"
+   }
+  },
+  {
+   "id": "cmp-az-vision-custom",
+   "name": "Azure AI Vision / Custom Vision (画像分類・検出)",
+   "cloud": "Azure",
+   "kind": "vision",
+   "layer": "AI",
+   "role": "現場写真・木材画像の分類と検出 (推論)",
+   "pricing": {
+    "model": "per-1000-images",
+    "unit": "1,000 画像",
+    "jpy": 236.3,
+    "basis": "公表価格 (1,000 トランザクション 1.5 USD 相当) の概算",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-rekognition"
+   }
+  },
+  {
+   "id": "cmp-az-ml-endpoint",
+   "name": "Azure Machine Learning マネージド推論 (CPU)",
+   "cloud": "Azure",
+   "kind": "ml",
+   "layer": "AI",
+   "role": "需要予測・予兆保全モデルの学習ジョブと推論エンドポイント",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間 (D4 相当)",
+    "jpy": 45.0,
+    "basis": "概算 (汎用 VM 4 vCPU 相当の時間単価)",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-sagemaker-endpoint"
+   }
+  },
+  {
+   "id": "cmp-az-gpu-a100",
+   "name": "Azure GPU VM NC24ads A100 v4 (A100 80GB ×1)",
+   "cloud": "Azure",
+   "kind": "gpu",
+   "layer": "AI",
+   "role": "ローカル (自社管理) LLM の推論・微調整を Azure 上で動かす GPU",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "jpy": 839.1113,
+    "basis": "Azure 小売価格 API japaneast (Linux・従量)",
+    "factRef": "f-api-az-gpu",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Virtual Machines",
+     "product": "A100 v4",
+     "all": [
+      "NC24ads_A100_v4"
+     ],
+     "none": [
+      "Spot",
+      "Low Priority",
+      "Windows"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-gpu-g6e"
+   }
+  },
+  {
+   "id": "cmp-az-app-service",
+   "name": "Azure App Service P1v3 (Linux)",
+   "cloud": "Azure",
+   "kind": "app",
+   "layer": "アプリ・体験",
+   "role": "チャット UI・API・Teams/LINE 連携のアプリ基盤",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "jpy": 23.0023,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": null,
+    "priceKey": {
+     "provider": "azure",
+     "service": "Azure App Service",
+     "product": "Premium v3 Plan - Linux",
+     "all": [
+      "P1 v3 App"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-fargate"
+   }
+  },
+  {
+   "id": "cmp-az-functions",
+   "name": "Azure Functions / Logic Apps (取込・連携の処理)",
+   "cloud": "Azure",
+   "kind": "integration",
+   "layer": "取込・連携",
+   "role": "文書の取り込み・分割・索引更新、基幹/CRM との連携 (従量)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "jpy": 8000,
+    "basis": "概算 (実行回数・実行時間に依存。数百万実行/月の規模)",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-lambda"
+   }
+  },
+  {
+   "id": "cmp-az-apim",
+   "name": "Azure API Management (Basic v2)",
+   "cloud": "Azure",
+   "kind": "api",
+   "layer": "取込・連携",
+   "role": "基幹・CRM・LINE などとの API の入口 (認証・レート制限・監査)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "jpy": 24000,
+    "basis": "概算 (Basic v2 の月額相当)",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-apigw"
+   }
+  },
+  {
+   "id": "cmp-az-sql",
+   "name": "Azure SQL Database (General Purpose 2 vCore)",
+   "cloud": "Azure",
+   "kind": "db",
+   "layer": "データ基盤",
+   "role": "アプリの業務データ・会話ログ・監査ログ",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "vCore 時間",
+    "jpy": 54.198775,
+    "basis": "Azure 小売価格 API japaneast (Gen5 vCore 時間単価)",
+    "factRef": null,
+    "priceKey": {
+     "provider": "azure",
+     "service": "SQL Database",
+     "product": "General Purpose - Compute Gen5",
+     "all": [
+      "vCore"
+     ],
+     "none": [
+      "Zone",
+      "Serverless"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-rds"
+   }
+  },
+  {
+   "id": "cmp-az-blob",
+   "name": "Azure Blob Storage (ホット・LRS)",
+   "cloud": "Azure",
+   "kind": "storage",
+   "layer": "データ基盤",
+   "role": "文書・画像・IoT データの保存 (データレイク)",
+   "pricing": {
+    "model": "per-gb-month",
+    "unit": "GB/月",
+    "jpy": 3.151,
+    "basis": "Azure 小売価格 API japaneast (最初の 50 TB)",
+    "factRef": "f-api-az-blob",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Storage",
+     "product": "General Block Blob v2",
+     "all": [
+      "Hot LRS Data Stored"
+     ],
+     "none": [
+      "Hierarchical"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-s3"
+   }
+  },
+  {
+   "id": "cmp-az-fabric-f8",
+   "name": "Microsoft Fabric 容量 F8 (データ基盤・BI)",
+   "cloud": "Azure",
+   "kind": "data-lake",
+   "layer": "データ基盤",
+   "role": "OneLake・Lakehouse・Real-Time Intelligence・Power BI の統合データ基盤 (8 CU)",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間 (8 CU)",
+    "jpy": 264.684,
+    "basis": "Azure 小売価格 API japaneast (1 CU 時間 33.0855 円 × 8)",
+    "factRef": "f-api-az-fabric"
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-redshift-serverless"
+   }
+  },
+  {
+   "id": "cmp-az-eventhubs",
+   "name": "Azure Event Hubs Standard (1 スループット ユニット)",
+   "cloud": "Azure",
+   "kind": "stream",
+   "layer": "取込・連携",
+   "role": "IoT Hub からのテレメトリをデータ基盤・AI へ流すストリーム",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間 (TU)",
+    "jpy": 4.7265,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": "f-api-az-eventhubs",
+    "priceKey": {
+     "provider": "azure",
+     "service": "Event Hubs",
+     "product": "Event Hubs",
+     "all": [
+      "Standard Throughput Unit"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-kinesis"
+   }
+  },
+  {
+   "id": "cmp-az-iot-hub-s1",
+   "name": "Azure IoT Hub S1 (1 ユニット = 40 万メッセージ/日)",
+   "cloud": "Azure",
+   "kind": "iot-hub",
+   "layer": "IoT・接続",
+   "role": "機器の認証・双方向通信・メッセージ ルーティング (4 KB 単位)",
+   "pricing": {
+    "model": "per-unit-month",
+    "unit": "ユニット/月",
+    "jpy": 3938.75,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": "f-api-az-iothub",
+    "priceKey": {
+     "provider": "azure",
+     "service": "IoT Hub",
+     "product": "IoT Hub",
+     "all": [
+      "S1 Unit"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-iot-core-msgs"
+   }
+  },
+  {
+   "id": "cmp-az-iot-dps",
+   "name": "Azure IoT Hub Device Provisioning Service",
+   "cloud": "Azure",
+   "kind": "device-mgmt",
+   "layer": "IoT・接続",
+   "role": "機器の初期登録 (ゼロタッチ) と再割り当て",
+   "pricing": {
+    "model": "per-unit",
+    "unit": "1,000 操作",
+    "jpy": 22.84475,
+    "basis": "Azure 小売価格 API japaneast (S1 Operations)",
+    "factRef": null,
+    "priceKey": {
+     "provider": "azure",
+     "service": "IoT Hub",
+     "product": "Device Provisioning",
+     "all": [
+      "S1 Operations"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-iot-core-shadow"
+   }
+  },
+  {
+   "id": "cmp-az-iot-edge",
+   "name": "Azure IoT Edge ランタイム (ゲートウェイ上)",
+   "cloud": "Azure",
+   "kind": "iot-edge",
+   "layer": "IoT・接続",
+   "role": "現場ゲートウェイでの前処理・推論・バッファ (ランタイムは無償、機器は別)",
+   "pricing": {
+    "model": "free",
+    "unit": "",
+    "basis": "OSS ランタイム (無償)。機器費と回線は別部品",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-greengrass"
+   }
+  },
+  {
+   "id": "cmp-az-er-50m",
+   "name": "Azure ExpressRoute 50 Mbps (従量・Standard)",
+   "cloud": "Azure",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "データセンターのオンプレ基幹 (SAP 等) と Azure を結ぶ専用線 (回線部分)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "jpy": 8665.25,
+    "basis": "Azure 小売価格 API (Zone 2・Standard Metered)。通信事業者の回線費 (接続事業者側) は別",
+    "factRef": "f-api-az-er",
+    "priceKey": {
+     "provider": "azure",
+     "service": "ExpressRoute",
+     "product": "ExpressRoute",
+     "all": [
+      "Standard Metered Data 50 Mbps Circuit"
+     ],
+     "none": [
+      "Premium",
+      "MSFT"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-dx-hosted-100m"
+   }
+  },
+  {
+   "id": "cmp-az-er-100m",
+   "name": "Azure ExpressRoute 100 Mbps (従量・Standard)",
+   "cloud": "Azure",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "オンプレ基幹と Azure を結ぶ専用線 (回線部分)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "jpy": 15755.0,
+    "basis": "Azure 小売価格 API (Zone 2・Standard Metered)。接続事業者側の回線費は別",
+    "factRef": "f-api-az-er",
+    "priceKey": {
+     "provider": "azure",
+     "service": "ExpressRoute",
+     "product": "ExpressRoute",
+     "all": [
+      "Standard Metered Data 100 Mbps Circuit"
+     ],
+     "none": [
+      "Premium",
+      "MSFT"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-dx-hosted-100m"
+   }
+  },
+  {
+   "id": "cmp-az-er-1g",
+   "name": "Azure ExpressRoute 1 Gbps (従量・Standard)",
+   "cloud": "Azure",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "オンプレ基幹・大量データ移行向けの専用線 (回線部分)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "jpy": 68691.8,
+    "basis": "Azure 小売価格 API (Zone 2・Standard Metered)。接続事業者側の回線費は別",
+    "factRef": "f-api-az-er",
+    "priceKey": {
+     "provider": "azure",
+     "service": "ExpressRoute",
+     "product": "ExpressRoute",
+     "all": [
+      "Standard Metered Data 1 Gbps Circuit"
+     ],
+     "none": [
+      "Premium",
+      "MSFT"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-dx-1g"
+   }
+  },
+  {
+   "id": "cmp-az-er-gw",
+   "name": "Azure ExpressRoute ゲートウェイ (ErGw1AZ)",
+   "cloud": "Azure",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "専用線を VNet に接続するゲートウェイ",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "jpy": 56.87555,
+    "basis": "Azure 小売価格 API japaneast",
+    "factRef": null,
+    "priceKey": {
+     "provider": "azure",
+     "service": "ExpressRoute",
+     "product": "ExpressRoute Gateway",
+     "all": [
+      "ErGw1AZ Gateway"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-tgw"
+   }
+  },
+  {
+   "id": "cmp-az-vpn-gw",
+   "name": "Azure VPN Gateway VpnGw1 + S2S 接続",
+   "cloud": "Azure",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "オンプレ基幹と Azure を結ぶ IPsec VPN (専用線を使わない場合)",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "jpy": 29.9345,
+    "basis": "Azure 小売価格 API japaneast (VpnGw1 時間単価。S2S 接続 2.36 円/時は含まず)",
+    "factRef": "f-api-az-vpn",
+    "priceKey": {
+     "provider": "azure",
+     "service": "VPN Gateway",
+     "product": "VPN Gateway",
+     "all": [
+      "VpnGw1"
+     ],
+     "none": [
+      "AZ",
+      "Connection"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-vpn"
+   }
+  },
+  {
+   "id": "cmp-az-private-link",
+   "name": "Azure Private Link (プライベート エンドポイント)",
+   "cloud": "Azure",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "OpenAI・Search・Storage をインターネットに出さず VNet から使う",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間 (エンドポイント)",
+    "jpy": 1.5755,
+    "basis": "公表価格 (0.01 USD/時) の円換算",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-privatelink"
+   }
+  },
+  {
+   "id": "cmp-az-firewall",
+   "name": "Azure Firewall Standard",
+   "cloud": "Azure",
+   "kind": "security",
+   "layer": "統制・セキュリティ",
+   "role": "ハブ VNet の出口制御 (FQDN 許可、オンプレ側との境界)",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "jpy": 196.9375,
+    "basis": "Azure 小売価格 API japaneast (Standard Deployment。データ処理 2.52 円/GB は含まず)",
+    "factRef": null,
+    "priceKey": {
+     "provider": "azure",
+     "service": "Azure Firewall",
+     "product": "Azure Firewall",
+     "all": [
+      "Standard Deployment"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-waf"
+   }
+  },
+  {
+   "id": "cmp-az-entra-p1",
+   "name": "Microsoft Entra ID P1 (条件付きアクセス)",
+   "cloud": "Azure",
+   "kind": "identity",
+   "layer": "統制・セキュリティ",
+   "role": "利用者認証・MFA・条件付きアクセス (Microsoft 365 E3/E5 なら含まれる)",
+   "pricing": {
+    "model": "per-user-month",
+    "unit": "ユーザー/月",
+    "jpy": 900,
+    "basis": "公表価格 (P1 単体) の概算。E3/E5 では追加費用なし",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-iam-identity-center"
+   }
+  },
+  {
+   "id": "cmp-az-monitor",
+   "name": "Azure Monitor / Log Analytics (50 GB/月)",
+   "cloud": "Azure",
+   "kind": "monitor",
+   "layer": "運用",
+   "role": "会話ログ・API ログ・IoT 診断ログの収集と監視",
+   "pricing": {
+    "model": "per-gb-month",
+    "unit": "GB (取り込み)",
+    "jpy": 435.0,
+    "basis": "公表価格 (2.76 USD/GB 相当) の概算",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-cloudwatch"
+   }
+  },
+  {
+   "id": "cmp-az-defender",
+   "name": "Microsoft Defender for Cloud (Servers P2)",
+   "cloud": "Azure",
+   "kind": "security",
+   "layer": "統制・セキュリティ",
+   "role": "VM・コンテナ・ストレージの脅威検知",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "ノード時間",
+    "jpy": 3.151,
+    "basis": "Azure 小売価格 API japaneast (Standard P2 Node)",
+    "factRef": null,
+    "priceKey": {
+     "provider": "azure",
+     "service": "Microsoft Defender for Cloud",
+     "product": "Servers",
+     "all": [
+      "Standard P2 Node"
+     ],
+     "none": [
+      "Trial",
+      "MDATP"
+     ]
+    }
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-guardduty"
+   }
+  },
+  {
+   "id": "cmp-aws-llm-std-in",
+   "name": "Amazon Bedrock Claude Sonnet 4.x 入力 (標準・クロスリージョン推論)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "回答・要約・抽出の生成モデル (入力)。東京はクロスリージョン推論プロファイル経由",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (入力)",
+    "usd": 3.0,
+    "basis": "AWS 公表価格 (Claude Sonnet 4.x 標準) の既定値。東京の offer index に Anthropic 行が無いため価格表照合は Nova/gpt-oss のみ",
+    "factRef": null,
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "Claude Sonnet",
+     "all": [
+      "input"
+     ],
+     "none": [
+      "cache",
+      "batch",
+      "1M-context",
+      "long"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-std-in"
+   },
+   "securityNotes": "クロスリージョン推論は日本国外で処理され得る。国内限定が必須なら Nova/gpt-oss (東京) か Azure の Data Zone"
+  },
+  {
+   "id": "cmp-aws-llm-std-out",
+   "name": "Amazon Bedrock Claude Sonnet 4.x 出力 (標準)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "生成モデル (出力)",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (出力)",
+    "usd": 15.0,
+    "basis": "AWS 公表価格 (Claude Sonnet 4.x 標準) の既定値",
+    "factRef": null,
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "Claude Sonnet",
+     "all": [
+      "output"
+     ],
+     "none": [
+      "cache",
+      "batch",
+      "1M-context",
+      "long"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-std-out"
+   }
+  },
+  {
+   "id": "cmp-aws-llm-high-in",
+   "name": "Amazon Bedrock Claude Opus 4.x 入力 (高性能)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "難しい推論・長文書向けの上位モデル (入力)",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (入力)",
+    "usd": 5.0,
+    "basis": "AWS 公表価格 (Claude Opus 4.5 以降) の既定値",
+    "factRef": null,
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "Claude Opus",
+     "all": [
+      "input"
+     ],
+     "none": [
+      "cache",
+      "batch"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-high-in"
+   }
+  },
+  {
+   "id": "cmp-aws-llm-high-out",
+   "name": "Amazon Bedrock Claude Opus 4.x 出力 (高性能)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "上位モデル (出力)",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (出力)",
+    "usd": 25.0,
+    "basis": "AWS 公表価格 (Claude Opus 4.5 以降) の既定値",
+    "factRef": null,
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "Claude Opus",
+     "all": [
+      "output"
+     ],
+     "none": [
+      "cache",
+      "batch"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-high-out"
+   }
+  },
+  {
+   "id": "cmp-aws-llm-low-in",
+   "name": "Amazon Bedrock Nova 2.0 Lite 入力 (低コスト・東京)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "分類・要約・定型応答向けの小型モデル (入力)。東京リージョン内で処理",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (入力)",
+    "usd": 0.396,
+    "basis": "AWS Price List ap-northeast-1 (1K トークン 0.000396 USD を 100 万に換算)",
+    "factRef": "f-api-aws-nova",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "Nova 2.0 Lite",
+     "all": [
+      "Nova2.0Lite-input-tokens"
+     ],
+     "none": [
+      "cache",
+      "batch"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-low-in"
+   },
+   "notes": "価格表の単位は 1K トークンのため、照合した単価は 1,000 倍して使う (アプリは単位を見て換算する)"
+  },
+  {
+   "id": "cmp-aws-llm-low-out",
+   "name": "Amazon Bedrock Nova 2.0 Lite 出力 (低コスト・東京)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "小型モデル (出力)",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (出力)",
+    "usd": 3.311,
+    "basis": "AWS Price List ap-northeast-1 (1K トークン 0.003311 USD を 100 万に換算)",
+    "factRef": "f-api-aws-nova",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "Nova 2.0 Lite",
+     "all": [
+      "Nova2.0Lite-output-tokens"
+     ],
+     "none": [
+      "cache",
+      "batch"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-low-out"
+   }
+  },
+  {
+   "id": "cmp-aws-llm-oss-in",
+   "name": "Amazon Bedrock gpt-oss-120b 入力 (オープンモデル・東京)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "オープンウェイト モデルをマネージドで使う (入力)。データは東京リージョン内",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (入力)",
+    "usd": 0.18,
+    "basis": "AWS Price List ap-northeast-1 (1K トークン 0.00018 USD)",
+    "factRef": "f-api-aws-gptoss",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "gpt-oss-120b",
+     "all": [
+      "gpt-oss-120b-input-tokens"
+     ],
+     "none": [
+      "batch"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-low-in"
+   }
+  },
+  {
+   "id": "cmp-aws-llm-oss-out",
+   "name": "Amazon Bedrock gpt-oss-120b 出力 (オープンモデル・東京)",
+   "cloud": "AWS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "オープンウェイト モデル (出力)",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン (出力)",
+    "usd": 0.73,
+    "basis": "AWS Price List ap-northeast-1 (1K トークン 0.00073 USD)",
+    "factRef": "f-api-aws-gptoss",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "gpt-oss-120b",
+     "all": [
+      "gpt-oss-120b-output-tokens"
+     ],
+     "none": [
+      "batch"
+     ],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-llm-low-out"
+   }
+  },
+  {
+   "id": "cmp-aws-embed",
+   "name": "Amazon Bedrock 埋め込みモデル (Titan Text Embeddings V2 相当)",
+   "cloud": "AWS",
+   "kind": "embedding",
+   "layer": "AI",
+   "role": "文書のベクトル化 (Knowledge Bases の索引)",
+   "pricing": {
+    "model": "per-million-tokens",
+    "unit": "100万トークン",
+    "usd": 0.02,
+    "basis": "AWS 公表価格 (米国) の既定値。東京の offer index に埋め込みモデル行が無い",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-embed"
+   }
+  },
+  {
+   "id": "cmp-aws-opensearch-serverless",
+   "name": "Amazon OpenSearch Serverless (ベクトル検索・4 OCU)",
+   "cloud": "AWS",
+   "kind": "search",
+   "layer": "AI",
+   "role": "Bedrock Knowledge Bases のベクトル ストア (索引 2 + 検索 2 OCU)",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "OCU 時間",
+    "usd": 0.24,
+    "basis": "AWS 公表価格 (OCU 時間) の既定値。本番は 4 OCU 以上",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-search-s1"
+   }
+  },
+  {
+   "id": "cmp-aws-bda-docs",
+   "name": "Amazon Bedrock Data Automation 文書 (標準・東京)",
+   "cloud": "AWS",
+   "kind": "doc-ai",
+   "layer": "AI",
+   "role": "図面注記・申請書類・請求書の OCR と構造化 (Textract は東京未提供)",
+   "pricing": {
+    "model": "per-1000-pages",
+    "unit": "1,000 ページ",
+    "usd": 10.0,
+    "basis": "AWS Price List ap-northeast-1 (1 ページ 0.01 USD)",
+    "factRef": "f-api-aws-bda",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonBedrock",
+     "product": "Documents Standard",
+     "all": [
+      "DataAutomation-Standard-PagesProcessed"
+     ],
+     "none": [],
+     "scale": 1000
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-docint-prebuilt"
+   },
+   "notes": "価格表の単位はページのため 1,000 倍して使う"
+  },
+  {
+   "id": "cmp-aws-rekognition",
+   "name": "Amazon Rekognition / Bedrock Data Automation 画像 (東京)",
+   "cloud": "AWS",
+   "kind": "vision",
+   "layer": "AI",
+   "role": "現場写真・木材画像の分類と検出 (推論)",
+   "pricing": {
+    "model": "per-1000-images",
+    "unit": "1,000 画像",
+    "usd": 3.0,
+    "basis": "AWS Price List ap-northeast-1 (Data Automation 画像 0.003 USD/枚)",
+    "factRef": "f-api-aws-bda"
+   },
+   "alternatives": {
+    "Azure": "cmp-az-vision-custom"
+   }
+  },
+  {
+   "id": "cmp-aws-guardrails",
+   "name": "Amazon Bedrock Guardrails (テキスト)",
+   "cloud": "AWS",
+   "kind": "security",
+   "layer": "統制・セキュリティ",
+   "role": "入力・出力の有害表現・機密情報・プロンプト攻撃の検査",
+   "pricing": {
+    "model": "per-unit",
+    "unit": "1,000 テキスト単位",
+    "usd": 0.75,
+    "basis": "AWS 公表価格 (コンテンツ フィルター) の既定値",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-content-safety"
+   }
+  },
+  {
+   "id": "cmp-aws-q-business",
+   "name": "Amazon Q Business Pro (東京)",
+   "cloud": "AWS",
+   "kind": "copilot",
+   "layer": "アプリ・体験",
+   "role": "社内文書の横断検索・要約・簡易アプリを作り込みなしで提供",
+   "pricing": {
+    "model": "per-user-month",
+    "unit": "ユーザー/月",
+    "usd": 20.0,
+    "basis": "AWS Price List (Amazon Q Business Pro・東京)",
+    "factRef": "f-api-aws-q",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonQ",
+     "product": "",
+     "all": [
+      "Amazon-Q-Business-Pro-Month"
+     ],
+     "none": [
+      "Trial"
+     ]
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-m365-copilot"
+   }
+  },
+  {
+   "id": "cmp-aws-kendra",
+   "name": "Amazon Kendra GenAI Enterprise (東京)",
+   "cloud": "AWS",
+   "kind": "search",
+   "layer": "AI",
+   "role": "Q Business / Bedrock 向けのエンタープライズ検索索引",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "usd": 1.4,
+    "basis": "AWS Price List ap-northeast-1 (Kendra-Enterprise-Edition)",
+    "factRef": "f-api-aws-kendra",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonKendra",
+     "product": "",
+     "all": [
+      "Kendra-Enterprise-Edition"
+     ],
+     "none": [
+      "KendraEnterpriseEdition"
+     ]
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-search-s1"
+   }
+  },
+  {
+   "id": "cmp-aws-sagemaker-endpoint",
+   "name": "Amazon SageMaker AI 推論エンドポイント (ml.m5.xlarge 相当)",
+   "cloud": "AWS",
+   "kind": "ml",
+   "layer": "AI",
+   "role": "需要予測・予兆保全モデルの学習と推論",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "usd": 0.3,
+    "basis": "AWS 公表価格 (東京・汎用 CPU インスタンス) の概算",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-ml-endpoint"
+   }
+  },
+  {
+   "id": "cmp-aws-gpu-g6e",
+   "name": "Amazon EC2 g6e.xlarge (L40S 48GB ×1・東京)",
+   "cloud": "AWS",
+   "kind": "gpu",
+   "layer": "AI",
+   "role": "ローカル (自社管理) LLM の推論を AWS 上で動かす GPU",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "usd": 2.4,
+    "basis": "AWS 公表価格 (東京) の概算 (EC2 の価格表は 100 MB 超のため自動照合の対象外)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-gpu-a100"
+   }
+  },
+  {
+   "id": "cmp-aws-fargate",
+   "name": "Amazon ECS on Fargate (アプリ 2 タスク)",
+   "cloud": "AWS",
+   "kind": "app",
+   "layer": "アプリ・体験",
+   "role": "チャット UI・API・LINE 連携のアプリ基盤",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "usd": 70.0,
+    "basis": "概算 (1 vCPU・2 GB × 2 タスク常時)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-app-service"
+   }
+  },
+  {
+   "id": "cmp-aws-lambda",
+   "name": "AWS Lambda / Step Functions (取込・連携の処理)",
+   "cloud": "AWS",
+   "kind": "integration",
+   "layer": "取込・連携",
+   "role": "文書取り込み・分割・索引更新、基幹/CRM との連携 (従量)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "usd": 50.0,
+    "basis": "概算 (数百万実行/月)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-functions"
+   }
+  },
+  {
+   "id": "cmp-aws-apigw",
+   "name": "Amazon API Gateway",
+   "cloud": "AWS",
+   "kind": "api",
+   "layer": "取込・連携",
+   "role": "基幹・CRM・LINE などとの API の入口",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "usd": 40.0,
+    "basis": "概算 (REST API 数百万リクエスト/月)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-apim"
+   }
+  },
+  {
+   "id": "cmp-aws-rds",
+   "name": "Amazon RDS for PostgreSQL (db.m6g.large)",
+   "cloud": "AWS",
+   "kind": "db",
+   "layer": "データ基盤",
+   "role": "アプリの業務データ・会話ログ・監査ログ",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "時間",
+    "usd": 0.21,
+    "basis": "AWS 公表価格 (東京) の概算",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-sql"
+   }
+  },
+  {
+   "id": "cmp-aws-s3",
+   "name": "Amazon S3 標準 (東京)",
+   "cloud": "AWS",
+   "kind": "storage",
+   "layer": "データ基盤",
+   "role": "文書・画像・IoT データの保存 (データレイク)",
+   "pricing": {
+    "model": "per-gb-month",
+    "unit": "GB/月",
+    "usd": 0.025,
+    "basis": "AWS Price List ap-northeast-1 (最初の 50 TB)",
+    "factRef": "f-api-aws-s3",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonS3",
+     "product": "",
+     "all": [
+      "TimedStorage-ByteHrs",
+      "first 50 TB"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-blob"
+   }
+  },
+  {
+   "id": "cmp-aws-redshift-serverless",
+   "name": "Amazon Redshift Serverless / Athena (データ基盤・BI)",
+   "cloud": "AWS",
+   "kind": "data-lake",
+   "layer": "データ基盤",
+   "role": "分析用の DWH とクエリ (8 RPU 相当の利用)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "usd": 400.0,
+    "basis": "概算 (RPU 時間 0.49 USD × 日 3 時間 × 8 RPU 程度)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-fabric-f8"
+   }
+  },
+  {
+   "id": "cmp-aws-kinesis",
+   "name": "Amazon Kinesis Data Streams (2 シャード)",
+   "cloud": "AWS",
+   "kind": "stream",
+   "layer": "取込・連携",
+   "role": "IoT Core ルールからのテレメトリをデータ基盤・AI へ流すストリーム",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "シャード時間",
+    "usd": 0.0195,
+    "basis": "AWS 公表価格 (東京) の概算",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-eventhubs"
+   }
+  },
+  {
+   "id": "cmp-aws-iot-core-msgs",
+   "name": "AWS IoT Core メッセージ (5 KB 単位・東京)",
+   "cloud": "AWS",
+   "kind": "iot-hub",
+   "layer": "IoT・接続",
+   "role": "機器の認証・MQTT 通信・ルール エンジン (メッセージ課金)",
+   "pricing": {
+    "model": "per-million-messages",
+    "unit": "100万メッセージ",
+    "usd": 1.2,
+    "basis": "AWS Price List ap-northeast-1 (最初の 10 億通/月)",
+    "factRef": "f-api-aws-iot",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSIoT",
+     "product": "",
+     "all": [
+      "APN1-Messages",
+      "first 1 billion"
+     ],
+     "none": [],
+     "scale": 1000000.0
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-iot-hub-s1"
+   },
+   "notes": "価格表の単価はメッセージあたり (1.2e-6 USD) のため 100 万倍して使う"
+  },
+  {
+   "id": "cmp-aws-iot-core-conn",
+   "name": "AWS IoT Core 接続 (接続分・東京)",
+   "cloud": "AWS",
+   "kind": "iot-hub",
+   "layer": "IoT・接続",
+   "role": "常時接続する機器の接続時間課金",
+   "pricing": {
+    "model": "per-unit",
+    "unit": "100万接続分",
+    "usd": 0.096,
+    "basis": "AWS Price List ap-northeast-1",
+    "factRef": "f-api-aws-iot-conn",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSIoT",
+     "product": "",
+     "all": [
+      "APN1-ConnectionMinutes"
+     ],
+     "none": [],
+     "scale": 1000000.0
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-iot-hub-s1"
+   },
+   "notes": "価格表の単価は分あたり (9.6e-8 USD) のため 100 万倍して使う"
+  },
+  {
+   "id": "cmp-aws-iot-core-rules",
+   "name": "AWS IoT Core ルール実行 (東京)",
+   "cloud": "AWS",
+   "kind": "iot-hub",
+   "layer": "IoT・接続",
+   "role": "テレメトリを Kinesis / S3 / Lambda へ振り分けるルール",
+   "pricing": {
+    "model": "per-million-messages",
+    "unit": "100万ルール",
+    "usd": 0.18,
+    "basis": "AWS Price List ap-northeast-1",
+    "factRef": "f-api-aws-iot",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSIoT",
+     "product": "",
+     "all": [
+      "APN1-RulesTriggered"
+     ],
+     "none": [],
+     "scale": 1000000.0
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-eventhubs"
+   }
+  },
+  {
+   "id": "cmp-aws-iot-core-shadow",
+   "name": "AWS IoT Core Device Shadow / Registry 操作 (東京)",
+   "cloud": "AWS",
+   "kind": "device-mgmt",
+   "layer": "IoT・接続",
+   "role": "機器の状態同期と登録 (100 万操作あたり)",
+   "pricing": {
+    "model": "per-unit",
+    "unit": "100万操作",
+    "usd": 1.5,
+    "basis": "AWS Price List ap-northeast-1",
+    "factRef": "f-api-aws-iot",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSIoT",
+     "product": "",
+     "all": [
+      "APN1-RegistryAndShadowOperations"
+     ],
+     "none": [],
+     "scale": 1000000.0
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-iot-dps"
+   }
+  },
+  {
+   "id": "cmp-aws-iot-sitewise",
+   "name": "AWS IoT SiteWise メッセージ (工場設備・東京)",
+   "cloud": "AWS",
+   "kind": "iot-hub",
+   "layer": "取込・連携",
+   "role": "プレカット・製材設備の計測値のモデル化と可視化 (メッセージ課金)",
+   "pricing": {
+    "model": "per-million-messages",
+    "unit": "100万メッセージ",
+    "usd": 1.3,
+    "basis": "AWS Price List ap-northeast-1",
+    "factRef": "f-api-aws-sitewise",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSIoTSiteWise",
+     "product": "",
+     "all": [
+      "AWSIoTSiteWise-Messaging"
+     ],
+     "none": [],
+     "scale": 1000000.0
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-eventhubs"
+   }
+  },
+  {
+   "id": "cmp-aws-greengrass",
+   "name": "AWS IoT Greengrass (ゲートウェイ上のコア デバイス)",
+   "cloud": "AWS",
+   "kind": "iot-edge",
+   "layer": "IoT・接続",
+   "role": "現場ゲートウェイでの前処理・推論・バッファ",
+   "pricing": {
+    "model": "per-device-month",
+    "unit": "コア デバイス/月",
+    "usd": 0.16,
+    "basis": "AWS 公表価格 (Greengrass コア デバイス) の既定値",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-iot-edge"
+   }
+  },
+  {
+   "id": "cmp-aws-lorawan",
+   "name": "AWS IoT Core for LoRaWAN 公衆網 (Everynet・東京)",
+   "cloud": "AWS",
+   "kind": "connectivity",
+   "layer": "IoT・接続",
+   "role": "LoRaWAN センサーの公衆網接続 (基地局を自前で持たない場合)",
+   "pricing": {
+    "model": "per-device-month",
+    "unit": "デバイス/月",
+    "usd": 0.5,
+    "basis": "AWS Price List ap-northeast-1 (LoRaWAN-ConnectivitySubscription)",
+    "factRef": "f-api-aws-lorawan",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSIoT",
+     "product": "",
+     "all": [
+      "LoRaWAN-ConnectivitySubscription"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-sim-ltem"
+   }
+  },
+  {
+   "id": "cmp-aws-dx-1g",
+   "name": "AWS Direct Connect 1 Gbps 専用接続 (東京)",
+   "cloud": "AWS",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "データセンターのオンプレ基幹と AWS を結ぶ専用線 (ポート時間課金)",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "ポート時間",
+    "usd": 0.285,
+    "basis": "AWS Price List ap-northeast-1 (Equinix TY2)。接続事業者側の回線費は別",
+    "factRef": "f-api-aws-dx",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSDirectConnect",
+     "product": "",
+     "all": [
+      "EqTY2-PortUsage:1G"
+     ],
+     "none": [
+      "HC"
+     ]
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-er-1g"
+   }
+  },
+  {
+   "id": "cmp-aws-dx-hosted-100m",
+   "name": "AWS Direct Connect ホスト接続 100 Mbps (東京)",
+   "cloud": "AWS",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "パートナー経由の小容量の専用線 (ポート時間課金)",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "ポート時間",
+    "usd": 0.057,
+    "basis": "AWS Price List ap-northeast-1 (Equinix TY2 HC-100M)。パートナー側の回線費は別",
+    "factRef": "f-api-aws-dx-hosted",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AWSDirectConnect",
+     "product": "",
+     "all": [
+      "EqTY2-HCPortUsage:100M"
+     ],
+     "none": []
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-er-100m"
+   }
+  },
+  {
+   "id": "cmp-aws-vpn",
+   "name": "AWS Site-to-Site VPN (東京)",
+   "cloud": "AWS",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "オンプレ基幹と AWS を結ぶ IPsec VPN",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "接続時間",
+    "usd": 0.048,
+    "basis": "AWS Price List ap-northeast-1",
+    "factRef": "f-api-aws-vpn",
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonVPC",
+     "product": "",
+     "all": [
+      "APN1-VPN-Usage-Hours"
+     ],
+     "none": [
+      "concentrator",
+      "large"
+     ]
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-vpn-gw"
+   }
+  },
+  {
+   "id": "cmp-aws-tgw",
+   "name": "AWS Transit Gateway (アタッチメント)",
+   "cloud": "AWS",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "複数 VPC とオンプレ接続のハブ",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "アタッチメント時間",
+    "usd": 0.07,
+    "basis": "AWS Price List ap-northeast-1 (データ処理 0.02 USD/GB は含まず)",
+    "factRef": null,
+    "priceKey": {
+     "provider": "aws",
+     "service": "AmazonVPC",
+     "product": "",
+     "all": [
+      "APN1-TransitGateway-Hours"
+     ],
+     "none": [
+      "Concentrator"
+     ]
+    }
+   },
+   "alternatives": {
+    "Azure": "cmp-az-er-gw"
+   }
+  },
+  {
+   "id": "cmp-aws-privatelink",
+   "name": "AWS PrivateLink (インターフェイス エンドポイント)",
+   "cloud": "AWS",
+   "kind": "network",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "Bedrock・S3 をインターネットに出さず VPC から使う",
+   "pricing": {
+    "model": "per-hour",
+    "unit": "エンドポイント時間",
+    "usd": 0.014,
+    "basis": "AWS 公表価格 (東京) の既定値",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-private-link"
+   }
+  },
+  {
+   "id": "cmp-aws-waf",
+   "name": "AWS WAF + Shield Standard",
+   "cloud": "AWS",
+   "kind": "security",
+   "layer": "統制・セキュリティ",
+   "role": "公開 API・LINE Webhook の保護",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "usd": 30.0,
+    "basis": "概算 (Web ACL 5 USD + ルール + リクエスト)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-firewall"
+   }
+  },
+  {
+   "id": "cmp-aws-iam-identity-center",
+   "name": "AWS IAM Identity Center (Entra ID 連携)",
+   "cloud": "AWS",
+   "kind": "identity",
+   "layer": "統制・セキュリティ",
+   "role": "社員の認証を Entra ID と連携して AWS 側に通す",
+   "pricing": {
+    "model": "free",
+    "unit": "",
+    "basis": "追加費用なし (Entra ID 側のライセンスは別)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-entra-p1"
+   }
+  },
+  {
+   "id": "cmp-aws-cloudwatch",
+   "name": "Amazon CloudWatch (ログ・メトリクス)",
+   "cloud": "AWS",
+   "kind": "monitor",
+   "layer": "運用",
+   "role": "会話ログ・API ログ・IoT ログの収集と監視",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "usd": 60.0,
+    "basis": "概算 (ログ 50 GB/月 + ダッシュボード)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-monitor"
+   }
+  },
+  {
+   "id": "cmp-aws-guardduty",
+   "name": "Amazon GuardDuty + Macie (脅威検知・機密データ検出)",
+   "cloud": "AWS",
+   "kind": "security",
+   "layer": "統制・セキュリティ",
+   "role": "アカウント・S3 の脅威検知と個人情報の検出",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "usd": 80.0,
+    "basis": "概算 (中規模アカウント)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-defender"
+   }
+  },
+  {
+   "id": "cmp-m365-copilot",
+   "name": "Microsoft 365 Copilot",
+   "cloud": "SaaS",
+   "kind": "copilot",
+   "layer": "アプリ・体験",
+   "role": "Teams・Word・Excel・Outlook の中での生成 AI (作り込みなし)",
+   "pricing": {
+    "model": "per-user-month",
+    "unit": "ユーザー/月",
+    "jpy": 4497,
+    "basis": "公表価格 (日本・年契約・税抜) の既定値",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-q-business"
+   }
+  },
+  {
+   "id": "cmp-copilot-studio",
+   "name": "Microsoft Copilot Studio (従量クレジット)",
+   "cloud": "SaaS",
+   "kind": "copilot",
+   "layer": "アプリ・体験",
+   "role": "ローコードで作る社内エージェント (M365 Copilot のユーザーは一部無償)",
+   "pricing": {
+    "model": "per-unit",
+    "unit": "メッセージ (クレジット)",
+    "usd": 0.01,
+    "basis": "公表価格 (従量 1 クレジット 0.01 USD) の既定値。生成回答は 1 回 2 クレジット前後",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-q-business"
+   }
+  },
+  {
+   "id": "cmp-power-platform",
+   "name": "Power Apps / Power Automate Premium",
+   "cloud": "SaaS",
+   "kind": "saas",
+   "layer": "アプリ・体験",
+   "role": "現場・営業向けの入力画面と承認フロー (Premium コネクタ)",
+   "pricing": {
+    "model": "per-user-month",
+    "unit": "ユーザー/月",
+    "jpy": 2998,
+    "basis": "公表価格 (Power Apps Premium・税抜) の既定値",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-fargate"
+   }
+  },
+  {
+   "id": "cmp-line-official",
+   "name": "LINE 公式アカウント (スタンダードプラン)",
+   "cloud": "SaaS",
+   "kind": "saas",
+   "layer": "アプリ・体験",
+   "role": "施主・見込み客との接点 (Messaging API で AI 応答)",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "月",
+    "jpy": 15000,
+    "basis": "公表価格 (スタンダード 15,000 円/月・30,000 通込み) の既定値",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-line-official"
+   }
+  },
+  {
+   "id": "cmp-kintone",
+   "name": "kintone (スタンダードコース)",
+   "cloud": "SaaS",
+   "kind": "saas",
+   "layer": "アプリ・体験",
+   "role": "顧客・案件・点検の台帳と AI 連携の入口 (既存 CRM が kintone のとき)",
+   "pricing": {
+    "model": "per-user-month",
+    "unit": "ユーザー/月",
+    "jpy": 1800,
+    "basis": "公表価格 (税抜) の既定値",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-kintone"
+   }
+  },
+  {
+   "id": "cmp-crm-ai-addon",
+   "name": "CRM の AI オプション (Salesforce Agentforce / Dynamics 365 Copilot)",
+   "cloud": "SaaS",
+   "kind": "saas",
+   "layer": "アプリ・体験",
+   "role": "既存 CRM 内の営業 AI (案件要約・メール作成・次の一手)",
+   "pricing": {
+    "model": "quote",
+    "unit": "",
+    "basis": "契約形態 (Flex クレジット・アドオン) により異なり要見積",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-crm-ai-addon"
+   }
+  },
+  {
+   "id": "cmp-saas-construction",
+   "name": "施工管理 SaaS の AI 機能 (ANDPAD / SpiderPlus 等)",
+   "cloud": "SaaS",
+   "kind": "saas",
+   "layer": "アプリ・体験",
+   "role": "写真・検査・工程の現場アプリと AI 機能 (既存契約を前提)",
+   "pricing": {
+    "model": "quote",
+    "unit": "",
+    "basis": "利用 ID 数・機能により要見積",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-saas-construction"
+   }
+  },
+  {
+   "id": "cmp-saas-design",
+   "name": "設計・積算の AI SaaS (生成設計・拾い出し)",
+   "cloud": "SaaS",
+   "kind": "saas",
+   "layer": "AI",
+   "role": "間取り生成・構造/省エネ計算・積算 SaaS (CAD 連携)",
+   "pricing": {
+    "model": "quote",
+    "unit": "",
+    "basis": "製品・席数により要見積",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-saas-design"
+   }
+  },
+  {
+   "id": "cmp-domestic-llm",
+   "name": "国産 LLM (tsuzumi / cotomi / Takane / PLaMo など)",
+   "cloud": "SaaS",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "国内事業者が提供する日本語 LLM (API または専用環境)",
+   "pricing": {
+    "model": "quote",
+    "unit": "",
+    "basis": "提供形態 (API・専用・オンプレ) により要見積。公表価格は③技術タブ",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-domestic-llm"
+   }
+  },
+  {
+   "id": "cmp-local-gpu-server",
+   "name": "オンプレ GPU サーバー (RTX PRO 6000 ×2 クラス)",
+   "cloud": "オンプレ",
+   "kind": "gpu",
+   "layer": "AI",
+   "role": "社内に置くローカル LLM (gpt-oss / Llama / Qwen 等) の推論サーバー",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 6000000,
+    "basis": "概算 (GPU 2 基 + サーバー本体)。保守・設置は別",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-az-gpu-a100"
+   }
+  },
+  {
+   "id": "cmp-local-llm-software",
+   "name": "ローカル LLM ソフトウェア (Ollama / vLLM / Open WebUI)",
+   "cloud": "オンプレ",
+   "kind": "llm",
+   "layer": "AI",
+   "role": "オープンウェイト モデルの実行・推論サーバー・利用画面 (OSS)",
+   "pricing": {
+    "model": "free",
+    "unit": "",
+    "basis": "OSS (ライセンスは各モデルの条件に従う)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-local-llm-software"
+   }
+  },
+  {
+   "id": "cmp-local-power-rack",
+   "name": "オンプレ GPU の電力・ラック・保守",
+   "cloud": "オンプレ",
+   "kind": "onprem",
+   "layer": "運用",
+   "role": "GPU サーバーの電力 (1 kW 前後)・設置・保守",
+   "pricing": {
+    "model": "fixed-month",
+    "unit": "台・月",
+    "jpy": 60000,
+    "basis": "概算 (電力 + 保守契約)",
+    "factRef": null
+   },
+   "alternatives": {
+    "Azure": "cmp-local-power-rack"
+   }
+  },
+  {
+   "id": "cmp-onprem-core",
+   "name": "既存の基幹システム (SAP / 独自) との連携口",
+   "cloud": "オンプレ",
+   "kind": "onprem",
+   "layer": "ネットワーク(IaaS連携)",
+   "role": "受発注・在庫・原価・顧客の参照 (API / DB 連携は既存資産)",
+   "pricing": {
+    "model": "free",
+    "unit": "",
+    "basis": "既存資産 (改修費は導入工程に含める)",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-onprem-core"
+   }
+  },
+  {
+   "id": "cmp-iot-env-sensor",
+   "name": "温湿度・環境センサー (LPWA)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "乾燥室・倉庫・住宅の温湿度・CO2 (製品例は④)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 25000,
+    "basis": "概算 (国内販売の LTE-M/LoRaWAN センサーの価格帯)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-moisture",
+   "name": "木材水分計 (Bluetooth/クラウド連携)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "製材・乾燥・現場での含水率計測 (製品例は④)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 90000,
+    "basis": "概算 (ピンレス水分計の価格帯)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-gps",
+   "name": "GPS・位置トラッカー (LTE-M)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "配送車・建機・資材の位置",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 16000,
+    "basis": "概算 (国内販売の LTE-M トラッカーの価格帯)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-camera",
+   "name": "現場・倉庫のネットワークカメラ (LTE)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "安全・進捗・入退場の映像 (本体)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 60000,
+    "basis": "概算 (LTE 内蔵クラウドカメラの価格帯)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-camera-saas",
+   "name": "クラウドカメラの録画・AI サービス",
+   "cloud": "SaaS",
+   "kind": "saas",
+   "layer": "IoT・接続",
+   "role": "カメラの録画保存・遠隔閲覧・AI 検知 (月額)",
+   "pricing": {
+    "model": "per-device-month",
+    "unit": "台/月",
+    "jpy": 4000,
+    "basis": "概算 (国内クラウドカメラの月額プラン)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-wearable",
+   "name": "作業者ウェアラブル (熱中症・転倒検知)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "作業員の体調・位置 (本体)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 30000,
+    "basis": "概算",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-gateway",
+   "name": "IoT ゲートウェイ (LTE ルーター / LoRaWAN 基地局)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "IoT・接続",
+   "role": "現場・工場・倉庫で機器をまとめてクラウドへ",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 80000,
+    "basis": "概算 (産業用 LTE ルーター・LoRaWAN ゲートウェイの価格帯)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-edge-ai",
+   "name": "エッジ AI 計算機 (NVIDIA Jetson Orin 系)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "IoT・接続",
+   "role": "カメラ映像の現場推論 (クラウドへ送る前に検知)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 100000,
+    "basis": "概算 (Jetson Orin Nano Super 〜 産業用筐体)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-hems",
+   "name": "住宅 IoT 機器一式 (HEMS・センサー・スマートロック)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "引渡し住宅に設置する IoT (1 戸あたり)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "戸",
+    "jpy": 80000,
+    "basis": "概算 (HEMS + 環境センサー + スマートロックの機器費。工事費は別)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-structure",
+   "name": "構造・地盤モニタリング センサー",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "地震後の建物健全性・傾斜・振動 (1 棟あたり)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "棟",
+    "jpy": 200000,
+    "basis": "概算 (加速度・傾斜センサー + 通信ユニット)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-rfid",
+   "name": "RFID リーダー・ハンディ (資材・木材の追跡)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "倉庫・プレカット工場・現場での入出庫 (リーダー 1 台)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 150000,
+    "basis": "概算 (UHF RFID ハンディ/固定リーダー)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-drone",
+   "name": "ドローン (森林計測・現場俯瞰)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "森林資源の把握・現場の進捗撮影 (機体 1 式)",
+   "pricing": {
+    "model": "one-time",
+    "unit": "機",
+    "jpy": 1500000,
+    "basis": "概算 (産業用ドローン + RTK + バッテリー)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-iot-scanner",
+   "name": "3D スキャナー / 360 度カメラ (現場・既存建物)",
+   "cloud": "IoT",
+   "kind": "iot-device",
+   "layer": "端末・現場",
+   "role": "施工進捗・出来形・リフォーム前の計測",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 400000,
+    "basis": "概算 (360 度カメラ 1 台〜 レーザースキャナー 300 万円超まで幅がある。既定は 360 度カメラ + 計測 SaaS 初期費)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-sim-ltem",
+   "name": "LTE-M 回線 (IoT SIM・小容量)",
+   "cloud": "SaaS",
+   "kind": "connectivity",
+   "layer": "IoT・接続",
+   "role": "センサー・トラッカーのセルラー回線 (1 回線あたり)",
+   "pricing": {
+    "model": "per-device-month",
+    "unit": "回線/月",
+    "jpy": 150,
+    "basis": "概算 (国内 IoT 通信事業者の LTE-M 基本料 + 少量データ)",
+    "factRef": null
+   },
+   "alternatives": {
+    "AWS": "cmp-aws-lorawan"
+   }
+  },
+  {
+   "id": "cmp-sim-lte-video",
+   "name": "LTE 回線 (カメラ用・大容量)",
+   "cloud": "SaaS",
+   "kind": "connectivity",
+   "layer": "IoT・接続",
+   "role": "映像を送るカメラ・ゲートウェイの回線 (1 回線あたり)",
+   "pricing": {
+    "model": "per-device-month",
+    "unit": "回線/月",
+    "jpy": 1500,
+    "basis": "概算 (数 GB/月のプラン)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-installation",
+   "name": "IoT 機器の設置工事・初期設定 (1 台あたり)",
+   "cloud": "共通",
+   "kind": "people",
+   "layer": "端末・現場",
+   "role": "取り付け・結線・登録・動作確認",
+   "pricing": {
+    "model": "one-time",
+    "unit": "台",
+    "jpy": 15000,
+    "basis": "概算 (単純設置。高所・電気工事は別)",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-ops-engineer",
+   "name": "運用担当 (情報システム部門・AI/IoT 運用)",
+   "cloud": "共通",
+   "kind": "people",
+   "layer": "運用",
+   "role": "監視・改善・プロンプト/索引の保守・問い合わせ対応 (FTE)",
+   "pricing": {
+    "model": "per-person-month",
+    "unit": "人月",
+    "basis": "設定の人月単価",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-ai-governance",
+   "name": "AI 統制担当 (リスク評価・利用規程・監査)",
+   "cloud": "共通",
+   "kind": "people",
+   "layer": "統制・セキュリティ",
+   "role": "AI 事業者ガイドライン・個人情報・著作権に沿った運用の点検 (FTE)",
+   "pricing": {
+    "model": "per-person-month",
+    "unit": "人月",
+    "basis": "設定の人月単価",
+    "factRef": null
+   },
+   "alternatives": {}
+  },
+  {
+   "id": "cmp-training",
+   "name": "利用者教育・定着支援 (1 人あたり)",
+   "cloud": "共通",
+   "kind": "people",
+   "layer": "利用者",
+   "role": "研修・利用ガイド・問い合わせ窓口の初期対応",
+   "pricing": {
+    "model": "one-time",
+    "unit": "人",
+    "jpy": 10000,
+    "basis": "概算 (集合研修 + e ラーニング)",
+    "factRef": null
+   },
+   "alternatives": {}
+  }
+ ]
+}

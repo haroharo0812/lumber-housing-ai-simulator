@@ -1,0 +1,13 @@
+{
+  "BillingCurrency": "JPY",
+  "CustomerEntityId": "Default",
+  "CustomerEntityType": "Retail",
+  "Items": [
+    {"currencyCode": "JPY", "tierMinimumUnits": 0.0, "retailPrice": 393.875, "unitPrice": 393.875, "armRegionName": "japaneast", "location": "JA East", "effectiveStartDate": "2026-03-01T00:00:00Z", "meterId": "m1", "meterName": "5.4 inp Gl 1M Tokens", "productId": "p1", "skuId": "p1/1", "productName": "Azure OpenAI GPT5", "skuName": "5.4 inp Gl", "serviceName": "Foundry Models", "serviceId": "s1", "serviceFamily": "AI + Machine Learning", "unitOfMeasure": "1M", "type": "Consumption", "isPrimaryMeterRegion": true, "armSkuName": "gpt 5.4 inp glbl"},
+    {"currencyCode": "JPY", "tierMinimumUnits": 0.0, "retailPrice": 118.1625, "unitPrice": 118.1625, "armRegionName": "japaneast", "location": "JA East", "effectiveStartDate": "2026-03-01T00:00:00Z", "meterId": "m2", "meterName": "5.4 mini Inp Gl 1M Tokens", "productId": "p1", "skuId": "p1/2", "productName": "Azure OpenAI GPT5", "skuName": "5.4 mini Inp Gl", "serviceName": "Foundry Models", "serviceId": "s1", "serviceFamily": "AI + Machine Learning", "unitOfMeasure": "1M", "type": "Consumption", "isPrimaryMeterRegion": true, "armSkuName": ""},
+    {"currencyCode": "JPY", "tierMinimumUnits": 0.0, "retailPrice": 39.3875, "unitPrice": 39.3875, "armRegionName": "japaneast", "location": "JA East", "effectiveStartDate": "2026-03-01T00:00:00Z", "meterId": "m3", "meterName": "5.4 cd inp Gl 1M Tokens", "productId": "p1", "skuId": "p1/3", "productName": "Azure OpenAI GPT5", "skuName": "5.4 cd inp Gl", "serviceName": "Foundry Models", "serviceId": "s1", "serviceFamily": "AI + Machine Learning", "unitOfMeasure": "1M", "type": "Consumption", "isPrimaryMeterRegion": true, "armSkuName": ""},
+    {"currencyCode": "JPY", "tierMinimumUnits": 0.0, "retailPrice": 1000.0, "unitPrice": 1000.0, "armRegionName": "japaneast", "location": "JA East", "effectiveStartDate": "2026-03-01T00:00:00Z", "meterId": "m4", "meterName": "5.4 inp Gl 1M Tokens", "productId": "p1", "skuId": "p1/4", "productName": "Azure OpenAI GPT5", "skuName": "5.4 inp Gl", "serviceName": "Foundry Models", "serviceId": "s1", "serviceFamily": "AI + Machine Learning", "unitOfMeasure": "1M", "type": "Reservation", "isPrimaryMeterRegion": true, "armSkuName": ""}
+  ],
+  "NextPageLink": null,
+  "Count": 4
+}

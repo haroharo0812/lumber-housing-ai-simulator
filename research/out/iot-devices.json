@@ -1,0 +1,3384 @@
+{
+ "group": "iot-devices",
+ "capturedAt": "2026-10-24",
+ "iotDevices": [
+  {
+   "id": "iot-brookhuis-fmi-5",
+   "name": "FMI-5 (FMI Series inline moisture meter)",
+   "vendor": "Brookhuis Applied Technologies",
+   "country": "オランダ",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "製材・乾燥工程のインライン含水率測定システム。非接触でライン速度のまま全板を毎秒 500 回測定し、1 枚ごとの含水率記録を仕分けロジック・リジェクトゲート・工程調整に使う",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "不明",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし",
+   "url": "https://www.brookhuis.com/wood-product-fmi-series",
+   "factRef": "f-iot-016",
+   "notes": "集成材・CLT・フィンガージョイント材向けの用途ページあり。通信方式・電源・連携先は公式ページに記載なし"
+  },
+  {
+   "id": "iot-delmhorst-jx-30",
+   "name": "JX-30/P01",
+   "vendor": "Delmhorst Instrument",
+   "country": "米国",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "製材所・乾燥機オペレーター向けのピン式木材水分計 (絶縁ピンで深さ 1 1/8 インチまで刺せるハンマー電極 26-ES 付属)。測定範囲 6〜60% (ダグラスファー基準)、72 樹種内蔵 (アプリで 125 樹種を追加)、木材温度補正、100 件の統計、アラーム設定",
+   "connectivity": [
+    "Bluetooth"
+   ],
+   "power": "電池 (単3 アルカリ×2)",
+   "cloudIntegration": "EDGE アプリに Bluetooth でデータをエクスポートする (クラウド連携の記載なし)",
+   "api": "不明",
+   "price": "要見積 (公式ページに価格の記載なし)",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.delmhorst.com/products/jx-30-p01",
+   "factRef": "f-iot-014",
+   "notes": "2 年保証 (オンライン登録でボーナス保証)。旧機種 BD-2100 / RDM-4 / Navigator Pro の URL は 404 で、現行は JX / BDX シリーズ"
+  },
+  {
+   "id": "iot-lignomat-inline-moisture-meter",
+   "name": "Lignomat Inline Moisture Meter",
+   "vendor": "Lignomat USA",
+   "country": "米国",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "コンベヤ上を流れる板の含水率を自動測定するインラインシステム (横送り/縦送り)。測定範囲 6〜27%、再現性 ±0.5%、センサーヘッド幅 18/21/28 インチ。過湿・過乾燥・適正の仕分け、含水率区分や幅ごとの板数カウント、ロット/シフト別の分布表示ができる",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "ローカル保存 (収集データをスプレッドシートにエクスポートできると記載)",
+   "api": "スプレッドシートへのデータエクスポート (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "直販(海外)",
+   "giteki": "なし",
+   "url": "https://lignomatusa.com/inline-moisture-meters/",
+   "factRef": "f-iot-008",
+   "notes": "センサーは銅箔の静電容量ブリッジで、312Hz と 10kHz の 2 周波で密度変化の影響を抑えると記載。通信方式・電源は未記載"
+  },
+  {
+   "id": "iot-lignomat-lms-16g",
+   "name": "Lignomat LMS-16G Dry-Kiln Controller",
+   "vendor": "Lignomat USA",
+   "country": "米国",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "製材乾燥機の全自動制御装置。無線の乾燥室内含水率プローブ (1 乾燥機あたり最大 16 本、標準 6 本)、多ゾーン温度制御、蒸気圧・エネルギー最適化、サンプルボード秤に対応し、遠隔アクセス・遠隔操作・SMS/メール通知ができる",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "ホスト PC のクライアント/サーバー型ソフトで複数の乾燥機を集中管理し、スマホ・タブレットからリモートアクセスできると記載 (クラウド連携の記載なし)",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "直販(海外)",
+   "giteki": "不明",
+   "url": "https://lignomatusa.com/dry-kiln-control-systems/",
+   "factRef": "f-iot-009",
+   "notes": "乾燥室内は独自の無線プローブ、乾燥機から制御室の設定値コントローラー (KCM/KCU) へは 4 芯ケーブル 1 本と記載。下位機種 LMS-XG (単一加熱ゾーン) あり。無線方式・技適の記載なし"
+  },
+  {
+   "id": "iot-lignomat-mini-ligno-ed",
+   "name": "mini-Ligno E/D",
+   "vendor": "Lignomat USA",
+   "country": "米国",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "ピン式木材水分計。測定範囲 6〜45%、針葉樹/広葉樹・パネル材の 2 つの樹種補正。測定前に自動校正チェックを行い、LED で含水率を表示する",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "電池",
+   "cloudIntegration": "ローカル表示のみ",
+   "api": "なし (公式記載なし)",
+   "price": "USD 125.00 (公式ショップ表示、品番 ED-0)",
+   "availabilityJapan": "直販(海外)",
+   "giteki": "なし",
+   "url": "https://lignomatusa.com/product/mini-ligno-ed/",
+   "factRef": "f-iot-005",
+   "notes": "2 年保証、LED 表示は永久保証。深部測定には外部電極接続口を持つ C モデル (MD/C、S/DC、DX/C) を選ぶと公式記載"
+  },
+  {
+   "id": "iot-muehlboeck-k5",
+   "name": "K5 drying management system",
+   "vendor": "Mühlböck",
+   "country": "オーストリア",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "乾燥機の制御・管理システム。測定点なしでの木材含水率制御、乾燥工程のグラフ/表表示、アラーム履歴、乾燥バッチ・パッケージ番号の管理、完了時刻の常時表示、IPPC/ISPM 処理に対応する",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "不明 (最新の IT プラットフォームとの互換性を記載)",
+   "api": "トレンド・アラームなどの CSV エクスポート (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし",
+   "url": "https://www.muehlboeck.com/en/drying-systems/drying-management-muehlboeck-k5-48594.html",
+   "factRef": "f-iot-020",
+   "notes": "自社の進行式乾燥機と他社製乾燥機の両方に対応と記載。13,000 基以上の乾燥システムの知見に基づくと記載"
+  },
+  {
+   "id": "iot-valutec-valmatics-4-0",
+   "name": "Valmatics 4.0",
+   "vendor": "Valutec",
+   "country": "スウェーデン",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "製材乾燥機の制御システム。シミュレーター (Valusim) と適応制御を組み合わせ、能力・品質・エネルギー消費を同時に最適化する。オペレーターは入口含水率と目標含水率を入力するだけで運転でき、ボイラー連携や電力スポット価格への適応機能が追加されている",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "不明",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし",
+   "url": "https://www.valutec.se/en/products/valmatics-4-0/",
+   "factRef": "f-iot-019",
+   "notes": "最新の Siemens PLC 技術ベース、2019 年発売、他社製を含む既設乾燥機にも後付けできると記載。Valutec Group は Addtech Group 傘下で 6,000 基以上の乾燥機納入と記載"
+  },
+  {
+   "id": "iot-wagner-l5300",
+   "name": "L5300 Industrial Handheld Wood Moisture Meter",
+   "vendor": "Wagner Meters",
+   "country": "米国",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "製材所・乾燥機向けの産業用ピンレス水分計。深さ 1 インチ (2.54 cm) の含水率を測定し、46 樹種を内蔵 (最大 100 件まで登録)。1 グループ 1,000 件×100 グループを保存し、ヒストグラム表示や連続測定 (毎秒 3 回) ができる",
+   "connectivity": [
+    "Bluetooth",
+    "USB"
+   ],
+   "power": "電池 (9V リチウムイオン充電池×2、連続約 28 時間)",
+   "cloudIntegration": "WoodStat Pro ソフトウェア (Android / iOS / macOS / Windows) に測定値を転送し、分析・レポート作成を行う (クラウド連携の記載なし)",
+   "api": "不明 (WoodStat Pro でのデータ転送・レポート共有を公式記載)",
+   "price": "USD 1,890.00 (公式ショップ表示)",
+   "availabilityJapan": "直販(海外)",
+   "giteki": "不明",
+   "url": "https://shop.wagnermeters.com/products/l5300-industrial-hand-held-wood-moisture-meter",
+   "factRef": "f-iot-002",
+   "notes": "iPhone/iPad は Bluetooth、Android/Mac/Windows は Bluetooth と USB の両方に対応。WoodStat Pro にはオプションの AI アシスタント (既定はオフ)。L722 スタックプローブを接続できる"
+  },
+  {
+   "id": "iot-wagner-omega-inline",
+   "name": "Omega In-Line Moisture Measurement System",
+   "vendor": "Wagner Meters",
+   "country": "米国",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "製材ラインに設置するインライン含水率測定システム。横送りではチェーン間に最大 8 個のセンサーを置いて通過する板を複数回測定し、規格外 (過乾燥・高含水) をマーキング装置やドロップアウトゲートに出力する。縦送り (端から端) センサーは毎秒 300 回以上測定し、板の長手方向の含水率分布を等級判定システムへ渡せる",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "オプションのデータ収集・分析ソフトウェアで全板の含水率データを収集し、乾燥機のホット/コールドスポット分析や仕入先分析に使う (クラウド連携の記載なし)",
+   "api": "不明 (自動等級判定システムへ高速データを連携できると記載、方式は未記載)",
+   "price": "要見積 (公式ページにカスタマイズした見積を提示すると記載)",
+   "availabilityJapan": "直販(海外)",
+   "giteki": "なし",
+   "url": "https://shop.wagnermeters.com/products/omega-in-line-moisture-measurement-system-data-analysis-software",
+   "factRef": "f-iot-004",
+   "notes": "通信方式・電源は公式ページに記載なし。耐候キャビネットに業界標準の I/O モジュールと産業用 LCD タッチパネルを備えると記載"
+  },
+  {
+   "id": "iot-wagner-orion-950",
+   "name": "Orion 950 Smart Pinless Wood Moisture Meter Kit",
+   "vendor": "Wagner Meters",
+   "country": "米国",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "ピンレス (非破壊) で木材の含水率を深さ 0.25 インチまたは 0.75 インチで測定する。内蔵の温湿度センサーで平衡含水率 (EMC) を自動計算し、OSB・MDF など非木材向けの相対測定モードも持つ",
+   "connectivity": [
+    "Bluetooth"
+   ],
+   "power": "電池 (9V 電池をキットに同梱)",
+   "cloudIntegration": "専用アプリ Woodshop MC / FloorSmart に Bluetooth で測定値を送信して記録する (クラウド連携の記載なし)",
+   "api": "不明 (公式記載はアプリ経由の記録のみ)",
+   "price": "USD 645.00 (公式ショップの定価表示、Orion 950 Smart Kit)",
+   "availabilityJapan": "直販(海外)",
+   "giteki": "不明",
+   "url": "https://wagnermeters.com/shop/orion-950-smart",
+   "factRef": "f-iot-001",
+   "notes": "7 年保証。現場校正用のオンデマンド校正器を同梱。公式ショップは国・地域に Japan (JPY) を選べる。技適の記載は確認できず"
+  },
+  {
+   "id": "iot-kett-hm-540",
+   "name": "木材水分計 HM-540",
+   "vendor": "ケット科学研究所",
+   "country": "日本",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "高周波容量式 (20MHz) の非破壊木材水分計。測定物に当てるだけで測定し、測定範囲 2〜150% (樹種による)、厚さ 10〜40mm と比重 0.1〜1.25 の補正、統計計算、上限アラーム、データメモリを持つ",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "電池 (9V 006P アルカリ×1)",
+   "cloudIntegration": "ローカル保存 (本体メモリ)",
+   "api": "不明",
+   "price": "¥148,000 (税別、公式ページの定価)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://www.kett.co.jp/products/hm-540",
+   "factRef": "f-iot-010",
+   "notes": "(公財) 日本住宅・木材技術センター認定機種。前機種 HM-520 は製品一覧で【販売終了】表記。標準誤差 0.5% 以下 (当社標準試料スギ・ヒノキ 20% 以下、乾燥法 JIS Z 2101:2009)"
+  },
+  {
+   "id": "iot-kett-mt-730",
+   "name": "木材水分計 MT-730",
+   "vendor": "ケット科学研究所",
+   "country": "日本",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "電気抵抗式 (針式) の木材水分計。16 種の木材を換算なしで測定し、6〜40% (広葉樹)、7〜40% (針葉樹)。平均値表示、自動温度補正、上限値アラーム、水分値補正 (-9.9〜+9.9%) を備える",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "電池 (1.5V 単3 アルカリ×6)",
+   "cloudIntegration": "ローカル表示のみ",
+   "api": "不明",
+   "price": "¥138,000 (税別、公式ページの定価)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://www.kett.co.jp/products/mt-730",
+   "factRef": "f-iot-011",
+   "notes": "前機種 MT-700 は製品一覧で【販売終了】表記。精度は 20% 未満 ±0.5%、20% 以上 ±2.0% (対基準抵抗)"
+  },
+  {
+   "id": "iot-kikukawa-hm9-ws",
+   "name": "非破壊式高周波木材水分計 HM9-WS Series",
+   "vendor": "菊川鉄工所",
+   "country": "日本",
+   "category": "木材水分計",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "ピンレス高周波式の木材水分計。樹種を選んで木材にタッチするだけで瞬時に測定し、21 段階の樹種チャンネル、バックライト付き表示、温度警告・測定範囲外のアラートを持つ。HM9-WS25 型は (公財) 日本住宅・木材技術センター認定機 (認定番号 1-19-001)",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "電池 (乾電池、専用ケースに収納と記載)",
+   "cloudIntegration": "ローカル表示のみ",
+   "api": "不明",
+   "price": "要見積 (資料請求)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://www.kikukawa.co.jp/product/841/",
+   "factRef": "f-iot-021",
+   "notes": "測定材に応じた 4 タイプ (HM9-WS13 型、HM9-WS25 型など)。1 週間程度の無料貸出しあり。校正用チェックボード PV-PP2 型は別売"
+  },
+  {
+   "id": "iot-braveridge-cropp-eltres-th",
+   "name": "CROPP 温湿度センサー ELTRES",
+   "vendor": "Braveridge",
+   "country": "日本",
+   "category": "温湿度・環境センサー",
+   "segment": "forest",
+   "useCases": [
+    "森林計測・リモートセンシング"
+   ],
+   "measures": "温度 (-10〜60℃) と湿度 (0〜100%RH) を測り、ルーター不要で ELTRES の長距離通信で送る",
+   "connectivity": [
+    "ELTRES"
+   ],
+   "power": "電池 (CR123A ×2、約 1.5 年・1 日 3 回送信)",
+   "cloudIntegration": "ELTRES IoT ネットワークサービス (ソニー) を利用",
+   "api": "不明",
+   "price": "単体価格は非公表 (農業IoT導入セット ELTRES は 80,000円 税抜)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.braveridge.com/product/archives/60",
+   "factRef": "f-iot-106",
+   "notes": "ELTRES IoT ネットワークサービスの契約が別途必要。原木土場・山林など電源の無い場所の環境計測に向く。"
+  },
+  {
+   "id": "iot-dragino-lht65n",
+   "name": "LHT65N",
+   "vendor": "Dragino",
+   "country": "中国",
+   "category": "温湿度・環境センサー",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "内蔵センサーで温度 (標準 ±0.3℃)・湿度 (標準 ±3%RH) を測り、外部温度センサー (-55〜125℃) も接続できる。Datalog 機能で圏外時の値を保持する",
+   "connectivity": [
+    "LoRaWAN"
+   ],
+   "power": "電池 (内蔵 2,400mAh 非充電、最長 10 年)",
+   "cloudIntegration": "標準の LoRaWAN ゲートウェイで動作 (LoRaWAN v1.0.3 Class A)。特定クラウドの記載なし",
+   "api": "AT コマンドで設定、LoRaWAN ダウンリンクで遠隔設定、プログラムポートでファームウェア更新 (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.dragino.com/products/temperature-humidity-sensor/item/224-lht65n.html",
+   "factRef": "f-iot-102",
+   "notes": "周波数帯は CN470/EU433/KR920/US915/EU868/AS923/AU915 から選択。日本向けは AS923。派生品 LHT65N-E5 (照度)・LHT65N-PIR などがある。"
+  },
+  {
+   "id": "iot-dragino-s31b-fe",
+   "name": "S31B-FE",
+   "vendor": "Dragino",
+   "country": "中国",
+   "category": "温湿度・環境センサー",
+   "segment": "distribution",
+   "useCases": [
+    "需要予測・在庫最適化"
+   ],
+   "measures": "周囲温度と相対湿度 (±2%RH) を測り LTE-M / NB-IoT で IoT サーバーへ送る。2.7 インチ電子ペーパー表示、しきい値アラーム。ゲートウェイ不要",
+   "connectivity": [
+    "LTE-M",
+    "NB-IoT",
+    "Bluetooth"
+   ],
+   "power": "電池 (内蔵 8,000mAh Li-SOCl2、最長 5 年)",
+   "cloudIntegration": "1T モデルは 1NCE SIM (10 年 500MB) 付属で ThingsEye サーバーに事前設定。GE モデルは SIM なし",
+   "api": "BLE で設定、OTA ファームウェア更新 (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.dragino.com/products/temperature-humidity-sensor/item/395-s31b-fe.html",
+   "factRef": "f-iot-103",
+   "notes": "Nordic nRF9151 モデム搭載。動作温度 0〜50℃。ページ更新 2026-09-15。日本の対応バンド・技適の記載なし。"
+  },
+  {
+   "id": "iot-elsys-ers-co2-lora",
+   "name": "ERS CO2 LoRa",
+   "vendor": "ELSYS",
+   "country": "スウェーデン",
+   "category": "温湿度・環境センサー",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "室内の CO2 濃度・温度・湿度・照度・人感 (PIR) を測る壁付け型。しきい値で LED の色が変わるトラフィックライト機能",
+   "connectivity": [
+    "LoRaWAN"
+   ],
+   "power": "電池 (最長 10 年、交換可能)",
+   "cloudIntegration": "LoRaWAN 準拠 (特定クラウドの記載なし)",
+   "api": "NFC でスマートフォンから設定 (サンプル間隔・暗号鍵など) (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.elsys.se/en/ers-co2/",
+   "factRef": "f-iot-104",
+   "notes": "NB-IoT/LTE-M 版 (ERS CO2 NB-IoT/LTE-M) と Lite 版・Display 版もラインアップ。周波数帯の記載なし。"
+  },
+  {
+   "id": "iot-milesight-em300-th",
+   "name": "EM300-TH",
+   "vendor": "Milesight",
+   "country": "中国",
+   "category": "温湿度・環境センサー",
+   "segment": "distribution",
+   "useCases": [
+    "需要予測・在庫最適化",
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "温度 (-30〜70℃、0〜70℃で±0.3℃) と湿度 (±3%RH) を測り LoRaWAN で送る。屋内外対応、IP67",
+   "connectivity": [
+    "LoRaWAN"
+   ],
+   "power": "電池 (ER18505 4,000mAh Li-SOCl2 ×1 で 5 年以上。電池ホルダー 2 本で 10 年以上)",
+   "cloudIntegration": "標準の LoRaWAN ゲートウェイ・ネットワークサーバーに準拠。Milesight Development Platform (RESTful API・Webhook) に対応",
+   "api": "Milesight Development Platform の RESTful API / Webhook、Payload Decoder 公開 (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.milesight.com/iot/product/lorawan-sensor/em300-th",
+   "factRef": "f-iot-100",
+   "notes": "LoRaWAN Class A (OTAA/ABP)。周波数帯と技適の記載は製品ページに無い (データシートで確認が必要)。"
+  },
+  {
+   "id": "iot-digital-matter-oyster3",
+   "name": "Oyster3 (LTE-M / NB-IoT)",
+   "vendor": "Digital Matter",
+   "country": "オーストラリア",
+   "category": "GPS・位置トラッカー",
+   "segment": "distribution",
+   "useCases": [
+    "物流・配送最適化"
+   ],
+   "measures": "非給電資産 (トレーラー・重機・資材) の屋外位置 (GPS/GLONASS/Galileo/BeiDou 同時測位、セルタワー位置)、移動検知、稼働時間、傾き・角度",
+   "connectivity": [
+    "LTE-M",
+    "NB-IoT"
+   ],
+   "power": "電池（単 3 形 ×3、ユーザー交換可、10 年以上と記載）",
+   "cloudIntegration": "不明（ページに連携先の明記なし）",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.digitalmatter.com/devices/oyster3/",
+   "factRef": "f-iot-202",
+   "notes": "IP68・IK07、動作温度 -30〜60℃。対応 LTE-M バンドに B1/B3/B8/B18/B19/B26/B28 を含む (技適の記載はなし)。ジオフェンスを端末に保持、盗難時の Recovery Mode。本社所在地はページ本文に明記なし。"
+  },
+  {
+   "id": "iot-sony-eltres-asset-tracker",
+   "name": "ELTRES Asset Tracker ETR-SU110",
+   "vendor": "ソニーネットワークコミュニケーションズ",
+   "country": "日本",
+   "category": "GPS・位置トラッカー",
+   "segment": "distribution",
+   "useCases": [
+    "物流・配送最適化"
+   ],
+   "measures": "パレット・シャーシなどの位置 (GNSS: GPS/GLONASS/QZSS)、3 軸加速度、バッテリー残量を ELTRES で送信",
+   "connectivity": [
+    "ELTRES",
+    "Bluetooth"
+   ],
+   "power": "電池（リチウム一次電池）",
+   "cloudIntegration": "ELTRES IoT ネットワークサービス（ソニーネットワークコミュニケーションズ）",
+   "api": "不明（アプリ連携実績ありと記載）",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり（在庫僅少と表示）",
+   "giteki": "不明（ELTRES 端末認証登録済の製品として掲載）",
+   "url": "https://eltres-iot.jp/product/product-027/",
+   "factRef": "f-iot-203",
+   "notes": "IP67、約 330 g、動作温度 -20〜60℃、取り外し検知ボタン付き。活用シーンにパレット・シャーシの位置管理、リース・レンタル機器の管理・盗難防止。掲載ページで在庫僅少と表示、問い合わせ先はオリックス。"
+  },
+  {
+   "id": "iot-soracom-gps-multi-unit",
+   "name": "GPS マルチユニット SORACOM Edition（バッテリー内蔵タイプ）スターターキット",
+   "vendor": "ソラコム（京セラ製ベース）",
+   "country": "日本",
+   "category": "GPS・位置トラッカー",
+   "segment": "distribution",
+   "useCases": [
+    "物流・配送最適化"
+   ],
+   "measures": "位置情報 (GPS・GLONASS・みちびき)、温度、湿度、加速度を 1 台で取得し SORACOM に送る",
+   "connectivity": [
+    "LTE-M"
+   ],
+   "power": "電池（充電式リチウムイオン、USB 給電 microUSB 端子）",
+   "cloudIntegration": "SORACOM プラットフォーム (SORACOM Harvest でデータ収集、SORACOM Lagoon でダッシュボード・通知)",
+   "api": "SORACOM 側のサービス (Harvest / Lagoon) で収集・可視化。デバイス単体の API 記載なし",
+   "price": "12,100 円 (スターターキット、送料別。税込/税抜の表記は本文で確認できず)",
+   "availabilityJapan": "国内販売あり（SORACOM IoT ストア）",
+   "giteki": "不明",
+   "url": "https://soracom.jp/store/5235/",
+   "factRef": "f-iot-200",
+   "notes": "京セラ製 GPS マルチユニットをベースにしたソラコム独自モデル。LTE Cat.M1 (B1/B8/B19/B26)、日本カバレッジ IoT SIM plan-D / plan-KM1 用。動作温度 -20〜60℃。外部給電タイプは取り扱い終了 (f-iot-201)。"
+  },
+  {
+   "id": "iot-impinj-r700",
+   "name": "Impinj R700 series RAIN RFID Reader",
+   "vendor": "Impinj",
+   "country": "米国",
+   "category": "RFID・バーコード",
+   "segment": "distribution",
+   "useCases": [
+    "需要予測・在庫最適化",
+    "物流・配送最適化"
+   ],
+   "measures": "ドックドア・コンベア・出口での UHF (RAIN) RFID タグ読み取り (最大 1,300 タグ/秒超)、リーダー上の 64 ビットエッジ処理で業務アプリを実行",
+   "connectivity": [
+    "Ethernet",
+    "Wi-Fi",
+    "USB"
+   ],
+   "power": "不明（本文に電源の明記なし）",
+   "cloudIntegration": "不明（クラウド接続のビジネスインテリジェンスと記載、具体名なし）",
+   "api": "Impinj IoT Device Interface (設定・タグデータ・証明書・イベント管理)、MQTT ネイティブ対応 (f-iot-232)",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.impinj.com/products/readers/impinj-r700",
+   "factRef": "f-iot-218",
+   "notes": "アップグレード版 R700 (処理能力 2 倍・メモリ 3 倍) を掲載。Gen2X 対応。アンテナハブで最大 32 アンテナ。Wi-Fi は USB アダプター経由。"
+  },
+  {
+   "id": "iot-latschbacher-signumat",
+   "name": "Signumat 木材識別タグ（Forestline / Industry Line）",
+   "vendor": "Latschbacher GmbH",
+   "country": "オーストリア",
+   "category": "RFID・バーコード",
+   "segment": "forest",
+   "useCases": [
+    "カーボン・トレーサビリティ"
+   ],
+   "measures": "丸太に打ち込む耐摩耗の識別タグ (連番・平文・バーコード印字、ガラス繊維強化プラスチックや亜鉛めっき鋼板)。Signumat ハンマーで打刻し原木の個体識別・入荷管理に使う",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "なし（受動タグ）",
+   "cloudIntegration": "WinforstPro 木材物流ソフト (同社) との連携を掲載",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし（無線機能を持たないタグ）",
+   "url": "https://www.latschbacher.com/en/tagging-technology/",
+   "factRef": "f-iot-224",
+   "notes": "バーコード付きタグは Industry Line (f-iot-225)。MDF・紙の製造工程で溶けるプラスチックタグや、単板製造の高温に耐えるタグがある。RFID 版の記載は公式ページで確認できなかった。"
+  },
+  {
+   "id": "iot-zebra-fx9600",
+   "name": "FX9600 固定型 RFID リーダー（FX9600-4 / FX9600-8）",
+   "vendor": "Zebra Technologies",
+   "country": "米国",
+   "category": "RFID・バーコード",
+   "segment": "distribution",
+   "useCases": [
+    "需要予測・在庫最適化",
+    "物流・配送最適化"
+   ],
+   "measures": "ドックドア・ポータルでの UHF RFID タグ一括読み取り (荷受け・棚入れ・ピッキング・出荷の自動化)、リーダー上で埋め込みアプリケーションを実行",
+   "connectivity": [
+    "Ethernet"
+   ],
+   "power": "PoE / PoE+ または 24V 電源",
+   "cloudIntegration": "不明（埋め込みアプリケーションをホスト）",
+   "api": "不明（埋め込みアプリケーションのホスティングに対応と記載）",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり（日本語公式ページ）",
+   "giteki": "不明",
+   "url": "https://www.zebra.com/jp/ja/products/rfid/rfid-readers/fx9600.html",
+   "factRef": "f-iot-217",
+   "notes": "4 ポートと 8 ポートのモデル。湿気・埃・高温・氷点下の環境に対応と記載。保証は出荷日から 1 年。"
+  },
+  {
+   "id": "iot-sato-cl4nx-j-plus",
+   "name": "スキャントロニクス CL4NX-J Plus シリーズ（RFID 対応モデルあり）",
+   "vendor": "サトー",
+   "country": "日本",
+   "category": "RFID・バーコード",
+   "segment": "distribution",
+   "useCases": [
+    "物流・配送最適化",
+    "需要予測・在庫最適化"
+   ],
+   "measures": "4 インチ幅の産業用ラベルプリンター。RFID (UHF/HF) ラベルのエンコードと印字、バーコード印字、予防保守機能",
+   "connectivity": [
+    "Ethernet",
+    "USB",
+    "Wi-Fi"
+   ],
+   "power": "不明（据置型プリンター、ページに明記なし）",
+   "cloudIntegration": "不明",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.sato.co.jp/products/printer/cl4nx-j-plus/",
+   "factRef": "f-iot-221",
+   "notes": "標準インターフェースは LAN・USB・NFC、COMBO ボード (IEEE1284・RS-232C・EXT) と無線 LAN ボードを選択、18 モデル (f-iot-222)。保証期間 5 年。RFID 対応の記載は製品一覧ページの説明文にある。"
+  },
+  {
+   "id": "iot-denso-wave-sp1",
+   "name": "RFID スキャナ SP1（SP1-QUBi）",
+   "vendor": "デンソーウェーブ",
+   "country": "日本",
+   "category": "RFID・バーコード",
+   "segment": "distribution",
+   "useCases": [
+    "需要予測・在庫最適化"
+   ],
+   "measures": "スマートフォン・タブレットと組み合わせる UHF 帯 RFID ハンディスキャナ。棚卸・入出荷検品で最大 700 タグ/秒、約 8 m の読み取り、特定タグの探索、個別読み書き",
+   "connectivity": [
+    "Bluetooth"
+   ],
+   "power": "電池（標準バッテリ約 4 時間 / 大容量バッテリ約 8 時間）",
+   "cloudIntegration": "不明（スマートデバイス側のアプリで利用）",
+   "api": "SDK 提供 (ペアリング用アプリは SDK に付属)、Android / iOS (MFi) 対応",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明（916.8〜920.8 MHz の 6 チャネルを使用と記載）",
+   "url": "https://www.denso-wave.com/ja/adcd/product/rfid/sp1.html",
+   "factRef": "f-iot-219",
+   "notes": "ISO/IEC 18000-63 Type C (EPCglobal Class1 Gen2) タグ対応、Bluetooth Ver2.1+EDR、IP54、内蔵メモリに最大 8 万タグを一時保存。"
+  },
+  {
+   "id": "iot-denso-wave-ur40",
+   "name": "UHF 帯 RF タグ定置式スキャナ UR40（1W・長距離タイプ）",
+   "vendor": "デンソーウェーブ",
+   "country": "日本",
+   "category": "RFID・バーコード",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT",
+    "物流・配送最適化"
+   ],
+   "measures": "FA・物流ラインの UHF RFID タグ定置読み取り (最大 8 m、600 タグ/秒)、外部入出力端子で入退検知センサー・回転灯と連携",
+   "connectivity": [
+    "Ethernet",
+    "USB"
+   ],
+   "power": "不明（入力電源の値は本文で取得できず）",
+   "cloudIntegration": "不明",
+   "api": "制御用 SDK (QBDirect ログイン後に無償提供)",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明（916.8〜920.8 MHz を使用と記載）",
+   "url": "https://www.denso-wave.com/ja/adcd/product/rfid/ur40.html",
+   "factRef": "f-iot-220",
+   "notes": "IP65。RS-232C も搭載。近接読み取り (5 mm〜50 cm) の UR50 (250 mW) が同シリーズ。"
+  },
+  {
+   "id": "iot-axis-p3265-lve",
+   "name": "AXIS P3265-LVE Dome Camera",
+   "vendor": "Axis Communications",
+   "country": "スウェーデン",
+   "category": "ネットワークカメラ",
+   "segment": "distribution",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "屋外 2MP ドームカメラ。ARTPEC-8 SoC のディープラーニング処理ユニットでエッジ解析 (AXIS Object Analytics)、Lightfinder 2.0・Forensic WDR・OptimizedIR で低照度撮影",
+   "connectivity": [
+    "Ethernet"
+   ],
+   "power": "PoE (IEEE 802.3af/802.3at Type 1)",
+   "cloudIntegration": "不明 (データシートに記載なし)",
+   "api": "ACAP (AXIS Camera Application Platform) でアプリ追加、VAPIX",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり (日本語製品ページあり)",
+   "giteki": "不明",
+   "url": "https://www.axis.com/products/axis-p3265-lve",
+   "factRef": "f-iot-317",
+   "factRefs": [
+    "f-iot-317",
+    "f-iot-318"
+   ],
+   "notes": "IP66・IK10・NEMA 4X。Zipstream (H.264/H.265)。製品ページ本文は JavaScript 描画のため出典はデータシート PDF。バリアント 9mm / 22mm。"
+  },
+  {
+   "id": "iot-raspberrypi-ai-camera",
+   "name": "Raspberry Pi AI Camera (Sony IMX500 搭載)",
+   "vendor": "Raspberry Pi Ltd",
+   "country": "英国",
+   "category": "ネットワークカメラ",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)",
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "Sony IMX500 インテリジェントビジョンセンサー (12MP) のセンサー内 AI プロセッサーで推論し、画像とメタデータを Raspberry Pi に出力するカメラモジュール",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "Raspberry Pi 本体から給電 (カメラコネクタ接続)",
+   "cloudIntegration": "不明 (製品概要 PDF に記載なし。製品ページには Sony AITRIOS で企業展開できる旨の記載があるが、ページ取得が不安定で出典に採用していない)",
+   "api": "Raspberry Pi カメラソフトウェアスタック (rpicam-apps / Picamera2) で独自モデルを配置",
+   "price": "不明 (製品概要 PDF に価格の記載なし)",
+   "availabilityJapan": "不明",
+   "giteki": "なし (無線機能なし)",
+   "url": "https://www.raspberrypi.com/products/ai-camera/",
+   "factRef": "f-iot-319",
+   "factRefs": [
+    "f-iot-319",
+    "f-iot-320"
+   ],
+   "notes": "少なくとも 2028 年 1 月まで生産継続 (製品概要 PDF)。全 Raspberry Pi に対応、基板外形は Camera Module 3 と同一。ネットワーク接続は Raspberry Pi 本体に依存。出典は datasheets.raspberrypi.com の製品概要 PDF (製品ページ HTML は取得時に 403 が出るため不採用)。"
+  },
+  {
+   "id": "iot-ipro-wv-x15301-z1ln",
+   "name": "WV-X15301-Z1LN",
+   "vendor": "i-PRO",
+   "country": "日本",
+   "category": "ネットワークカメラ",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "2MP(1080p) 10 倍ズームの屋外ハウジング一体 AI カメラ。AI アプリケーションを最大 9 つ搭載し、ナンバー認識 (停止〜60km/h)、AI 車両属性・人物属性識別、設置現場で追加学習する「AI 現場学習アプリケーション」をプリインストール",
+   "connectivity": [
+    "Ethernet"
+   ],
+   "power": "PoE (PoE+ IEEE802.3at / PoE++ IEEE802.3bt) または DC12V",
+   "cloudIntegration": "不明 (製品ページに記載なし。クラウドカメラサービス i-PRO Remo. の対応カメラ一覧は別ページ)",
+   "api": "PS-API、i-PRO カメラアプリケーション プラットフォーム (開発者用ポータル) の記載あり",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://i-pro.com/products_and_solutions/ja/surveillance/products/wv-x15301-z1ln",
+   "factRef": "f-iot-314",
+   "factRefs": [
+    "f-iot-314",
+    "f-iot-315",
+    "f-iot-349"
+   ],
+   "notes": "IP66/IP67/IK10、ONVIF プロファイル G/M/S/T 準拠。AI 処理と連携したスマートコーディングでデータ量削減。IR-LED は PoE++ 給電時にフル性能 (DC12V / PoE+ では制限)。"
+  },
+  {
+   "id": "iot-safie-go-ptz-ai",
+   "name": "Safie GO PTZ AI",
+   "vendor": "セーフィー",
+   "country": "日本",
+   "category": "ネットワークカメラ",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "エッジ AI 搭載の LTE クラウド PTZ カメラ。屋外での人物検出、危険・立入禁止エリアへの侵入検知とリアルタイム通知、人数カウント・滞留集計 (AI-App 人数カウント)、GPS で設置位置をマップ表示",
+   "connectivity": [
+    "LTE/5G"
+   ],
+   "power": "AC (AC 電源 100V、5m 屋外電源ケーブル付属)",
+   "cloudIntegration": "Safie クラウド録画サービス (メーカー独自クラウド)",
+   "api": "API 連携で工程管理システムとデータ連携が可能 (公式記載)",
+   "price": "要見積 (月額制レンタル。オートスナップショット／オートタイムラプス／AI-App 人数カウントが標準オプション)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://safie.jp/go/",
+   "factRef": "f-iot-303",
+   "factRefs": [
+    "f-iot-303",
+    "f-iot-304"
+   ],
+   "notes": "PTZ 機能 + GPS 搭載。IP66 防水・防塵。"
+  },
+  {
+   "id": "iot-safie-one",
+   "name": "Safie One",
+   "vendor": "セーフィー",
+   "country": "日本",
+   "category": "ネットワークカメラ",
+   "segment": "sales",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)",
+    "営業・接客AI"
+   ],
+   "measures": "店舗・事務所向けエッジ AI 搭載クラウドカメラ。人だけを検知する「人検知」を標準搭載しスマホに通知。オプション AI-App で通過人数カウント・来店客の年代・性別集計",
+   "connectivity": [
+    "Wi-Fi",
+    "Ethernet",
+    "LTE/5G"
+   ],
+   "power": "AC (付属 AC アダプター)、PoE (PoE-PD IEEE802.3af 準拠)",
+   "cloudIntegration": "Safie クラウド録画サービス (メーカー独自クラウド。AWS 上で運用し ISO/IEC 27017 認証を取得と記載)",
+   "api": "不明 (製品ページに記載なし。Safie Developers サイトあり)",
+   "price": "本体 初期費用 60,500円(税込)、月額利用料金 1,320円/月〜(税込、7〜365 日の録画プランで変動)。LTE ドック 初期費用 46,860円(税込、SIM 発行手数料 3,300円を含む)、月額 3,850円/月(税込)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://safie.jp/one/",
+   "factRef": "f-iot-305",
+   "factRefs": [
+    "f-iot-305",
+    "f-iot-306",
+    "f-iot-307",
+    "f-iot-308"
+   ],
+   "notes": "LTE はオプションの LTE ドック経由 (ドコモ系 MVNO、3G / 4G(LTE) B1/B3/B8/B18/B19/B26)。有線 LAN と無線 LAN の同時使用は不可 (自動切替)。"
+  },
+  {
+   "id": "iot-safie-pocket2",
+   "name": "Safie Pocket2",
+   "vendor": "セーフィー",
+   "country": "日本",
+   "category": "ネットワークカメラ",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "現場従事者が装着、または三脚・アタッチメントで簡易設置して撮影した映像・フルHD写真を LTE 経由で Safie クラウドに録画・共有する (クラウド保存 30 日間)",
+   "connectivity": [
+    "LTE/5G",
+    "Wi-Fi"
+   ],
+   "power": "電池 (充電式内蔵バッテリー。内蔵のみで最大 8 時間、Pocket2 Wide は最大 6 時間。モバイル充電器から給電可)",
+   "cloudIntegration": "Safie クラウド録画サービス (メーカー独自クラウド)",
+   "api": "Pocket2 製品ページに記載なし (Safie GO ページに API 連携の記載、Safie Developers サイトあり)",
+   "price": "要見積 (長期レンタル 最短 24 か月〜・短期レンタル 最短 1 か月〜。初期費用・月額利用料とも「お問い合わせください」)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://safie.jp/pocket2/",
+   "factRef": "f-iot-300",
+   "factRefs": [
+    "f-iot-300",
+    "f-iot-301"
+   ],
+   "notes": "シリーズに Safie Pocket2 Plus / Pocket2 Wide。IP67 防水・防塵、重量 約 160〜184g (バッテリー含む)。ドコモ系 MVNO の LTE (soft SIM、回線設定変更不可)、LTE または無線 LAN で伝送。バッテリー交換は有償。"
+  },
+  {
+   "id": "iot-soracom-soracam-atom-cam2",
+   "name": "ソラカメ (対応カメラ ATOM Cam 2)",
+   "vendor": "ソラコム",
+   "country": "日本",
+   "category": "ネットワークカメラ",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "Wi-Fi 接続の小型カメラ映像をクラウドに常時録画し、API 経由で映像を取得して自社システム連携・AI 解析に活用する",
+   "connectivity": [
+    "Wi-Fi"
+   ],
+   "power": "AC (電源と Wi-Fi があれば工事不要。電源・Wi-Fi のない環境向けに屋外スターターキット・ソーラーキットあり)",
+   "cloudIntegration": "ソラコムのクラウド型カメラサービス (Soracom Cloud Camera Services、メーカー独自クラウド)",
+   "api": "クラウドライセンスに API を標準提供 (公式記載)",
+   "price": "ATOM Cam 2 本体 4,730円 (初期費用、料金ページの例示)、クラウド常時録画ライセンス 7 日間プラン 月額 990円(税込)/台",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://sora-cam.com/",
+   "factRef": "f-iot-309",
+   "factRefs": [
+    "f-iot-309",
+    "f-iot-310",
+    "f-iot-311",
+    "f-iot-312",
+    "f-iot-313"
+   ],
+   "notes": "対応カメラに ATOM Cam Swing (例示 6,380円) と屋外対応モデル「ソラカメPro」。1 台から購入可、1 か月単位契約。ダム建設現場で API 連携して複数映像を一元管理した事例の記載あり。カメラ本体は ATOM tech 製。"
+  },
+  {
+   "id": "iot-biodatabank-canaria-plus",
+   "name": "熱中対策ウォッチ カナリア Plus",
+   "vendor": "Biodata Bank",
+   "country": "日本",
+   "category": "ウェアラブル・安全",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "暑い環境での暑熱リスクの傾向 (深部体温の上昇) を検知し、音・光・振動で装着者に注意喚起する腕装着型デバイス",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "電池 (充電不要、5 か月使い切り。電池交換不可)",
+   "cloudIntegration": "なし (通信機能なし。使用後に回収して再資源化)",
+   "api": "なし",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし (Wi-Fi / Bluetooth などの通信機能を持たない)",
+   "url": "https://biodatabank.co.jp/canaria/",
+   "factRef": "f-iot-322",
+   "factRefs": [
+    "f-iot-322",
+    "f-iot-323"
+   ],
+   "notes": "IP67 防塵・防水、耐熱 80℃、耐振動・耐衝撃。医療機器ではない。防爆仕様ではない。建設現場・鉄道施設での導入コメントを掲載。"
+  },
+  {
+   "id": "iot-nttpc-mimamori-gajumaru",
+   "name": "みまもりがじゅ丸 (活動量計 + 通信機 / SIM 一体型スマートウォッチ01)",
+   "vendor": "NTTPCコミュニケーションズ",
+   "country": "日本",
+   "category": "ウェアラブル・安全",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "専用ウェアラブル (活動量計) で作業者の脈拍と位置情報を取得し、いつもと違う脈拍の発生や所在をダッシュボードでリアルタイム確認。API で自社サービスに取り込める",
+   "connectivity": [],
+   "power": "電池 (通信機は標準 / 大容量バッテリーモデル、充電器別売)",
+   "cloudIntegration": "NTTPC のサービス基盤 (ダッシュボード、API 機能)",
+   "api": "API 機能あり (脈拍・位置情報を自社サービスに取り込み)",
+   "price": "初期料金 0円。基本 月額 20,000円(税込、活動量計 10 個まで登録)、追加 活動量計 1 個あたり 月額 2,000円(税込)、活動量計 1 個 月額 3,000円(税込)、専用 SIM 初期 3,000円(税込)・月額 600円(税込)。SIM タイプ 2 標準プラン 月額 3,750円(税込、活動量計 1 個)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.nttpc.co.jp/service/gajumaru/",
+   "factRef": "f-iot-328",
+   "factRefs": [
+    "f-iot-328"
+   ],
+   "notes": "NETIS 登録 (HK-190006-VE)。ひとつの通信機で複数の活動量計と通信。SIM 一体型デバイス (NTT ドコモ提供「スマートウォッチ01」) は端末単体で通信。通信方式 (LTE 等) の明記はページ上になく connectivity は空にした。ヘルスケアサービスで医療機器ではない。"
+  },
+  {
+   "id": "iot-ntt-tx-hitoe-tx02",
+   "name": "hitoe 計測サービス for Cloud (ウェアラブル生体・環境センサー TX02 + hitoe 専用ベルト)",
+   "vendor": "NTTテクノクロス (hitoe は東レ・NTT の登録商標)",
+   "country": "日本",
+   "category": "ウェアラブル・安全",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "hitoe 専用ベルトから衣服内温度/湿度、心拍数、RRI、加速度、歩数などを計測し、スマートフォン経由でクラウドにアップロードしてリアルタイムに可視化する",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "NTTテクノクロスのクラウド (管理画面の利用に Power BI アカウントが必要)",
+   "api": "記載なし (既存システムとの連携は要相談)",
+   "price": "サービス初期費用 1 アカウント 10,000円(税別)、月額 1 アカウント 20,000円(税別、最小 10 アカウント)、センサー TX02 レンタル 月額 1 台 500円(税別)、専用ベルト (hitoe) は別売",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.ntt-tx.co.jp/products/lifesupport_solution/",
+   "factRef": "f-iot-329",
+   "factRefs": [
+    "f-iot-329",
+    "f-iot-330"
+   ],
+   "notes": "TX02 は 63×36×9mm・12g のレンタル品。スマートフォンとの通信方式はページに明記なし。医療機器ではなく熱中症の予測・診断には使用不可。暑熱対策向けは「hitoe 暑さ対策サービス for Cloud」(別ページ、WBGT 測定・心拍測定・緊急連絡)。"
+  },
+  {
+   "id": "iot-ubiteq-work-mate",
+   "name": "Work Mate (安全見守りサービス、ウォッチ型 / リストバンド型デバイス)",
+   "vendor": "ユビテック",
+   "country": "日本",
+   "category": "ウェアラブル・安全",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "心拍センサー付きウェアラブルで作業者のバイタル変化を取得し、熱中症対策のアラートを通知。スマートウォッチや設置型ゲートウェイ・温湿度センサーから位置情報を取得",
+   "connectivity": [
+    "Bluetooth",
+    "Wi-Fi"
+   ],
+   "power": "電池 (充電式バッテリー)",
+   "cloudIntegration": "Work Mate クラウド (メーカー独自)",
+   "api": "不明",
+   "price": "要見積 (料金ページなし。資料請求・問い合わせ)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://workmate.ubiteq.co.jp/",
+   "factRef": "f-iot-324",
+   "factRefs": [
+    "f-iot-324",
+    "f-iot-325",
+    "f-iot-326",
+    "f-iot-327"
+   ],
+   "notes": "超軽量・小型デバイスは総重量 17g (本体 5g)、Bluetooth Low Energy (転送範囲 10m)、光学式心拍センサー。画面操作対応デバイスは 41g、Bluetooth 5.0、Wi-Fi 802.11b/g/n でスマートフォン不要構成が可能。2025-05-13 に 2 段階アラートで熱中症対策機能を強化 (労働安全衛生規則改正対応) のプレスリリース。"
+  },
+  {
+   "id": "iot-braveridge-pilez-lte-router",
+   "name": "PILEz 外部給電型 LTEルーター",
+   "vendor": "Braveridge",
+   "country": "日本",
+   "category": "ゲートウェイ・ルーター",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "Bluetooth LE センサーのデータを中継し LTE で双方向通信するルーター。BraveGATE 経由で Webhook・API によりデータ取得と機器制御ができる",
+   "connectivity": [
+    "LTE/5G",
+    "Bluetooth"
+   ],
+   "power": "DC 5V (AC アダプター付属)、内蔵電池",
+   "cloudIntegration": "IoT プラットフォーム BraveGATE (契約が必要)",
+   "api": "Webhook でデータ取得、API でデバイス制御 (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.braveridge.com/product/archives/64",
+   "factRef": "f-iot-117",
+   "notes": "Bluetooth Core 5.0 Long Range。動作温度 -10〜50℃。Braveridge 製 BLE デバイスと BraveGATE 契約が別途必要。ソーラーパネル一体型モデルもある。"
+  },
+  {
+   "id": "iot-milesight-ug65",
+   "name": "UG65",
+   "vendor": "Milesight",
+   "country": "中国",
+   "category": "ゲートウェイ・ルーター",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "屋内 LoRaWAN ゲートウェイ。NXP クアッドコアと SX1302 搭載、Ethernet・セルラー・Wi-Fi のバックホール、内蔵ネットワークサーバー (FUOTA・マルチキャスト)",
+   "connectivity": [
+    "LoRaWAN",
+    "Ethernet",
+    "LTE/5G",
+    "Wi-Fi"
+   ],
+   "power": "PoE (PoE PD)、USB Type-C、DC ジャック",
+   "cloudIntegration": "主要な LoRaWAN ネットワークサーバーと互換。Milesight Development Platform / DeviceHub",
+   "api": "HTTP API、MQTT API、Web、CLI (SSH/Telnet)、SNMP (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.milesight.com/iot/product/lorawan-gateway/ug65",
+   "factRef": "f-iot-111",
+   "notes": "セルラーは北米ネットワーク認証の記載。BACnet / Modbus による BMS 連携を記載。周波数帯・技適はデータシートで確認が必要。"
+  },
+  {
+   "id": "iot-teltonika-rut956",
+   "name": "RUT956",
+   "vendor": "Teltonika Networks",
+   "country": "リトアニア",
+   "category": "ゲートウェイ・ルーター",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "産業用セルラールーター。4G LTE (Cat 4)/3G/2G・Wi-Fi・有線 WAN の自動フェイルオーバー、GNSS、RS232/RS485 と入出力で現場機器を接続する",
+   "connectivity": [
+    "LTE/5G",
+    "Wi-Fi",
+    "Ethernet",
+    "RS-485/Modbus"
+   ],
+   "power": "不明 (製品ページに記載なし)",
+   "cloudIntegration": "Teltonika RMS (Remote Management System) で遠隔管理",
+   "api": "RutOS で機器制御・自動化・イベント通知 (公式記載)。Modbus 等の詳細はデータシート参照",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://teltonika-networks.com/products/routers/rut956",
+   "factRef": "f-iot-107",
+   "notes": "価格・技適の記載なし。SORACOM の公式手順書に同社 RUT240 の設定例があり、国内利用の実績がある。"
+  },
+  {
+   "id": "iot-centurysys-ma-x300",
+   "name": "FutureNet MA-X300 シリーズ (MA-X320/L 等)",
+   "vendor": "センチュリー・システムズ",
+   "country": "日本",
+   "category": "ゲートウェイ・ルーター",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT",
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "Linux 系 IoT ゲートウェイ。マルチキャリア LTE/3G Cat.4、Ether・RS-232・RS-485・DIO・USB2.0・SD を標準搭載、eSIM オプション、WireGuard・シリアル変換の GUI 設定",
+   "connectivity": [
+    "LTE/5G",
+    "Ethernet",
+    "RS-485/Modbus",
+    "USB"
+   ],
+   "power": "DC 12〜24V (変動電源対応)、瞬時停電バックアップ",
+   "cloudIntegration": "AWS IoT Greengrass 認定デバイス、SORACOM ブート機能 (キッティング自動化)",
+   "api": "Linux 上でアプリ開発可、GUI 設定画面、常時コンソールログ保存 (公式記載)",
+   "price": "オープンプライス (要見積)",
+   "availabilityJapan": "国内代理店あり",
+   "giteki": "あり",
+   "url": "https://www.centurysys.co.jp/products/linuxserver/max300s.html",
+   "factRef": "f-iot-113",
+   "notes": "仕様表に技適等各種認証番号を記載。MA-X320/GL は海外対応。英国 PSTI 法適合 (JC-STAR 相互承認) ラベル。販売代理店・製品取扱店経由で購入。"
+  },
+  {
+   "id": "iot-soracom-onyx",
+   "name": "SORACOM Onyx LTE USB モデム",
+   "vendor": "ソラコム",
+   "country": "日本",
+   "category": "ゲートウェイ・ルーター",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "Linux ホストに USB で挿してセルラー接続を追加する無線認証済み LTE Cat.4 USB モデム (Quectel EG25-G)。外部アンテナ用 CRC9 ×2",
+   "connectivity": [
+    "LTE/5G",
+    "USB"
+   ],
+   "power": "USB給電",
+   "cloudIntegration": "SORACOM プラットフォーム (SORACOM SIM と組み合わせて利用)",
+   "api": "不明",
+   "price": "要見積 (ストアの価格表示は本文に出ず確認できず)",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://soracom.io/store/onyx-dongle/",
+   "factRef": "f-iot-116",
+   "notes": "LTE-FDD B1/B3/B8/B18/B19/B28 など日本キャリアのバンドを含む。製品として無線認証済みと記載 (国の記載なし)。soracom.jp の日本語製品ページは JavaScript 描画で本文を照合できない。"
+  },
+  {
+   "id": "iot-yamaha-nvr510",
+   "name": "NVR510",
+   "vendor": "ヤマハ",
+   "country": "日本",
+   "category": "ゲートウェイ・ルーター",
+   "segment": "sales",
+   "useCases": [
+    "営業・接客AI"
+   ],
+   "measures": "小規模拠点向けギガアクセス VoIP ルーター。小型 ONU とひかり電話に対応し 1 台で拠点ネットワークを構築、VPN 接続",
+   "connectivity": [
+    "Ethernet"
+   ],
+   "power": "AC",
+   "cloudIntegration": "該当なし (ネットワーク機器)",
+   "api": "不明",
+   "price": "希望小売価格 84,700円 (税込)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://network.yamaha.com/products/routers/nvr510/index",
+   "factRef": "f-iot-109",
+   "notes": "2016年9月発売。無線機能なし (技適の記載なし)。展示場・営業所の回線集約に使える。"
+  },
+  {
+   "id": "iot-moxa-uc-8200",
+   "name": "UC-8200 シリーズ (UC-8210 / UC-8220)",
+   "vendor": "Moxa",
+   "country": "台湾",
+   "category": "エッジAI計算機",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "Arm Cortex-A7 デュアルコア 1GHz の産業用 IIoT ゲートウェイ。LTE Cat.4 内蔵モデル、RS-232/422/485・Gigabit Ethernet×2・CAN でフィールドデータを収集・処理する",
+   "connectivity": [
+    "LTE/5G",
+    "Ethernet",
+    "RS-485/Modbus",
+    "Wi-Fi"
+   ],
+   "power": "DC 12〜48 V",
+   "cloudIntegration": "不明 (製品ページに記載なし)",
+   "api": "Moxa Industrial Linux 3 (Debian 11)",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり (日本語製品ページあり)",
+   "giteki": "不明",
+   "url": "https://www.moxa.com/en/products/industrial-computing/arm-based-computers/uc-8200-series",
+   "factRef": "f-iot-340",
+   "factRefs": [
+    "f-iot-340",
+    "f-iot-341",
+    "f-iot-342"
+   ],
+   "notes": "動作温度 -40〜85℃ (LTE 有効時 -40〜70℃)。IEC 62443-4-2 SL2 認証。LTE バンドは US / EU / APAC 版 (APAC 版は Band 1/3/5/8/9/18/19/26/28)。Wi-Fi は Mini PCIe モジュールで対応。"
+  },
+  {
+   "id": "iot-nvidia-jetson-orin-nano-super-devkit",
+   "name": "Jetson Orin Nano Super Developer Kit",
+   "vendor": "NVIDIA",
+   "country": "米国",
+   "category": "エッジAI計算機",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)",
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "最大 67 TOPS の AI 推論性能を持つ小型エッジコンピューター。ビジョントランスフォーマー、LLM、VLM などの生成 AI モデルをローカル実行する",
+   "connectivity": [],
+   "power": "不明 (ページ本文に記載なし)",
+   "cloudIntegration": "なし (ローカル推論。クラウド連携は任意)",
+   "api": "NVIDIA AI ソフトウェア (JetPack) と AI ソフトウェアエコシステム",
+   "price": "249 USD (米国価格、NVIDIA 日本語ページ記載)",
+   "availabilityJapan": "国内代理店あり (NVIDIA 認定販売代理店から購入できると記載)",
+   "giteki": "不明",
+   "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/",
+   "factRef": "f-iot-332",
+   "factRefs": [
+    "f-iot-332",
+    "f-iot-333"
+   ],
+   "notes": "従来の Jetson Orin Nano Developer Kit もソフトウェア更新で Super 化 (40→67 TOPS、メモリ帯域 68→102 GB/s)。I/O 構成はページ本文に出ず connectivity は空にした。"
+  },
+  {
+   "id": "iot-raspberrypi-ai-hat-plus",
+   "name": "Raspberry Pi AI HAT+ (13 TOPS / 26 TOPS)",
+   "vendor": "Raspberry Pi Ltd",
+   "country": "英国",
+   "category": "エッジAI計算機",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)",
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "Raspberry Pi 5 に PCIe Gen3 で接続する Hailo-8L (13 TOPS) / Hailo-8 (26 TOPS) NPU 拡張ボード。物体検出・セグメンテーション・姿勢推定などをカメラソフトウェアスタック上で実行する",
+   "connectivity": [
+    "なし"
+   ],
+   "power": "Raspberry Pi 5 本体から給電",
+   "cloudIntegration": "なし",
+   "api": "Raspberry Pi OS が NPU を自動認識し rpicam-apps が対応 (製品概要 PDF)",
+   "price": "不明 (製品ページは「70 USD から」と表示するが、ページ取得が不安定なため出典に採用せず。製品概要 PDF に価格の記載なし)",
+   "availabilityJapan": "不明",
+   "giteki": "なし (無線機能なし)",
+   "url": "https://www.raspberrypi.com/products/ai-hat/",
+   "factRef": "f-iot-335",
+   "factRefs": [
+    "f-iot-335",
+    "f-iot-336"
+   ],
+   "notes": "製品概要 PDF は 2024 年 10 月発行。製品ページ (取得時に 403 が出ることがあり出典不採用) には動作温度 0〜50℃、2030 年 1 月まで生産継続の記載。Raspberry Pi 5 本体は別売。"
+  },
+  {
+   "id": "iot-siemens-simatic-iot2050",
+   "name": "SIMATIC IOT2050",
+   "vendor": "Siemens",
+   "country": "ドイツ",
+   "category": "エッジAI計算機",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "機械・生産データを現場で収集・処理・保存し、ローカルまたはクラウドのシステムへ転送する IoT ゲートウェイ。Texas Instruments ARM プロセッサー、2GB DDR4 メモリ",
+   "connectivity": [
+    "Ethernet",
+    "RS-485/Modbus"
+   ],
+   "power": "不明",
+   "cloudIntegration": "Siemens Industrial Edge 連携、クラウドシステムへの転送",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.siemens.com/global/en/products/automation/pc-based/iot-gateways/simatic-iot2050.html",
+   "factRef": "f-iot-339",
+   "factRefs": [
+    "f-iot-339"
+   ],
+   "notes": "mPCIe ポート (無線カード用)、Gbit LAN、USB×2、シリアル×1、Arduino ポート×1。専用 AI アクセラレーターの記載はなく、IoT ゲートウェイ兼エッジ処理機として扱う。既存の制御ハードウェア・ソフトウェアを変更せず後付けできると記載。"
+  },
+  {
+   "id": "iot-atmark-armadillo-iot-g4",
+   "name": "Armadillo-IoT ゲートウェイ G4",
+   "vendor": "アットマークテクノ",
+   "country": "日本",
+   "category": "エッジAI計算機",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT",
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "NXP i.MX 8M Plus (Cortex-A53 1.6GHz×4、NPU 内蔵) 搭載の IoT ゲートウェイ。顔認識・人物検知などのエッジ AI 処理、フル HD H.264 エンコード/デコード、収集データを LTE / WLAN でクラウド送信",
+   "connectivity": [
+    "LTE/5G",
+    "Wi-Fi",
+    "Ethernet"
+   ],
+   "power": "不明",
+   "cloudIntegration": "AWS IoT Core / Azure IoT Hub への接続 Howto あり (EdgeLock SE050 使用)",
+   "api": "不明",
+   "price": "要見積 (ページ本文に価格の記載なし)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://armadillo.atmark-techno.com/armadillo-iot-g4",
+   "factRef": "f-iot-343",
+   "factRefs": [
+    "f-iot-343",
+    "f-iot-344"
+   ],
+   "notes": "開発セットは LTE+WLAN / WLAN / LAN モデル (LTE Cat.4)。Gigabit Ethernet×2、HDMI 出力、USB 3.0。ファンレス・アルミケースで -20〜+70℃ (LAN モデル)。量産時はボード単体モデルも選択可。製造・建築業向け AI ソリューションでの採用を記載。"
+  },
+  {
+   "id": "iot-contec-dx-u2100",
+   "name": "DX-U2100 (エッジAIコンピュータ DX-U2000 シリーズ、Jetson Orin Nano 搭載)",
+   "vendor": "コンテック",
+   "country": "日本",
+   "category": "エッジAI計算機",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)",
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "NVIDIA Jetson Orin Nano (8GB 40 TOPS / 4GB 20 TOPS、INT8) 搭載のファンレス産業用エッジ AI コンピューター。4G LTE Cat.4 通信モデルを選択でき、電断プロテクトでシャットダウン不要の電源断運用",
+   "connectivity": [
+    "LTE/5G"
+   ],
+   "power": "DC (DC 電源。24VDC AC-DC 電源ユニットはオプション)",
+   "cloudIntegration": "不明",
+   "api": "JetPack / Jetson Linux (L4T) プレインストール",
+   "price": "要見積 (「価格・オプション」ページに価格の数値記載なし)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.contec.com/jp/products-services/edge-computing/embedded-computers/ai-computers/dx-u2100/",
+   "factRef": "f-iot-346",
+   "factRefs": [
+    "f-iot-345",
+    "f-iot-346",
+    "f-iot-347",
+    "f-iot-348"
+   ],
+   "notes": "動作周囲温度 -20〜60℃。Super Mode 対応。型番例 DX-U2100-4G3M0823 (8GB RAM / 1TB SSD / 4G LTE CAT4)。上位に DX-U2200 (Jetson Orin NX、最大 100 TOPS)、旧 DX-U1200 (Xavier NX)。有線 LAN の仕様はページ本文で確認できず connectivity に含めていない。"
+  },
+  {
+   "id": "iot-acsl-soten",
+   "name": "SOTEN (蒼天)",
+   "vendor": "ACSL",
+   "country": "日本",
+   "category": "ドローン",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)",
+    "森林計測・リモートセンシング"
+   ],
+   "measures": "4K 動画・2,000 万画素静止画の空撮 (標準カメラ)。赤外線+可視カメラ、マルチスペクトルカメラ、光学ズームカメラにワンタッチ交換可。最大飛行時間 25 分 (標準カメラ搭載・風速 8 m/s)、最大伝送距離 4 km、最大対気速度 15 m/s (ページ記載)",
+   "connectivity": [
+    "LTE/5G"
+   ],
+   "power": "電池 (94Wh バッテリー)",
+   "cloudIntegration": "不明 (LTE 通信モジュールでインターネット経由の操縦に対応、LTE 通信専用 VPN アプリを使用)",
+   "api": "不明",
+   "price": "オープン価格 (代理店販売、ページの FAQ に記載)",
+   "availabilityJapan": "国内販売あり (国産機、代理店経由)",
+   "giteki": "不明 (リモート ID 対応の記載はあるが技適の記載は本文にない)",
+   "url": "https://product.acsl.co.jp/product/post-369/",
+   "factRef": "f-iot-405",
+   "notes": "ISO15408 に基づくセキュリティ対策 (データ漏洩・乗っ取り耐性) を施した国産小型空撮ドローン。L14 (標準モデル) と L22 (LTE モデル)。GPS+QZSS (みちびき) +SLAS/SBAS 対応、防塵防水 IP43。2021 年 12 月受注開始。企業サイト acsl.co.jp の製品一覧には載っておらず、製品サイト product.acsl.co.jp に詳細がある。"
+  },
+  {
+   "id": "iot-dji-matrice-350-rtk",
+   "name": "Matrice 350 RTK",
+   "vendor": "DJI",
+   "country": "中国",
+   "category": "ドローン",
+   "segment": "forest",
+   "useCases": [
+    "森林計測・リモートセンシング",
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "ペイロード (Zenmuse L2 等) を搭載した空撮・LiDAR 計測のプラットフォーム。最大飛行時間 55 分、保護等級 IP55 (ページ記載)",
+   "connectivity": [],
+   "power": "電池",
+   "cloudIntegration": "不明 (DJI 公式サイトには DJI FlightHub 2 の案内あり。機種ページ本文に連携先の明記なし)",
+   "api": "不明 (DJI 公式サイトに Cloud API / Payload SDK の案内あり)",
+   "price": "要見積 (DJI 正規代理店から注文)",
+   "availabilityJapan": "国内代理店あり",
+   "giteki": "不明",
+   "url": "https://enterprise.dji.com/jp/matrice-350-rtk",
+   "factRef": "f-iot-401",
+   "notes": "映像伝送は DJI O3 Enterprise 伝送 (ページ記載)。後継上位機として DJI Matrice 400 が同サイトに掲載されている。技適の記載なし。"
+  },
+  {
+   "id": "iot-dji-matrice-4e",
+   "name": "Matrice 4E (DJI Matrice 4シリーズ)",
+   "vendor": "DJI",
+   "country": "中国",
+   "category": "ドローン",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)",
+    "森林計測・リモートセンシング"
+   ],
+   "measures": "空撮画像の取得・マッピングと、レーザー距離計によるスマートな検出・測定 (Matrice 4T はサーマル対応モデル)",
+   "connectivity": [],
+   "power": "電池",
+   "cloudIntegration": "不明 (DJI 公式サイトには DJI FlightHub 2 / DJI Terra / Cloud API の案内あり。機種ページ本文に連携先の明記なし)",
+   "api": "不明 (DJI 公式サイトに Cloud API / Mobile SDK / Payload SDK の案内あり)",
+   "price": "要見積 (代理店販売)",
+   "availabilityJapan": "国内代理店あり",
+   "giteki": "不明",
+   "url": "https://enterprise.dji.com/jp/matrice-4-series",
+   "factRef": "f-iot-400",
+   "notes": "Matrice 4T と Matrice 4E の 2 機種で構成するコンパクトな産業用マルチセンサードローン。ページは製品デモ・トライアルの申込フォームと代理店相談を案内する。通信方式 (機体と送信機の間の DJI 独自伝送) は本文に記載がないため connectivity は空にした。技適の記載なし。"
+  },
+  {
+   "id": "iot-dji-zenmuse-l2",
+   "name": "Zenmuse L2",
+   "vendor": "DJI",
+   "country": "中国",
+   "category": "ドローン",
+   "segment": "forest",
+   "useCases": [
+    "森林計測・リモートセンシング"
+   ],
+   "measures": "LiDAR 点群 (検知範囲 250 m @反射率10%・100 klx、450 m @反射率50%・0 klx、5 リターン) と 4/3 型 CMOS RGB マッピングカメラ画像。垂直精度 4 cm・水平精度 5 cm、一回の飛行で 2.5 km2 をカバー (ページ記載)",
+   "connectivity": [],
+   "power": "電池 (搭載する機体から給電)",
+   "cloudIntegration": "DJI Terra で点群のライブビューとワンクリック一括処理 (ページ記載)",
+   "api": "不明 (DJI 公式サイトに Payload SDK の案内あり)",
+   "price": "要見積 (DJI 正規代理店から注文)",
+   "availabilityJapan": "国内代理店あり",
+   "giteki": "不明",
+   "url": "https://enterprise.dji.com/jp/zenmuse-l2",
+   "factRef": "f-iot-402",
+   "notes": "Matrice 350 RTK / Matrice 400 向けの LiDAR ペイロード。後継の Zenmuse L3 が同サイトに掲載されている。森林の地形・樹冠計測に使う構成の代表例。"
+  },
+  {
+   "id": "iot-leica-blk360-g2",
+   "name": "Leica BLK360 G2",
+   "vendor": "Leica Geosystems",
+   "country": "スイス",
+   "category": "3Dスキャナー・計測",
+   "segment": "site",
+   "useCases": [
+    "BIM・CAD連携AI",
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "3D 点群 (680,000 点/秒、スキャン設定 7/13/30/75 秒、フルドームスキャン 20 秒) と 1,300 万画素カメラ×4 による 5 ブラケット HDR 球面画像。VIS (Visual Inertial System) で現場でスキャンを自動事前合成。本体 155×80 mm、バッテリー込み約 850 g (ページ記載)",
+   "connectivity": [
+    "Wi-Fi",
+    "USB"
+   ],
+   "power": "電池",
+   "cloudIntegration": "Reality Cloud Studio, powered by HxDR に直接アップロード (OBJ 自動変換・クラウド表示)。Cyclone FIELD 360 / Cyclone REGISTER 360 PLUS と連携 (ページ記載)",
+   "api": "E57 ファイル書き出し (無料アプリ BLK Live、iOS/Android)。SDK の記載なし",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり (ライカジオシステムズの日本語公式サイト)",
+   "giteki": "不明",
+   "url": "https://leica-geosystems.com/ja-jp/products/laser-scanners/scanners/blk360",
+   "factRef": "f-iot-406",
+   "notes": "従来型 BLK360 の後継 (5 倍以上高速とページ記載)。住宅の竣工・既存建物の実測やリフォーム前の現況取得に使う小型スキャナーの代表例。公式オンラインショップ (shop.leica-geosystems.com) は 403 で本文を確認できず。"
+  },
+  {
+   "id": "iot-matterport-pro3",
+   "name": "Matterport Pro3",
+   "vendor": "Matterport",
+   "country": "米国",
+   "category": "3Dスキャナー・計測",
+   "segment": "sales",
+   "useCases": [
+    "営業・接客AI",
+    "BIM・CAD連携AI"
+   ],
+   "measures": "屋外を含む空間の 3D スキャンによる高精度デジタルツイン (バーチャルツアー) 生成。数値仕様 (LiDAR 範囲・精度) はページに記載なし",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "Matterport のクラウドサービス (デジタルツイン生成・公開。サイトに料金設定ページあり)",
+   "api": "不明 (このページには記載なし)",
+   "price": "3,995 USD から (公式サイト表示。税金と送料はチェックアウト時に計算)",
+   "availabilityJapan": "直販(海外) (日本語サイトから購入、USD 表示)",
+   "giteki": "不明",
+   "url": "https://matterport.com/ja/pro3",
+   "factRef": "f-iot-409",
+   "notes": "Pro2 の後継。住宅の完成物件・モデルハウスの VR 内見用に使う 3D カメラの代表例。公式ページ (matterport.com/ja/cameras/pro3-3D-camera) は 404 で、/ja/pro3 が現行 URL。"
+  },
+  {
+   "id": "iot-trimble-x9",
+   "name": "Trimble X9",
+   "vendor": "Trimble",
+   "country": "米国",
+   "category": "3Dスキャナー・計測",
+   "segment": "site",
+   "useCases": [
+    "BIM・CAD連携AI"
+   ],
+   "measures": "3D レーザースキャン: スキャン速度 最大 1000 kHz、測距範囲 0.6〜150 m、スキャン時間 1〜6 分、距離ノイズ <1.5 mm @30 m (反射率 80%)、3D 点精度 3.0 mm @20 m、IP55、同軸 10 MP カメラ×3 (ページ記載)",
+   "connectivity": [
+    "Wi-Fi"
+   ],
+   "power": "不明",
+   "cloudIntegration": "Trimble Perspective (現場: Windows タブレット / Perspective Mobile) で WLAN 接続、Trimble Business Center / Trimble RealWorks (オフィス) (ページ記載)",
+   "api": "不明",
+   "price": "要見積 (Core LT / Core / Premium のライセンスプラン制)",
+   "availabilityJapan": "不明 (英語ページのみ確認。日本語ページは 404)",
+   "giteki": "不明",
+   "url": "https://geospatial.trimble.com/en/products/hardware/trimble-x9",
+   "factRef": "f-iot-410",
+   "notes": "Core LT (0.6〜40 m)、Core (0.6〜80 m)、Premium (0.6〜150 m) の 3 構成を同一機で選べる。測量・建築施工・モニタリング用途をページに列挙。"
+  },
+  {
+   "id": "iot-lixil-life-assist-2",
+   "name": "ライフアシスト2 ホームデバイス (LS250)",
+   "vendor": "LIXIL",
+   "country": "日本",
+   "category": "スマートホーム・HEMS",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "住宅設備・家電・各種センサ・カメラと通信して操作/制御するゲートウェイ。ECHONET Lite 機器対応 (最大 100 クラス)、ホームデバイス 1 台で複数台の給湯器の消費電力量を計測、専用アプリでの遠隔操作・スマートスピーカー音声操作・ルール設定の一括操作 (ページ記載)",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "ECHONET Lite 機器 (最大 100 クラス)、スマートスピーカー (Google、Amazon。Works with Alexa 認定)、専用アプリ Life Assist2。対応機器は電動シャッター・ガレージシャッター・リフォームシャッター・玄関ドア/引戸の電気錠 (FamiLock)",
+   "api": "不明",
+   "price": "要見積 (ページに価格記載なし。毎月の使用料は不要と記載)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.lixil.co.jp/lineup/smarthome/lifeassist2/product/homedevice/",
+   "factRef": "f-iot-419",
+   "notes": "ホームデバイスの規格コード Z-A001-XAAA、型番 LS250 (リリースバージョン M)。ECHONET Lite 規格認証・AIF 仕様認証登録番号 GZ-000769、GZ-000942。通信方式 (無線/有線 LAN) の明記がなく、他社製ルーター利用時は BUFFALO 製ルーター配下のアクセスポイントとして接続する案内がある。"
+  },
+  {
+   "id": "iot-nature-remo-e2",
+   "name": "Nature Remo E2",
+   "vendor": "Nature",
+   "country": "日本",
+   "category": "スマートホーム・HEMS",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "電力消費量、買電/売電量、蓄電池の充放電量、太陽光発電量、EV 充放電量、エコキュートの稼働状態/残湯量、エネファーム発電量、スマート分電盤の電力消費量の見える化と、蓄電池・V2H・エコキュート・給湯器の操作/自動制御 (ページ記載)",
+   "connectivity": [
+    "Wi-Fi",
+    "Wi-SUN"
+   ],
+   "power": "AC (コンセント直挿し、工事不要)",
+   "cloudIntegration": "Nature のスマホアプリ/クラウド、ECHONET Lite 対応機器 (メーカーを問わない)、スマートメーター B ルート、Amazon Echo Show 連携",
+   "api": "不明 (このページには記載なし)",
+   "price": "49,940 円 (税込)",
+   "availabilityJapan": "国内販売あり (公式サイト直販)",
+   "giteki": "不明",
+   "url": "https://nature.global/nature-remo-e/",
+   "factRef": "f-iot-415",
+   "notes": "無線 LAN IEEE 802.11 b/g/n (2.4GHz のみ)、Wi-SUN (920MHz 帯特定小電力無線) で B ルート接続。IPA の JC-STAR ★1 に適合。「みらいエコ住宅 2026 事業」GX 志向型住宅の高度エネルギーマネジメント要件に該当する製品と記載。B ルート利用には電力会社発行の ID/パスワードが必要。"
+  },
+  {
+   "id": "iot-nature-remo-nano",
+   "name": "Nature Remo nano",
+   "vendor": "Nature",
+   "country": "日本",
+   "category": "スマートホーム・HEMS",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "赤外線リモコン家電 (エアコン・テレビ・照明など) のスマホ操作・音声操作 (Alexa / Google アシスタント)、Matter 経由で Apple HomePod 接続 (ページ記載)",
+   "connectivity": [
+    "Wi-Fi",
+    "Zigbee/Matter"
+   ],
+   "power": "USB給電 (USB Type-C)",
+   "cloudIntegration": "Nature のスマホアプリ/クラウド、Alexa・Google アシスタント、Matter (Apple Home)",
+   "api": "不明 (このページには記載なし)",
+   "price": "4,980 円 (税込)",
+   "availabilityJapan": "国内販売あり (公式サイト直販)",
+   "giteki": "不明",
+   "url": "https://nature.global/nature-remo-nano/",
+   "factRef": "f-iot-416",
+   "notes": "Matter 対応は Wi-Fi 経由で、Matter を通して操作できる家電は 3 台まで (ページ記載)。無線 LAN は 2.4GHz のみ対応。シリーズ累計販売台数 70 万台突破と記載。"
+  },
+  {
+   "id": "iot-switchbot-hub3",
+   "name": "SwitchBot ハブ3",
+   "vendor": "SwitchBot",
+   "country": "中国",
+   "category": "スマートホーム・HEMS",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "赤外線家電の集約操作 (約 101,000 以上のリモコンを収録)、付属ケーブルの温湿度センサーによる温湿度計測、人感センサー、Matter デバイスの管理、ディスプレイに天気・温湿度を表示、Fire TV / Apple TV / Android TV のリモコン (ページ記載)",
+   "connectivity": [
+    "Wi-Fi",
+    "Bluetooth",
+    "Zigbee/Matter"
+   ],
+   "power": "USB給電",
+   "cloudIntegration": "SwitchBot アプリ/クラウド、Matter、Alexa・Siri・Google Home、Apple Home、Home Assistant 認証対応 (サイト記載)",
+   "api": "不明 (このページには記載なし)",
+   "price": "16,980 円 (税込)",
+   "availabilityJapan": "国内販売あり (日本公式サイト直販)",
+   "giteki": "不明",
+   "url": "https://www.switchbot.jp/products/switchbot-hub3",
+   "factRef": "f-iot-417",
+   "notes": "ハブ2・ハブミニ (Matter 対応) の上位機。各部屋の CO2 センサー・温湿度計と連動して表示できる。SwitchBot の日本法人は SWITCHBOT 株式会社。"
+  },
+  {
+   "id": "iot-panasonic-aiseg3",
+   "name": "AiSEG3",
+   "vendor": "パナソニック (Panasonic Electric Works)",
+   "country": "日本",
+   "category": "スマートホーム・HEMS",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "HEMS: AI による発電量・消費電力の予測と太陽光・蓄電池・EV など家全体の機器の最適制御、電力の見える化・ピーク抑制、温度・湿度・CO2 の見える化と機器制御、気象警報連動 (電気・お湯の備え、シャッター閉)、停電時の電力配分、火災時の照明一括点灯 (ページ記載)",
+   "connectivity": [
+    "Wi-Fi",
+    "Ethernet",
+    "Wi-SUN"
+   ],
+   "power": "AC (AC アダプタ同梱モデルと壁付電源同梱モデル)",
+   "cloudIntegration": "ECHONET Lite / ECHONET Lite AIF 対応機器 (他社製エアコン・エコキュート・エネファーム・蓄電システム・電気錠など対応商品一覧あり)、スマート HEMS サービスアプリ・AiSEG アプリ (CLUB Panasonic 会員登録)",
+   "api": "不明",
+   "price": "希望小売価格 (税抜・工事費別): MKN7140 92,200 円 (7 型モニター付・AC アダプタ同梱)、MKN7141 102,000 円 (7 型モニター付・壁付電源同梱)、MKN706 / MKN707 (ゲートウェイ型、MKN707 は集合住宅用) 62,400 円",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www2.panasonic.biz/jp/densetsu/aiseg3/",
+   "factRef": "f-iot-412",
+   "notes": "通信仕様は無線 LAN・有線 LAN・ECHONET Lite・ECHONET Lite AIF・Wi-SUN (B ルート) (f-iot-413)。前機種 AiSEG2 は 2026 年 9 月生産終了予定 (f-iot-414)。ゲートウェイ型 MKN706 は 2026 年 1 月 21 日発売。2027 年 1 月に AiSEG3 のバージョンアップを予定。「みらいエコ住宅 2026 事業」の補助金要件に対応。旧 AiSEG (MKN700・MKN702) のサーバーサービスは 2026 年 3 月 17 日に終了。"
+  },
+  {
+   "id": "iot-sekisuihouse-pfh-touch",
+   "name": "PLATFORM HOUSE touch (プラットフォームハウスタッチ)",
+   "vendor": "積水ハウス",
+   "country": "日本",
+   "category": "スマートホーム・HEMS",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "住環境モニタリング (室内と屋外の温度・湿度のグラフ表示、暑さアラーム)、セルフホームセキュリティ (窓センサー設置の窓・窓カギ・玄関錠の状態確認と警戒 ON・通知)、わが家リモコン (玄関錠・窓シャッター・エアコン・床暖房・照明スイッチ・給湯の湯はりの遠隔操作)、家族の帰宅・外出通知 (ページ記載)",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "積水ハウスのスマホアプリ/クラウドサービス (図面から家の状態にアクセス)。異常検知時に ALSOK が駆けつけるオプションサービス",
+   "api": "不明",
+   "price": "月額 2,000 円 (税込 2,200 円)。駆けつけホームセキュリティ込みは税込 5,060 円 (ページ記載)",
+   "availabilityJapan": "国内販売あり (積水ハウスの住宅向け。所定の仕様とインターネット常時接続環境が必要)",
+   "giteki": "不明",
+   "url": "https://www.sekisuihouse.co.jp/pfh/",
+   "factRef": "f-iot-420",
+   "notes": "住宅会社が自社住宅向けに提供するサービス (機器単体販売ではない)。第 16 回キッズデザイン賞受賞。PFH touch を体験できる展示場一覧を 2026 年 1 月現在として掲載。"
+  },
+  {
+   "id": "iot-switchbot-water-leak-detector",
+   "name": "SwitchBot 水漏れセンサー",
+   "vendor": "SwitchBot",
+   "country": "中国",
+   "category": "構造・地盤モニタリング",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "水滴・浸水の検知 (本体上部と底の計 4 つのセンサー、水位 0.5 mm から)。最大 100 dB の警報音、アプリ・メールで家族全員へ通知、Alexa 音声通知 (ページ記載)",
+   "connectivity": [
+    "Wi-Fi",
+    "Bluetooth"
+   ],
+   "power": "電池 (単 4 電池×2、電池寿命最大 2 年)",
+   "cloudIntegration": "SwitchBot アプリ/クラウド (ハブ不要で外出先から確認)、Alexa、プラグミニ・見守りカメラとの連動",
+   "api": "不明 (このページには記載なし)",
+   "price": "2,480 円 (税込)",
+   "availabilityJapan": "国内販売あり (日本公式サイト直販)",
+   "giteki": "不明",
+   "url": "https://www.switchbot.jp/products/switchbot-water-leak-detector",
+   "factRef": "f-iot-427",
+   "notes": "2.4GHz Wi-Fi と Bluetooth Low Energy 4.2 以降。IP67 の防水構造。Wi-Fi が不安定な場合は自動で Bluetooth に切替。1 m の延長コード付きモデル (水漏れセンサー (コード付き)) あり。住宅の床下・水回りの漏水検知用途として本カテゴリに分類した。"
+  },
+  {
+   "id": "iot-oyo-clinopole-neo",
+   "name": "クリノポールNEO",
+   "vendor": "応用地質",
+   "country": "日本",
+   "category": "構造・地盤モニタリング",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "地盤の傾斜変動 (分解能 0.001°、センサー部を地表面下 80 cm に埋設して温度影響を抑制)。コントローラー 1 台にセンサー最大 20 台で多点・面的監視 (ページ記載)",
+   "connectivity": [
+    "Bluetooth",
+    "LTE-M"
+   ],
+   "power": "電池 (専用リチウム電池、最長 5 年間交換不要)",
+   "cloudIntegration": "メーカーのクラウドにコントローラー経由で転送 (ページでは「クラウド」と記載。i-SENSOR cloud は 2026 年 10 月 22 日付でサービス一時停止の案内あり)",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.oyo.co.jp/services/products-list/landslide-monitoring/clinopole-neo/",
+   "factRef": "f-iot-423",
+   "notes": "西日本高速道路エンジニアリング中国と応用地質の共同開発製品。センサー寸法 φ26 mm×850 mm。宅地造成・斜面を伴う住宅地の地盤監視に使える土砂災害監視機器。i-SENSOR cloud 一時停止の案内はトップページのリンク文字列で確認し、本文は未確認。"
+  },
+  {
+   "id": "iot-oyo-integral-water-level-lite",
+   "name": "インテグラル水位計Lite",
+   "vendor": "応用地質",
+   "country": "日本",
+   "category": "構造・地盤モニタリング",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "水位 0〜10 m (真水、大気圧 1013.25 hPa 時) の長期観測。上限/下限閾値の超過で測定間隔を変更、16 Mbit フラッシュメモリ (約 16,000 件) (ページ記載)",
+   "connectivity": [
+    "LTE-M"
+   ],
+   "power": "電池 (専用リチウム電池)",
+   "cloudIntegration": "通信部に SIM カード実装済み (通信会社との契約不要)。遠隔監視装置 i-SENSOR2 シリーズのメールサービスに関する案内あり",
+   "api": "不明",
+   "price": "要見積 (初期費用は従来型の 1/2 と記載)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.oyo.co.jp/services/products-list/landslide-monitoring/integral-water-level-meter-lite/",
+   "factRef": "f-iot-425",
+   "notes": "本体 約 W130×D43.8×H175 mm、IP67 相当、単管取付バンド付属。海水・汽水・下水・化学液では使用不可。i-SENSOR2 シリーズのメールサービスについて 2026 年 9 月に「最終報」の案内が製品一覧に掲載されている (内容は未確認)。"
+  },
+  {
+   "id": "iot-oyo-kansuitch",
+   "name": "冠すいっち",
+   "vendor": "応用地質",
+   "country": "日本",
+   "category": "構造・地盤モニタリング",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "冠水 (水没) の検知 (フロースイッチの ON/OFF)。ため池・河川・堤防・アンダーパス・排水溝に設置し、冠水時に指定サーバーへ即時送信。通信部 1 台にセンサー 3 台まで接続 (ページ記載)",
+   "connectivity": [
+    "LTE-M"
+   ],
+   "power": "電池 (リチウム電池パック 3V、監視モードで 1 日 1 回送信ならおよそ 5 年)",
+   "cloudIntegration": "指定サーバー / クラウドへ冠水情報を送信。ハザードcam (LTE カメラ) と連動して現地画像を自動撮影",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.oyo.co.jp/services/products-list/flood-monitoring/flood-sensor/",
+   "factRef": "f-iot-424",
+   "notes": "パケット通信 LTE (CAT-M1)。通信部 W130×H325×D50 mm、センサー部 W80×H80×D50 mm・1.1 kg。エッジコンピューティングでセンシングモードを自動変更して省電力化。資材置き場・現場の浸水監視に流用できる。"
+  },
+  {
+   "id": "iot-hakusan-su501",
+   "name": "有線LAN地震計 センサ部 SU501",
+   "vendor": "白山工業",
+   "country": "日本",
+   "category": "構造・地盤モニタリング",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "建物振動の 3 成分加速度 (水平 2・鉛直 1)。サーボ型加速度センサ内蔵、測定レンジ ±4G (オフセット 1G 含む)、デルタシグマ型 24 ビット A/D、測定インターバル 0.0006 gal、微小振動まで計測可 (ノイズレベルは SU201 の 1/10 以下) (ページ記載)",
+   "connectivity": [
+    "Ethernet"
+   ],
+   "power": "PoE (IEEE802.3af、給電タイプ B 推奨)",
+   "cloudIntegration": "記録部 LU201 / LU301 に LAN 接続 (HTTP・NTP クライアント)",
+   "api": "HTTP・NTP クライアント (記録部経由)",
+   "price": "オープン価格 (ページに「価格 オープン」と記載)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明 (有線 LAN 機器)",
+   "url": "https://www.hakusan.co.jp/products/keisoku/su501.html",
+   "factRef": "f-iot-422",
+   "notes": "東京計器製のサーボ加速度計を使用。LAN ケーブル 1 本で設置 (PoE 受電)、推奨 PoE HUB は BUFFALO BS-POE-2008MR。カスケード接続非対応。寸法 140×140×58 mm・約 800 g、防水性なし、標準センサ SU201 と同寸法。"
+  },
+  {
+   "id": "iot-komatsu-forest-smart-forestry",
+   "name": "Smart Forestry（Fleet Monitoring / Vision / Precision、旧 MaxiFleet）",
+   "vendor": "Komatsu Forest AB",
+   "country": "スウェーデン",
+   "category": "建機・車両テレマティクス",
+   "segment": "forest",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)",
+    "カーボン・トレーサビリティ"
+   ],
+   "measures": "ハーベスタ・フォワーダの稼働率・稼働状態・位置、燃料消費と生産量の比較、区域ごとの生産量 (樹種・仕分け) のリアルタイム共有、RTK 衛星測位による数 cm 精度の機械位置と丸太位置、遠隔サポート・遠隔操作",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "Komatsu Forest のクラウドサービス (Smart Forestry、インターネット接続のある任意の端末で利用)",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.komatsuforest.com/services/smart-forestry",
+   "factRef": "f-iot-206",
+   "notes": "MaxiFleet の全機能を含む新コンセプトとして Smart Forestry に移行 (f-iot-207)。StanForD 形式の記載は公式ページで確認できなかった。改称時期の日付はページ本文で確認できず。"
+  },
+  {
+   "id": "iot-ponsse-manager",
+   "name": "PONSSE Manager（Manager Standard / Manager Pro、PONSSE Data API）",
+   "vendor": "Ponsse Plc",
+   "country": "フィンランド",
+   "category": "建機・車両テレマティクス",
+   "segment": "forest",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)",
+    "カーボン・トレーサビリティ"
+   ],
+   "measures": "林業機械の生産量 (樹種・仕分け・本数・平均材積)、稼働時間、燃料消費、走行距離、機械位置と走行軌跡、丸太の集積位置、CO2 排出量レポート、整備カレンダー",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "Ponsse のクラウド (PONSSE Manager、PC・タブレット・スマートフォンで利用)",
+   "api": "PONSSE Data API でクラウドから機械データを直接取得 (f-iot-210)。シフト表は Excel へワンクリック出力",
+   "price": "Manager Standard 無料、Manager Pro 月額 50 ユーロ/台 (Ponsse 直販時。現地通貨・税・手数料が加わる場合あり)",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://manager2.ponsse.com",
+   "factRef": "f-iot-208",
+   "notes": "価格は f-iot-209。Manager Pro は 3 か月無料トライアルあり。本文に MOM ファイル受信前でも他ソースの生産データを表示する旨の記載がある。Data API の出典 (news.ponsse.com) は本文にソフトハイフンを含むため anchor にもそのまま含めた。"
+  },
+  {
+   "id": "iot-isuzu-mimamori",
+   "name": "MIMAMORI（車載機 type_CD / type_S / type_L）",
+   "vendor": "いすゞ自動車",
+   "country": "日本",
+   "category": "建機・車両テレマティクス",
+   "segment": "distribution",
+   "useCases": [
+    "物流・配送最適化"
+   ],
+   "measures": "トラックのデジタコ (日報・動態・労務管理・省燃費運転) とドラレコ (リアルタイム映像、最大 6 台のカメラ) を通信でリアルタイムに結合",
+   "connectivity": [],
+   "power": "不明（車載機）",
+   "cloudIntegration": "いすゞ MIMAMORI サービス (クラウド型運行管理、MIMAMORI D アプリ)",
+   "api": "不明",
+   "price": "要見積（公式ページに月額利用料 (台あたり・税込) と車載機価格の表があるが画像のため本文で数値を確認できず）",
+   "availabilityJapan": "国内販売あり（いすゞ販売店）",
+   "giteki": "不明",
+   "url": "https://www.isuzu.co.jp/cv/cost/mimamori/",
+   "factRef": "f-iot-211",
+   "notes": "22.0 年式以降の GIGA、23.0 年式以降の ELF/FORWARD は type_CD、それ以前のいすゞ車と他社車両は type_S / type_L。車載機は取付料金別、リースパッケージあり。通信方式の明記なし。"
+  },
+  {
+   "id": "iot-komatsu-komtrax",
+   "name": "KOMTRAX",
+   "vendor": "コマツ (Komatsu)",
+   "country": "日本",
+   "category": "建機・車両テレマティクス",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "建設機械の位置、稼働時間 (サービスメーター)、実燃料消費・平均燃料消費・燃料残量、作業モード別稼働時間、警告・異常コード、メンテナンス通知、ナイトロック等",
+   "connectivity": [
+    "衛星"
+   ],
+   "power": "不明（機械搭載ユニット、ページに明記なし）",
+   "cloudIntegration": "Komtrax データセンター / Komtrax Web サイト（メーカー独自）",
+   "api": "不明（Web サイト・スマートフォン・タブレットで閲覧）",
+   "price": "無料（機械の耐用期間中無料と記載）",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.komatsu.com/en/komtrax",
+   "factRef": "f-iot-204",
+   "notes": "コマツ公式グローバルサイト (英語) を出典にした。komatsu.jp に KOMTRAX の日本語ページを見つけられなかった。燃料盗難アラートは KOMTRAX version 5.0 搭載機のみ。"
+  },
+  {
+   "id": "iot-hitachi-consite",
+   "name": "ConSite（ConSite データレポート / ConSite Pocket / ConSite OIL / ConSite Shot）",
+   "vendor": "日立建機",
+   "country": "日本",
+   "category": "建機・車両テレマティクス",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "建設機械の月次稼働情報レポートと緊急アラームレポート、オイル状態の見守り (ConSite OIL)、日常点検・レンタル入出庫 (ConSite Shot)",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "日立建機のサービス基盤（レポート配信、ConSite Pocket スマートフォンアプリ）",
+   "api": "不明",
+   "price": "要見積（ページに記載なし）",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.hitachicm.com/global/jp/solution-linkage/consite/",
+   "factRef": "f-iot-205",
+   "notes": "通信方式・機械側端末の仕様はページに記載なし。データレポートページには利用者の声 (無操作時間比率・PWR/ECO モード比率の監視) が掲載されている。"
+  },
+  {
+   "id": "iot-brookhuis-timber-grader-mtg",
+   "name": "Timber Grader MTG",
+   "vendor": "Brookhuis Applied Technologies",
+   "country": "オランダ",
+   "category": "製材・検品装置",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)"
+   ],
+   "measures": "構造用製材の強度・剛性を判定するハンドヘルド機。トリガーで木材に音波を発生させて音響応答を測り、専用ソフトが製品データと組み合わせて動的ヤング率 (MOE) と強度等級を算出する。針葉樹・広葉樹の両方に対応",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "専用ソフトウェアで判定 (連携先の記載なし)",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "不明",
+   "url": "https://www.brookhuis.com/wood-product-strength-grading-handheld",
+   "factRef": "f-iot-018",
+   "notes": "無線式ハンドヘルドと記載 (無線方式は未記載)。バッチ処理の MTG Batch、インラインの MTG eScan がある"
+  },
+  {
+   "id": "iot-carbotech-prograder",
+   "name": "ProGrader",
+   "vendor": "Carbotech (旧 Autolog)",
+   "country": "カナダ",
+   "category": "製材・検品装置",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)"
+   ],
+   "measures": "プレーナー直後に設置する自動等級判定の最適化システム。従来の等級判定員の配置の一部または全部を置き換え、1 年未満の投資回収例があると記載",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "不明",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし",
+   "url": "https://www.autolog.com/en/prograder",
+   "factRef": "f-iot-029",
+   "notes": "autolog.com は Carbotech ブランドで表示 (フッターに © 2026 Carbotech)。既設プレーナーミルに設置できると記載。センサー構成の詳細は公式ページに記載なし"
+  },
+  {
+   "id": "iot-microtec-goldeneye-702",
+   "name": "Goldeneye 702",
+   "vendor": "MiCROTEC",
+   "country": "イタリア",
+   "category": "製材・検品装置",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)"
+   ],
+   "measures": "散乱レーザー・3D レーザー・カラー・X 線を組み合わせた針葉樹向け多センサー品質スキャナー。グリーン/ドライ/プレーナーミルと二次加工で板の 4 面の品質を判定し、0.8 秒未満で最適化する。深層学習 AI (MiCROTEC Ai) を統合する",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "不明 (MiCROTEC Connect による丸太から板までのトレーサビリティを記載)",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし",
+   "url": "https://www.microtec.eu/en/products/goldeneye-702",
+   "factRef": "f-iot-024",
+   "notes": "等級判定の監視・改善機能 QC Assist。iF DESIGN AWARD 2022 受賞と記載。横送り型は Goldeneye 900 (Goldeneye Transverse)"
+  },
+  {
+   "id": "iot-microtec-logeye",
+   "name": "Logeye",
+   "vendor": "MiCROTEC",
+   "country": "イタリア",
+   "category": "製材・検品装置",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)"
+   ],
+   "measures": "丸太用の多センサー実形状・品質スキャナー。レーザー・カラーカメラ・X 線・ステレオスコピーをモジュール構成で組み合わせ、樹皮上/樹皮下の直径・長さ・材積・曲がり・テーパーを測定し、丸太の選別・等級判定・歩留まり最適化・トラッキングを行う",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "不明 (MiCROTEC Connect で土場から製材ラインまでトレース)",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし",
+   "url": "https://www.microtec.eu/en/products/logeye",
+   "factRef": "f-iot-026",
+   "notes": "寸法モジュールは最大直径 800〜1200mm。CT Log と組み合わせて板の由来 (丸太・位置) を追跡できると記載"
+  },
+  {
+   "id": "iot-microtec-woodeye",
+   "name": "Woodeye",
+   "vendor": "MiCROTEC",
+   "country": "イタリア",
+   "category": "製材・検品装置",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)"
+   ],
+   "measures": "広葉樹向けの多センサー品質スキャナー。4 面のカメラとセンサーで材の全体像を作り、顧客固有の等級・切断・仕分けルールに基づく判断をミリ秒単位で行う。床材・家具・窓部材向けの最適化を行う",
+   "connectivity": [],
+   "power": "不明",
+   "cloudIntegration": "不明",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "不明",
+   "giteki": "なし",
+   "url": "https://www.microtec.eu/en/products/woodeye",
+   "factRef": "f-iot-025",
+   "notes": "旧 WoodEye (スウェーデン) 系の製品。広葉樹用途 30 年以上の経験と記載"
+  },
+  {
+   "id": "iot-kikukawa-define",
+   "name": "合板仕上・AI検査ライン Define",
+   "vendor": "菊川鉄工所",
+   "country": "日本",
+   "category": "製材・検品装置",
+   "segment": "mill",
+   "useCases": [
+    "木材検品・等級判定(画像)"
+   ],
+   "measures": "合板の正寸カット、パンク/厚みチェック、AI による板面・側面検査を行い、投入から積み取りまで全自動で処理する合板仕上システム。人の目では見つけにくい NG を検出して品質検査を行う",
+   "connectivity": [],
+   "power": "不明 (産業設備)",
+   "cloudIntegration": "不明",
+   "api": "不明",
+   "price": "要見積 (資料請求)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://www.kikukawa.co.jp/products-ct/plywood/",
+   "factRef": "f-iot-023",
+   "notes": "日本木工機械展技術優秀賞受賞と公式記載。個別の製品詳細ページはなくカテゴリページに掲載"
+  },
+  {
+   "id": "iot-shelly-pro-3em",
+   "name": "Shelly Pro 3EM",
+   "vendor": "Shelly (Allterco Robotics)",
+   "country": "ブルガリア",
+   "category": "電力・エネルギー計測",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "DIN レール取付の三相電力量計。CT (非接触) で相ごとの電圧・電流・有効/皮相電力と積算電力量を測定し、1 分間隔のデータを 45 日以上本体に保存する。位相順序エラー検出、精度クラス B (有効電力)、Matter 対応",
+   "connectivity": [
+    "Wi-Fi",
+    "Ethernet",
+    "Bluetooth"
+   ],
+   "power": "AC (仕様表に AC/DC 電源電圧の記載)",
+   "cloudIntegration": "Shelly Cloud、またはローカル LAN/Wi-Fi で単独動作。MQTT / HTTP / WebSocket 経由で他のクラウドやホームオートメーションに接続でき、受信接続は TLS 対応",
+   "api": "MQTT / HTTP (RPC) / WebSocket、組み込み Web UI、公式 CLI ツール (GitHub) あり",
+   "price": "公式ショップに日本円表示あり (製品ページが JS 描画のため金額は本文照合できず)",
+   "availabilityJapan": "直販(海外)",
+   "giteki": "不明",
+   "url": "https://www.shelly.com/products/shelly-pro-3em-120a",
+   "factRef": "f-iot-030",
+   "notes": "リレーは内蔵せず、Shelly Pro Addon で接触器制御。Pro RS485 Addon で Modbus RTU クライアント機能 (API 文書)。120A と 400A (Pro3EM400) の CT 版。公式ショップは Japan (JPY) を選べるが技適の記載は確認できず"
+  },
+  {
+   "id": "iot-mitsubishi-ecomonitorlight",
+   "name": "エネルギー計測ユニット EcoMonitorLight (EMU4-BD1A-MB / EMU4-HD1A-MB)",
+   "vendor": "三菱電機",
+   "country": "日本",
+   "category": "電力・エネルギー計測",
+   "segment": "mill",
+   "useCases": [
+    "乾燥・製造工程IoT"
+   ],
+   "measures": "表示一体型のエネルギー計測ユニット。電力量などの計測・設定・表示を 1 台で行い、高機能品は三相 4 線 440V 直接入力、高調波計測、バンド監視 (負荷電流波形の逸脱監視)、アラーム回数監視を持つ。相線式・定格電圧の自動識別、DIN レール取付",
+   "connectivity": [
+    "RS-485/Modbus"
+   ],
+   "power": "AC (補助電源定格 100〜240V)",
+   "cloudIntegration": "ロギングユニット (EMU4-LM) や通信ユニットで上位システムに拡張。MODBUS 対応データ収集ソフトウェアで設定・モニタ・ロギング・帳票出力",
+   "api": "MODBUS RTU (標準搭載)",
+   "price": "標準価格 (税別) EMU4-BD1A-MB (経済品) 22,000 円 / EMU4-HD1A-MB (高機能品) 35,000 円 (2023 年 1 月発行カタログ)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://www.mitsubishielectric.co.jp/fa/products/pmng/ems/pmerit/ecomonitor_light/ecomonitor_Light_1.html",
+   "factRef": "f-iot-031",
+   "notes": "2023 年 1 月のカタログでリニューアル品 (バックライト追加・設定簡素化・設備監視機能) と記載、外形・取付寸法は変更なし。電圧入力なしで電流のみから簡易計測する機能あり"
+  },
+  {
+   "id": "iot-braveridge-keychain-beacon",
+   "name": "キーホルダービーコン",
+   "vendor": "Braveridge",
+   "country": "日本",
+   "category": "ビーコン・入退場",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "携帯型 BLE ビーコン。ヒト・モノの位置検出、在室状況・勤怠状況の把握。3 軸加速度センサーで動作時と静止時の発信間隔を変える",
+   "connectivity": [
+    "Bluetooth"
+   ],
+   "power": "電池（CR2032 ×1、約 1 年）",
+   "cloudIntegration": "不明（受信側システムに依存）",
+   "api": "不明",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり（糸島工場で国内生産）",
+   "giteki": "あり（Bluetooth SIG 認証・国内電波法認証を取得済みと記載）",
+   "url": "https://www.braveridge.com/product/archives/43",
+   "factRef": "f-iot-227",
+   "notes": "Bluetooth Core 5.0 (Long Range 非対応) モジュール BVMCN5210S、8.5 g。同社の +Beacon シリーズ (ボタン・環境センサー) もある。"
+  },
+  {
+   "id": "iot-nec-face-recognition-site-entry",
+   "name": "建設現場顔認証入退管理サービス（出面管理サービス）",
+   "vendor": "NEC",
+   "country": "日本",
+   "category": "ビーコン・入退場",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "スマートフォン・タブレットの顔認証と GPS で作業員の入退場を記録し出面を自動集計、CCUS (建設キャリアアップシステム) へ就業履歴を登録",
+   "connectivity": [],
+   "power": "不明（スマートデバイスのアプリ）",
+   "cloudIntegration": "NEC のサービス基盤、CCUS 就業履歴データ登録標準 API 連携認定システム、グリーンサイト連携版あり",
+   "api": "入退場実績の CSV 出力、CCUS 標準 API 連携",
+   "price": "従量制（初期費・基本料不要。単価はページ本文に記載なし）",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://jpn.nec.com/manufacture/kensetsu/constcloud-genba/dedura/index.html",
+   "factRef": "f-iot-229",
+   "notes": "カードリーダー等の専用機器は不要と記載。CCUS 側への事前登録が必要。"
+  },
+  {
+   "id": "iot-aplix-mybeacon-mb004-hdbt-dr2",
+   "name": "MyBeacon Pro 防水防塵型 MB004 HDBT-DR2",
+   "vendor": "アプリックス",
+   "country": "日本",
+   "category": "ビーコン・入退場",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "iBeacon 対応の BLE ビーコン発信 (屋外・水や火を使う屋内向け、IP65・難燃性 UL94)。来訪・在場検知に使う",
+   "connectivity": [
+    "Bluetooth"
+   ],
+   "power": "電池（単 3 乾電池 ×4、16〜20 か月）",
+   "cloudIntegration": "MyBeacon Administrator Portal (専用管理画面) と MyBeacon Tool で設定・確認",
+   "api": "不明（iBeacon 形式で発信、管理画面で設定）",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり（国内製造）",
+   "giteki": "あり（技術基準適合証明の認証を受けた無線設備と記載、汎用型は技適取得済と記載）",
+   "url": "https://www.aplix.co.jp/mybeacon/",
+   "factRef": "f-iot-226",
+   "notes": "Bluetooth 5.0。MB004 HDc-DR2 の後継。汎用型 MB004 BT-DR2 (単 3 ×2、約 1 年半)、USB スティック型 MB001 BT-DR2 もある。business.aplix.co.jp は SSL 証明書のホスト名不一致で取得できず。"
+  },
+  {
+   "id": "iot-kddi-iot-access",
+   "name": "KDDI IoT アクセス (LTE / LPWA (LTE-M))",
+   "vendor": "KDDI",
+   "country": "日本",
+   "category": "通信モジュール・SIM",
+   "segment": "distribution",
+   "useCases": [
+    "物流・配送最適化"
+   ],
+   "measures": "国内向け IoT 通信サービス (SIM)。ソラコムの IoT プラットフォームと KDDI のプロファイルを融合、au 4G LTE と LPWA (LTE-M) エリアで利用",
+   "connectivity": [
+    "LTE/5G",
+    "LTE-M"
+   ],
+   "power": "該当なし (回線サービス)",
+   "cloudIntegration": "SORACOM のオプションサービスをコンソールから注文可。閉域網 KDDI WVS 2 と VPG Type-F2 / マルチクラウドゲートウェイでインターネットを経由せず AWS に接続",
+   "api": "SORACOM と同様のユーザーインターフェースで回線を一元管理 (公式記載)",
+   "price": "LTE: 月額基本料 165円 (税込) から、LPWA (LTE-M): 月額基本料 110円 (税込) から。契約事務手数料・データ通信料・超過通信料は別 (2026年9月時点)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://biz.kddi.com/service/kddi-iot-access/",
+   "factRef": "f-iot-122",
+   "notes": "2025-10-31 に LPWA (LTE-M) メニューを追加。オプションサービス (VPG 等) の料金体系は 2026-07-01 から変更すると記載。"
+  },
+  {
+   "id": "iot-sony-cxm1501gr",
+   "name": "CXM1501GR (ELTRES 対応通信モジュール)",
+   "vendor": "ソニーセミコンダクタソリューションズ",
+   "country": "日本",
+   "category": "通信モジュール・SIM",
+   "segment": "forest",
+   "useCases": [
+    "森林計測・リモートセンシング"
+   ],
+   "measures": "ソニーの LPWA 規格 ELTRES の送信モジュール。GNSS 受信 LSI (GPS・GLONASS・QZSS) 内蔵、ペイロード自動生成とディープスリープのスタンドアローン動作",
+   "connectivity": [
+    "ELTRES"
+   ],
+   "power": "電源電圧 2.0V (組込み部品)",
+   "cloudIntegration": "ELTRES IoT ネットワークサービス (国内) に接続",
+   "api": "UART インターフェイス (公式記載)",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "不明",
+   "url": "https://www.sony-semicon.com/ja/eltres/module.html",
+   "factRef": "f-iot-121",
+   "notes": "日本向け: 無線法規 ARIB STD-T108、送信周波数 923.5〜928.1MHz、送信出力 20mW、LGA-65pin、16×16×2mm、ステータス量産 (ラインナップ表は CXM1501AGR 表記)。海外向け CXM1502GR〜CXM1506GR はサンプル。見通し 100km 以上・時速 100km/h の移動体通信を特長とする。"
+  },
+  {
+   "id": "iot-softbank-1nce-flat-rate",
+   "name": "1NCE IoT フラットレート (ソフトバンク取扱)",
+   "vendor": "ソフトバンク (1NCE)",
+   "country": "日本",
+   "category": "通信モジュール・SIM",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)"
+   ],
+   "measures": "10 年合計 500MB・SMS 250 通を含むプリペイド型 IoT 回線 (SIM)。日本国内は 4G/LTE-M に対応、最大 1Mbps",
+   "connectivity": [
+    "LTE/5G",
+    "LTE-M"
+   ],
+   "power": "該当なし (回線サービス)",
+   "cloudIntegration": "1NCE カスタマーポータルで SIM の状態・データ使用量を確認・管理",
+   "api": "不明 (ページ記載なし)",
+   "price": "通信料 2,000円/回線 (10 年 500MB) + SIM カード代 200〜400円/回線、消費税・送料別。追加 500MB は 2,000円",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://www.softbank.jp/business/service/iot/1nce/",
+   "factRef": "f-iot-123",
+   "notes": "月額課金ではなく初回一括のプリペイド。2G/3G/NB-IoT は海外で対応、国内は 4G/LTE-M のみ。"
+  },
+  {
+   "id": "iot-soracom-plan-d",
+   "name": "SORACOM IoT SIM (plan-D / plan-KM1)",
+   "vendor": "ソラコム",
+   "country": "日本",
+   "category": "通信モジュール・SIM",
+   "segment": "site",
+   "useCases": [
+    "現場安全・進捗(画像/IoT)",
+    "物流・配送最適化"
+   ],
+   "measures": "国内向け IoT SIM。plan-D は NTT ドコモ網のデータ通信、plan-KM1 は KDDI 網の LTE-M (LTE Cat.M1)",
+   "connectivity": [
+    "LTE/5G",
+    "LTE-M"
+   ],
+   "power": "該当なし (回線サービス)",
+   "cloudIntegration": "SORACOM プラットフォーム (Beam / Funnel / Funk / Harvest Data 等) に接続",
+   "api": "SORACOM API / CLI / SDK (SORACOM Users に記載)",
+   "price": "基本使用料 (約款 別紙1): plan-D (バンドルなし) 日額 11円 (税抜) / 12.1円 (税込)、plan-D D-500MB 月額 350円 (税抜) / 385円 (税込)、plan-KM1 月額 110円 (税抜) / 121円 (税込)。通信料は別",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://soracom.jp/services/air/cellular/",
+   "factRef": "f-iot-125",
+   "notes": "価格ページ (soracom.jp/services/air/cellular/price/) は JavaScript 描画のため、出典は SORACOM Air Japan サービス契約約款 PDF の料金表。plan-KM1 の速度クラスは t1.standard のみ。SIM ステータスによる割引 (準備完了・利用中断中) あり。"
+  },
+  {
+   "id": "iot-kccs-sigfox",
+   "name": "Sigfox ネットワークサービス (KCCS)",
+   "vendor": "京セラコミュニケーションシステム",
+   "country": "日本",
+   "category": "通信モジュール・SIM",
+   "segment": "distribution",
+   "useCases": [
+    "物流・配送最適化"
+   ],
+   "measures": "1 回最大 12 バイトのメッセージを周波数を変えて 3 回送る LPWA 網。受信可能な全基地局で受信し Sigfox クラウドで 1 データとして管理",
+   "connectivity": [
+    "Sigfox"
+   ],
+   "power": "該当なし (網サービス)",
+   "cloudIntegration": "Sigfox クラウド (UnaBiz SAS が基地局とクラウドを提供、国内オペレーターは KCCS)",
+   "api": "不明 (ページ記載なし)",
+   "price": "年額 100円〜 (税区分の記載なし)",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "なし",
+   "url": "https://www.kccs.co.jp/sigfox/service/",
+   "factRef": "f-iot-124",
+   "notes": "デバイスは電池で 10 年稼働可能と記載。対応デバイス (温湿度・CO2 センサー端末、パレット管理など) は製品一覧ページに掲載。基地局はオペレーター側設備で利用者が購入する機器ではない。"
+  },
+  {
+   "id": "iot-murata-type-1sc",
+   "name": "Type 1SC (LBAD0XX1SC)",
+   "vendor": "村田製作所",
+   "country": "日本",
+   "category": "通信モジュール・SIM",
+   "segment": "after",
+   "useCases": [
+    "住宅IoT・予兆保全"
+   ],
+   "measures": "LTE Cat.M1 / NB-IoT (3GPP Release 13、Release 14 は SW 更新) 対応の 11.1×11.4×1.5mm セルラーモジュール (Altair ALT1250)。eDRX / PSM の省電力",
+   "connectivity": [
+    "LTE-M",
+    "NB-IoT"
+   ],
+   "power": "不明 (組込み部品)",
+   "cloudIntegration": "該当なし (通信モジュール)。ページのキャリア一覧に SORACOM・emnify・monogoto 等を掲載",
+   "api": "不明 (AT コマンド等はデータシート参照)",
+   "price": "要見積",
+   "availabilityJapan": "国内販売あり",
+   "giteki": "あり",
+   "url": "https://www.murata.com/ja-jp/products/connectivitymodule/lpwa/overview/lineup/type-1sc",
+   "factRef": "f-iot-118",
+   "notes": "認証: FCC / IC / RED / TELEC / KC / NCC。派生品 Type 1SC-iSIM / 1SC-SB / 1SC-SFS。製品ステータスの凡例に NRND 等があるが、本品の該当ステータスはページ本文から特定できない。"
+  }
+ ],
+ "deviceSources": [
+  {
+   "id": "ds-giteki-webapi",
+   "name": "総務省 技術基準適合証明等を受けた機器の検索 Web-API (件数取得 / 一覧取得 / 添付ファイル取得)",
+   "url": "https://www.tele.soumu.go.jp/j/sys/equ/tech/webapi/",
+   "sampleUrl": "https://www.tele.soumu.go.jp/giteki/list?SC=1&DC=1&OF=2&NAM=%E3%82%AA%E3%83%A0%E3%83%AD%E3%83%B3",
+   "format": "json",
+   "responseShape": "一覧取得 API (/giteki/list) の JSON: {\"giteki\":[{\"gitekiInfo\":{\"no\",\"techCode\",\"number\",\"date\",\"name\",\"radioEquipmentCode\",\"typeName\",\"elecWave\",\"spuriousRules\",\"fqMaintainFunc\",\"bodySar\",\"note\",\"organName\",\"attachmentFileName\",\"attachmentFileKey\",\"attachmentFileCntForCd1\",\"attachmentFileCntForCd2\"}}, ...], \"gitekiInformation\":{\"totalCount\":\"605\",\"lastUpdateDate\":\"2026-10-23\"}}。機器名は giteki[].gitekiInfo.typeName、申請者名は name (全角。末尾に「法人番号 13 桁」が付く)、総件数は gitekiInformation.totalCount、データ更新日は lastUpdateDate。件数取得 API (/giteki/num) は {\"giteki\":{\"count\":\"605\"},\"gitekiInformation\":{...}}。0 件のときは gitekiInformation だけを HTTP 200 で返す。値はすべて文字列。",
+   "rateLimit": "数値の上限は公開されていない。混雑時は HTTP 429 + エラーコード ER00429「ただいま混み合っております。」を返す。リクエストヘッダーの User-Agent が必須 (未設定のリクエストはサーバー側で拒否する場合があると明記)。応答データ量が多いと応答が遅くなる可能性があると明記。",
+   "factRef": "f-iot-900",
+   "factRefs": [
+    "f-iot-900",
+    "f-iot-901",
+    "f-iot-902",
+    "f-iot-903",
+    "f-iot-915"
+   ],
+   "notes": "認証不要・無料・REST (GET)。パラメーター: OF=出力形式 1:CSV 2:JSON 3:XML (必須)、SC=取得開始件数 (一覧で必須)、DC=取得件数 1:10 2:20 3:30 4:50 5:100 6:500 7:1000 (一覧で必須)、NAM=氏名又は名称 (部分一致・UTF-8 で URL エンコード・200 byte 以内)、TN=機器の型式又は名称 (部分一致・160 byte 以内)、NUM=技適番号/工事設計認証番号/届出番号、OC=認証機関コード、DS/DE=年月日 YYYYMMDD (開始/終了)、REC=特定無線設備の種別コード (アンダーバー区切りで 5 件まで)、TEC=技術基準適合証明の種類 (7 件まで)、AFP=1 (添付ファイル有のみ)、BS=1 (BODYSAR 対応のみ)、SK=並び替えキー 1〜22 (既定 1)。添付 PDF は /giteki/file?AFK=<attachmentFileKey>&AFT=1|2&AFN=n。2026-10-24 の実行結果: NAM=オムロン 605 件、NAM=Teltonika 42 件、NAM=アプリックス 17 件、NAM=センチュリー・システムズ 23 件、TN=1SC 94 件 (村田製作所 Type 1SC)、NAM=パナソニック&DS=20260101 1,341 件、NAM=ソラコム 0 件 (ソラコムが販売する機器は製造元名で登録されるため、TN の型番か製造元名で検索する)。応答ヘッダーに Access-Control-Allow-Origin: * がありブラウザーから直接呼べる。JSON は整形なし、項目内の改行は \\n にエスケープ、文字コードは UTF-8 固定 (Ver.1.7.0、2025 年 3 月)。仕様書: 「リクエストの設定方法及び提供データの内容」Ver.1.7.0 (2025-03-26)、「リクエスト条件一覧」Ver.1.2.0 (2025-03-26)、「コード値一覧」Ver.1.0.9 (2026-09-08)。デジタル庁 e-Gov API カタログ (view/47) にも掲載。一般的な HTTP クライアントの UA では HTML ページが 403 になることがあるため、ブラウザー相当の User-Agent を付ける。"
+  },
+  {
+   "id": "ds-echonet-lite-products",
+   "name": "エコーネットコンソーシアム ECHONET Lite 認証登録製品一覧 (HTML)",
+   "url": "https://echonet.jp/product/echonet-lite/",
+   "sampleUrl": "https://echonet.jp/product/echonet-lite/list/-/-/",
+   "format": "html",
+   "responseShape": "table.product_list > tbody > tr[data-href=\"https://echonet.jp/introduce/gz-001080/\"] の td 5 列 = 製品名 / メーカー名 / 認証登録日・変更日 (yyyy/MM/dd) / 認証登録番号 (GZ-xxxxxx) / 製品品番 (div#pro_num_full_N に全品番を「 | 」区切り、div#pro_num_shrink_N は省略表示)。全カテゴリ指定 (list/-/-/) は 1 ページに 991 行 (約 1.4 MB、2026-10-24)。カテゴリ別は list/air/-/ (空調)、list/controller/-/ (コントローラ 319 行)、list/house/-/ (住宅設備) など。グリッド表示 (grid/...) では h3.name に製品名、その中の small にメーカー名、p に「ENL認証登録番号 : GZ-001080」「製品品番 : ...」「ENL認証登録日・更新日 : 2026/08/28」。",
+   "rateLimit": "記載なし",
+   "factRef": "f-iot-904",
+   "notes": "認証不要。WordPress サイトで /wp-json/ は開いているが、製品はカスタム投稿型として公開されていない (wp/v2/types に無い) ため HTML の表を解析する。各製品の詳細は /introduce/<認証登録番号の小文字>/。ECHONET Lite AIF 認証製品 (子育てグリーン住宅支援事業の高度エネルギーマネジメント要件) は /product/aif/ 配下の別一覧。差分更新は各行の認証登録日・変更日で判定できる。"
+  },
+  {
+   "id": "ds-csa-certified-products",
+   "name": "Connectivity Standards Alliance (CSA) Certified Products — WordPress REST API (Matter / Zigbee)",
+   "url": "https://csa-iot.org/csa-iot_products/",
+   "sampleUrl": "https://csa-iot.org/wp-json/wp/v2/product?per_page=2&_embed=wp:term&_fields=id,modified,link,title,product_category,product_device_type,product_company,_links,_embedded",
+   "format": "json",
+   "responseShape": "JSON 配列 (1 要素 = 1 製品): id, date, modified, slug, link (https://csa-iot.org/csa_product/<slug>/), title.rendered (製品名), product_type[] / product_category[] / product_device_type[] / product_company[] (タクソノミー term id)。_embed=wp:term を付けると _embedded[\"wp:term\"] に各 term の name / slug / taxonomy (例 Matter, window-covering, 会社名)。総件数は応答ヘッダー X-WP-Total (全体 20,609 件、search=Matter で 3,394 件、2026-10-24) と X-WP-TotalPages。per_page は WordPress 標準の最大 100、page=N でページング、search= で全文検索、product_category=1049 (Matter) / 966 (Zigbee 3.0) でカテゴリ絞り込み。term 一覧は /wp-json/wp/v2/product_category?per_page=50 (matter 15,303・zigbee-3-0 2,817・zigbee-smart-energy 1,037・zigbee-light-link 489・zigbee-home-automation 308・green-power-device 148 件)、会社名は /wp-json/wp/v2/product_company。",
+   "rateLimit": "記載なし。Cloudflare 経由で Cache-Control: max-age=600。User-Agent なしの curl は 403、ブラウザー相当の UA で 200。",
+   "factRef": "f-iot-905",
+   "factRefs": [
+    "f-iot-905",
+    "f-iot-906"
+   ],
+   "notes": "認証不要。製品検索 UI (csa-iot.org/csa-iot_products/) は JavaScript 描画だが、WordPress REST API に product (End Products) と component (Compliant Platforms) のカスタム投稿型が公開されている。class_list にも product_category-matter / product_device_type-xxx / product_company-xxx のスラッグが入る。modified で差分更新できる。"
+  },
+  {
+   "id": "ds-wisun-certified-products",
+   "name": "Wi-SUN Alliance Certified Products — WordPress REST API",
+   "url": "https://wi-sun.org/certified-products-list/",
+   "sampleUrl": "https://wi-sun.org/wp-json/wp/v2/product?per_page=3&_fields=id,modified,link,title,product_brand,product_cat,class_list",
+   "format": "json",
+   "responseShape": "JSON 配列: id, date, modified, slug, link (https://wi-sun.org/product/<slug>/), title.rendered (例 \"WSA0551 – CommMesh-DCU\" = 認証番号 – 製品名)、product_brand[] (メーカーの term id。class_list に product_brand-comminent のようにスラッグ)、product_cat[] (プロファイル。class_list に product_cat-fan = FAN プロファイル)、product_tag[]。総件数は X-WP-Total (484 件、2026-10-24) と X-WP-TotalPages。term 名は _embed=wp:term、または /wp-json/wp/v2/product_brand と /wp-json/wp/v2/product_cat で取得。",
+   "rateLimit": "記載なし",
+   "factRef": "f-iot-907",
+   "notes": "認証不要。認定製品一覧ページ (certified-products-list) は Elementor で描画され HTML に表がないため REST を使う。Wi-SUN の認証は Profile 認証 (FAN など) と PHY 認証の 2 段階。"
+  },
+  {
+   "id": "ds-lora-alliance-marketplace",
+   "name": "LoRa Alliance LoRaWAN Marketplace / Certified Devices — WordPress REST API",
+   "url": "https://lora-alliance.org/showcase/",
+   "sampleUrl": "https://lora-alliance.org/wp-json/wp/v2/lora_products?per_page=3&_fields=id,modified,link,title,acf,class_list",
+   "format": "json",
+   "responseShape": "JSON 配列: id, modified, link (https://lora-alliance.org/marketplace/<会社スラッグ>/<製品スラッグ>/), title.rendered (製品名), acf.product_headline / acf.product_description (HTML) / acf.lorawan_certified_device ([\"certified\"] なら LoRaWAN Certified) / acf.lorawan_certificate (証明書の添付 id) / acf.company_alliance_member (会員 id) / acf.showcase_item_type (product か service) / acf.service_urls[] / acf.buy_now_urls。class_list に lorawan_specification-1-0-4・supported_classed-class-a・supported_regional_parameters-eu863-870 (地域パラメーター)・product_categories-end-device などのスラッグ。総件数は X-WP-Total (1,053 件、2026-10-24)。タクソノミー (各 /wp-json/wp/v2/<名>): lorawan_specification, supported_classed, regulatory_certifications, regional_markets, supported_regional_parameters, vertical_markets, product_categories, rf_performance, environment-ip-rating。",
+   "rateLimit": "記載なし",
+   "factRef": "f-iot-908",
+   "factRefs": [
+    "f-iot-908",
+    "f-iot-916"
+   ],
+   "notes": "認証不要。旧 URL resources.lora-alliance.org/certified-products は 404 (2026-10-24)。認定製品は lora-alliance.org/showcase/ (LoRaWAN Marketplace) に統合され、sitemap は lora_products-sitemap.xml。LoRaWAN 認証は LoRa Alliance 会員のみ取得できると明記。日本向け機器は supported_regional_parameters の AS923 系スラッグで絞る。"
+  },
+  {
+   "id": "ds-aws-partner-device-catalog",
+   "name": "AWS Partner Device Catalog (AWS Partner Solutions Finder の Qualified Devices API)",
+   "url": "https://aws.amazon.com/jp/partners/programs/dqp/",
+   "sampleUrl": "https://devices.api.finder.partners.aws.a2z.com/search?locale=en&size=100&from=0",
+   "format": "json",
+   "responseShape": "{\"total\": 379, \"fuzziness\": false, \"refiners\": [\"Region : Japan\", \"Connectivity : LTE\", \"Qualifications : AWS IoT Core\", ...], \"results\": [{\"_id\": \"a3G8W000006ILC5UAO\", \"_source\": {機器レコード}}]}。_source は 59 項目: device_name (機器名、例 MA-S1xx)、name (パートナー社名、例 Century Systems Co., Ltd.)、device_type (例 Gateway/Router)、connectivity[]、aws_service、operating_system、hardware_architecture、industry、application、programming_language[]、product_url、purchase_url、product_data_sheet、date_validated、last_modified、current_program_status、publishing_status、refiners[] (「Device Type : Gateway/Router」「Region : Japan」の形) など。ページングは size= (最大 100。size=400 でも 100 件) と from= (開始位置、Elasticsearch 風) で、size=100&from=0 / 100 / 200 / 300 の 4 回で全 379 件を取れる (page= は効かない)。size=100 の 1 ページ中 51 件が refiners に「Region : Japan」を持つ。おすすめ機器は https://devices.api.finder.partners.aws.a2z.com/featured_devices → {\"featured_devices\":[同じ項目のレコード]}。",
+   "rateLimit": "記載なし (Amazon API Gateway 経由。x-amzn-RequestId を返す)",
+   "factRef": "f-iot-909",
+   "factRefs": [
+    "f-iot-909",
+    "f-iot-910"
+   ],
+   "notes": "認証不要で GET できた (2026-10-24 実行、total 379 件)。devices.amazonaws.com は https://partners.amazonaws.com/qualified-devices にリダイレクトされ、画面は JavaScript 描画 (AWS Partner Solutions Finder)。API の URL は同サイトの /config.js (psfApis.deviceResultsApi / featuredDevicesApi / deviceDetailApi) に書かれているもので、公開仕様書は無く予告なく変わり得る。画面は ?locale=<ja|en>&highlight=on&sourceFilter=searchPage& に画面 URL のクエリを付けて呼んでいる。keyword= / searchTerm= / q= / refiners= を付けても total は 379 のままで絞り込みのパラメーター名は確かめられなかった (全件を size=100 と from= で取り切る前提にする)。日本向けは _source.refiners の「Region : Japan」で客側で絞る。"
+  },
+  {
+   "id": "ds-soracom-certified-devices",
+   "name": "ソラコム SORACOM 認定デバイス一覧 (HTML + sitemap)",
+   "url": "https://soracom.jp/support_partners/certified_device/",
+   "sampleUrl": "https://soracom.jp/certified_device-sitemap.xml",
+   "format": "xml",
+   "responseShape": "sitemap: urlset > url > loc (https://soracom.jp/support_partners/certified_device/<slug>/) と lastmod。184 URL (先頭は一覧ページ、2026-10-24)。一覧ページ HTML は li.device-item が 183 件で、li.device-item > h2.device-item-title > a (製品名、例 AIボックス「AMB7201」)、p.device-item-company > a (提供会社名、例 株式会社クリューシステムズ)、h3.device-item-data > a > img (製品画像)。",
+   "rateLimit": "記載なし",
+   "factRef": "f-iot-911",
+   "notes": "認証不要。SORACOM 認定デバイスは各種 SORACOM サービスの動作確認済みデバイスで、パートナー提供・ソラコムとしての動作保証なしと明記。soracom.jp/products/device/ は 404 (2026-10-24)。公開 API や RSS は見つからなかった (wp-json は 404、/feed/ はブログの RSS のみ)。"
+  },
+  {
+   "id": "ds-soracom-iot-store",
+   "name": "ソラコム SORACOM IoT ストア 商品ページ (sitemap + HTML)",
+   "url": "https://soracom.jp/store/",
+   "sampleUrl": "https://soracom.jp/store-sitemap.xml",
+   "format": "xml",
+   "responseShape": "sitemap: urlset > url > loc (https://soracom.jp/store/<数字 id>/) と lastmod。116 URL (2026-10-24)。各商品ページは HTML で <title> が「<商品名> - IoTデバイス通販 - SORACOM (ソラコム) IoTストア」、本文に「価格（送料別）」と金額 (例 /store/5235/ GPSマルチユニットSORACOM Edition（バッテリー内蔵タイプ）スターターキット 12,100 円)。",
+   "rateLimit": "記載なし",
+   "factRef": "f-iot-912",
+   "notes": "認証不要。価格の税区分は本文に明記なし。見積は calculator.soracom.io。ストアのトップページはおすすめデバイス (ビーコン対応 GPS トラッカー GW、GPS マルチユニット、LTE-M Button for Enterprise など) へのリンクを持つ。"
+  },
+  {
+   "id": "ds-azure-edge-secured-core-devices",
+   "name": "Microsoft Edge Secured-core certified devices (旧 Azure Certified Device カタログの後継・終了済)",
+   "url": "https://learn.microsoft.com/en-us/azure/certification/edge-secured-core-devices",
+   "sampleUrl": "https://raw.githubusercontent.com/MicrosoftDocs/azure-docs/main/articles/certification/edge-secured-core-devices.md",
+   "format": "html",
+   "responseShape": "Learn ページの HTML table (列 Manufacturer / Device Name / OS / Last Updated。例 AAEON | SRG-TG01 | Windows 10 IoT Enterprise | 2022-06-14)。GitHub の生 Markdown (MicrosoftDocs/azure-docs、ms.date 01/12/2026) は同じ表を |Manufacturer|Device Name|OS|Last Updated| の行で持ち、Device Name はデータシートへのリンク。",
+   "rateLimit": "記載なし",
+   "factRef": "f-iot-913",
+   "factRefs": [
+    "f-iot-913",
+    "f-iot-914",
+    "f-iot-917"
+   ],
+   "notes": "Azure Certified Device カタログ (devicecatalog.azure.com) は 2026-10-24 時点で learn.microsoft.com/en-us/azure/certification/overview に 301 リダイレクトされ、カタログとしては使えない。後継の Edge Secured-core 認証プログラムも 2025 年 12 月で終了と明記 (掲載機器は終了前に認証されたもの)。IoT 機器の新規収集元としては使えず、過去に認証された産業 PC・ゲートウェイの参照用。"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f-iot-001",
+   "url": "https://wagnermeters.com/shop/orion-950-smart",
+   "anchor": "The app connects your smart device to the Orion 950 Moisture Meter via Bluetooth® technology to receive and record data",
+   "ja": "Orion 950 は Bluetooth でスマートデバイスのアプリに接続し、測定値を受信・記録できる",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-002",
+   "url": "https://shop.wagnermeters.com/products/l5300-industrial-hand-held-wood-moisture-meter",
+   "anchor": "iPhone and iPad connect via Bluetooth, while Android devices, Mac computers, and Windows PCs support both Bluetooth and USB connections.",
+   "ja": "L5300 は iPhone/iPad と Bluetooth で、Android/Mac/Windows と Bluetooth と USB の両方で接続できる",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-004",
+   "url": "https://shop.wagnermeters.com/products/omega-in-line-moisture-measurement-system-data-analysis-software",
+   "anchor": "an Omega system with an end-to-end sensor scans your lumber, flooring, or wood components at over 300 measurements per second",
+   "ja": "Omega の縦送りセンサーは製材・床材・木部材を毎秒 300 回以上測定する",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-005",
+   "url": "https://lignomatusa.com/product/mini-ligno-ed/",
+   "anchor": "The mini-Ligno E/D has a wide measuring range from 6-45%.",
+   "ja": "mini-Ligno E/D の測定範囲は 6〜45% である",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-008",
+   "url": "https://lignomatusa.com/inline-moisture-meters/",
+   "anchor": "The Lignomat Inline Moisture Meter is a system of combined hardware and software that allows the moisture content of boards to be measured",
+   "ja": "Lignomat のインライン水分計はハードウェアとソフトウェアを組み合わせ、コンベヤ上の板の含水率を測定するシステムである",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-009",
+   "url": "https://lignomatusa.com/dry-kiln-control-systems/",
+   "anchor": "Up to 16 Wood Moisture Probes (MC) per kiln – Six probes is standard",
+   "ja": "LMS-16G は 1 乾燥機あたり最大 16 本の木材含水率プローブに対応し、標準は 6 本である",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-010",
+   "url": "https://www.kett.co.jp/products/hm-540",
+   "anchor": "(公財)日本住宅・木材技術センター認定機種",
+   "ja": "HM-540 は (公財) 日本住宅・木材技術センターの認定機種である",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-011",
+   "url": "https://www.kett.co.jp/products/mt-730",
+   "anchor": "平均値表示、自動温度補正、上限値アラーム搭載",
+   "ja": "MT-730 は平均値表示・自動温度補正・上限値アラームを搭載する",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-014",
+   "url": "https://www.delmhorst.com/products/jx-30-p01",
+   "anchor": "Ideal for sawmills, dry kiln operators, woodworkers, and hardwood flooring professionals.",
+   "ja": "JX-30 は製材所・乾燥機オペレーター・木工・広葉樹床材の専門家向けである",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-016",
+   "url": "https://www.brookhuis.com/wood-solution-moisture-measurement",
+   "anchor": "Our inline FMI systems measure every board at full line speed, contact-free, 500 readings per second.",
+   "ja": "Brookhuis のインライン FMI システムは全板をライン速度のまま非接触で毎秒 500 回測定する",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-018",
+   "url": "https://www.brookhuis.com/wood-product-strength-grading-handheld",
+   "anchor": "The Timber Grader MTG is a wireless handheld instrument for determining the strength and stiffness of structural timber.",
+   "ja": "Timber Grader MTG は構造用製材の強度と剛性を判定する無線式ハンドヘルド機である",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-019",
+   "url": "https://www.valutec.se/en/products/valmatics-4-0/",
+   "anchor": "Valmatics 4.0 is the only control system on the market that combines simulator technology with adaptive control",
+   "ja": "Valmatics 4.0 はシミュレーター技術と適応制御を組み合わせた乾燥機制御システムである",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-020",
+   "url": "https://www.muehlboeck.com/en/drying-systems/drying-management-muehlboeck-k5-48594.html",
+   "anchor": "The K5 drying management system from Mühlböck is versatile and is based on extensive research and over 13,000 drying systems worldwide",
+   "ja": "Mühlböck の K5 乾燥管理システムは 13,000 基以上の乾燥システムの知見に基づく",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-021",
+   "url": "https://www.kikukawa.co.jp/product/841/",
+   "anchor": "HM9-WS25型は、（公財）日本住宅・木材技術センターの厳しい認証試験をクリア。",
+   "ja": "HM9-WS25 型は (公財) 日本住宅・木材技術センターの認証試験に合格した",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-023",
+   "url": "https://www.kikukawa.co.jp/products-ct/plywood/",
+   "anchor": "人の目では見つけることが困難なNGも確実に検出し精度の高い品質検査を実施。",
+   "ja": "Define は人の目では見つけにくい NG も検出して精度の高い品質検査を行う",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-024",
+   "url": "https://www.microtec.eu/en/products/goldeneye-702",
+   "anchor": "Goldeneye multi-sensor quality scanner combines scattering laser, 3D laser, color, and X-ray to assure the highest precision grading and classification.",
+   "ja": "Goldeneye は散乱レーザー・3D レーザー・カラー・X 線を組み合わせて高精度の等級判定を行う",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-025",
+   "url": "https://www.microtec.eu/en/products/woodeye",
+   "anchor": "With cameras and sensors from all four sides, the Woodeye scanner creates a complete image of the material and its qualities.",
+   "ja": "Woodeye は 4 面のカメラとセンサーで材の全体像と品質を把握する",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-026",
+   "url": "https://www.microtec.eu/en/products/logeye",
+   "anchor": "Models in the Logeye family support accurate log sorting, reliable log grading, cutting volume optimization, and log tracking.",
+   "ja": "Logeye は丸太の選別・等級判定・歩留まり最適化・トラッキングを行う",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-029",
+   "url": "https://www.autolog.com/en/prograder",
+   "anchor": "The ProGrader is a complete optimization system for automated lumber grading.",
+   "ja": "ProGrader は自動製材等級判定の最適化システムである",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-030",
+   "url": "https://kb.shelly.cloud/knowledge-base/shelly-pro-3em",
+   "anchor": "Shelly Pro 3EM (The Device) is a DIN rail mountable three-phase energy meter.",
+   "ja": "Shelly Pro 3EM は DIN レール取付の三相電力量計である",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-031",
+   "url": "https://www.mitsubishielectric.co.jp/fa/document/nproduct/ems/ym-n-a137/a137_2301.pdf",
+   "anchor": "EcoMonitorLightは簡単に電力量などの見える化を実現するエネルギー計測ユニットです。",
+   "ja": "EcoMonitorLight は電力量などの見える化を簡単に実現するエネルギー計測ユニットである (カタログに標準価格 22,000 円 / 35,000 円 税別)",
+   "kind": "pdf",
+   "date": "2023-01"
+  },
+  {
+   "id": "f-iot-100",
+   "url": "https://www.milesight.com/iot/product/lorawan-sensor/em300-th",
+   "anchor": "EM300-TH is suitable for indoor and outdoor temperature and humidity monitoring.",
+   "ja": "EM300-TH は屋内外の温湿度監視に適すると述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-102",
+   "url": "https://www.dragino.com/products/temperature-humidity-sensor/item/224-lht65n.html",
+   "anchor": "The Dragino LHT65N Temperature & Humidity sensor is a Long Range LoRaWAN Sensor.",
+   "ja": "LHT65N は内蔵温湿度センサーを持つ長距離 LoRaWAN センサーだと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-103",
+   "url": "https://www.dragino.com/products/temperature-humidity-sensor/item/395-s31b-fe.html",
+   "anchor": "It accurately measures ambient temperature and relative humidity, and transmits the data to an loT server via LTE-M and NB-loT Networks.",
+   "ja": "S31B-FE は周囲温度と相対湿度を測り LTE-M / NB-IoT で IoT サーバーへ送ると述べる。",
+   "kind": "html",
+   "date": "2026-09-15"
+  },
+  {
+   "id": "f-iot-104",
+   "url": "https://www.elsys.se/en/ers-co2/",
+   "anchor": "ERS CO2 LoRa is the sensor for advanced indoor environment monitoring.",
+   "ja": "ERS CO2 LoRa は高度な室内環境監視向けのセンサーだと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-106",
+   "url": "https://www.braveridge.com/product/archives/60",
+   "anchor": "ルーター不要で温湿度センサー単独で長距離通信ができるため、ハウス周辺でルーターの電源を確保できない場所でも",
+   "ja": "ELTRES 版はルーター不要で単独の長距離通信ができ、電源の無い場所でも使えると述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-107",
+   "url": "https://teltonika-networks.com/products/routers/rut956",
+   "anchor": "RUT956 is an industrial router that combines cellular, Wi-Fi, and wired connectivity options with automatic WAN failover and GNSS capabilities.",
+   "ja": "RUT956 はセルラー・Wi-Fi・有線を組み合わせ WAN 自動切替と GNSS を持つ産業用ルーターだと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-109",
+   "url": "https://network.yamaha.com/products/routers/nvr510/index",
+   "anchor": "1台でオフィスのネットワーク環境構築することができ、省スペース化と省電力化を実現します。",
+   "ja": "NVR510 は 1 台でオフィスのネットワークを構築でき省スペース・省電力だと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-111",
+   "url": "https://www.milesight.com/iot/product/lorawan-gateway/ug65",
+   "anchor": "UG65 is a PoE based high-performance indoor LoRaWAN® gateway powered by NXP quad-core processor and SX1302 chip",
+   "ja": "UG65 は PoE 給電の屋内 LoRaWAN ゲートウェイで NXP クアッドコアと SX1302 を搭載すると述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-113",
+   "url": "https://www.centurysys.co.jp/products/linuxserver/max300s.html",
+   "anchor": "MA-X320/GLは日本国内外を問わずLTE/3G回線を利用可能",
+   "ja": "MA-X320/GL は日本国内外を問わず LTE/3G 回線を利用できると述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-116",
+   "url": "https://soracom.io/store/onyx-dongle/",
+   "anchor": "A pre-certified USB cellular modem for global connectivity on LTE Cat.4, 3G, and 2G networks.",
+   "ja": "Onyx は LTE Cat.4/3G/2G 対応の事前認証済み USB セルラーモデムだと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-117",
+   "url": "https://www.braveridge.com/product/archives/64",
+   "anchor": "Bluetooth® LEのセンサーデバイスを本ルーターで中継し、LTEで双方向通信を行います。",
+   "ja": "PILEz LTE ルーターは Bluetooth LE センサーを中継し LTE で双方向通信すると述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-118",
+   "url": "https://www.murata.com/ja-jp/products/connectivitymodule/lpwa/overview/lineup/type-1sc",
+   "anchor": "セルラーLTE-Mネットワークプロトコルをサポートした、コンパクトで低コストの新型LTE-Mモジュールです。",
+   "ja": "Type 1SC は LTE-M 対応の小型・低コストのモジュールだと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-121",
+   "url": "https://www.sony-semicon.com/ja/eltres/module.html",
+   "anchor": "ELTRES通信規格に対応した通信モジュールとして、CXM150xGRシリーズを商品化しました。",
+   "ja": "ELTRES 対応通信モジュールとして CXM150xGR シリーズを商品化したと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-122",
+   "url": "https://biz.kddi.com/service/kddi-iot-access/",
+   "anchor": "ソラコムのIoTプラットフォームとKDDIのプロファイルを融合した国内向けIoT通信サービスです。",
+   "ja": "KDDI IoT アクセスはソラコムの IoT プラットフォームと KDDI のプロファイルを融合した国内向け IoT 通信サービスだと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-123",
+   "url": "https://www.softbank.jp/business/service/iot/1nce/",
+   "anchor": "通信料2,000円＋SIMカード代200円～400円で、データ容量500MBを使い切るまで最長10年間利用できます。",
+   "ja": "1NCE は通信料 2,000円と SIM 代 200〜400円で 500MB を最長 10 年使えると述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-124",
+   "url": "https://www.kccs.co.jp/sigfox/service/",
+   "anchor": "IoT用途に適した低価格なプラン年額100円～",
+   "ja": "KCCS の Sigfox は IoT 向けの低価格プランで年額 100円からだと述べる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-125",
+   "url": "https://soracom.jp/files/terms/air_terms_ja-jp.pdf",
+   "anchor": "株式会社NTTドコモの無線ネットワークを利用するデータ通信サービス",
+   "ja": "plan-D は NTT ドコモの無線ネットワークを利用するデータ通信サービスだと定義する (別紙1 料金表に基本使用料を記載)。",
+   "kind": "pdf"
+  },
+  {
+   "id": "f-iot-200",
+   "url": "https://soracom.jp/store/5235/",
+   "anchor": "1台に位置情報（GPS）、温度、湿度、加速度センサーと充電式のバッテリーを内蔵しています。",
+   "ja": "GPS マルチユニット SORACOM Edition は 1 台に GPS・温度・湿度・加速度センサーと充電式バッテリーを内蔵する。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-202",
+   "url": "https://www.digitalmatter.com/devices/oyster3/",
+   "anchor": "The Digital Matter Oyster3 utilizes GPS, GLONASS, and Galileo positioning systems simultaneously for enhanced accuracy and faster fixes.",
+   "ja": "Oyster3 は GPS・GLONASS・Galileo を同時に使い、精度と測位の速さを高める。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-203",
+   "url": "https://eltres-iot.jp/product/product-027/",
+   "anchor": "リース、レンタル機器の管理・盗難防止",
+   "ja": "ELTRES Asset Tracker の活用シーンとしてリース・レンタル機器の管理と盗難防止 (およびパレット・シャーシの位置管理) が挙げられている。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-204",
+   "url": "https://www.komatsu.com/en/komtrax",
+   "anchor": "Komtrax systems can track your equipment in the field and maximise output by delivering efficiencies and ensuring timely maintenance.",
+   "ja": "KOMTRAX は現場の機械を追跡し、効率化と適時のメンテナンスで生産性を高める。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-205",
+   "url": "https://www.hitachicm.com/global/jp/solution-linkage/consite/",
+   "anchor": "ConSiteはお客さまの機械の安定稼働に貢献するサービスです。",
+   "ja": "ConSite は日立建機の機械の安定稼働に貢献するサービスである。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-206",
+   "url": "https://www.komatsuforest.com/services/smart-forestry",
+   "anchor": "You can see the utilisation, operating status, and exact geographic location of each machine.",
+   "ja": "Smart Forestry Fleet Monitoring では各機械の稼働率・稼働状態・正確な位置を見られる。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-208",
+   "url": "https://manager2.ponsse.com",
+   "anchor": "PONSSE Manager, a digital system developed by Ponsse, gathers data from machines that have been connected to the service.",
+   "ja": "PONSSE Manager はサービスに接続した林業機械からデータを集めるポンセ開発のデジタルシステムである。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-211",
+   "url": "https://www.isuzu.co.jp/cv/cost/mimamori/",
+   "anchor": "運行管理の基本であるデジタコとドラレコが、通信によってリアルタイムに結合。",
+   "ja": "MIMAMORI はデジタコとドラレコを通信でリアルタイムに結合する運行管理サービスである。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-217",
+   "url": "https://www.zebra.com/jp/ja/products/rfid/rfid-readers/fx9600.html",
+   "anchor": "FX9600で直接、埋め込みアプリケーションをホスティングします。",
+   "ja": "FX9600 はリーダー上で直接、埋め込みアプリケーションをホスティングできる。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-218",
+   "url": "https://www.impinj.com/products/readers/impinj-r700",
+   "anchor": "The upgraded R700 reader delivers twice the processing power and three times the on-reader memory of its predecessor.",
+   "ja": "アップグレード版 R700 は従来機の 2 倍の処理能力と 3 倍のリーダー内メモリを持つ。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-219",
+   "url": "https://www.denso-wave.com/ja/adcd/product/rfid/sp1.html",
+   "anchor": "圧倒的な読み取り速度・最大700タグ/秒、約8mの長距離読み取りを実現。",
+   "ja": "SP1 は最大 700 タグ/秒の読み取り速度と約 8 m の長距離読み取りを実現する。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-220",
+   "url": "https://www.denso-wave.com/ja/adcd/product/rfid/ur40.html",
+   "anchor": "高速で動くコンベアラインでもタグを確実に読み取ります。",
+   "ja": "UR40 は 600 タグ/秒の高速読み取りで高速コンベアライン上のタグも読み取る。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-221",
+   "url": "https://www.sato.co.jp/products/printer/",
+   "anchor": "最大外径265mmのロール紙やRFID（UHF/HF）ラベルが内蔵可能",
+   "ja": "スキャントロニクス CL4NX-J Plus は最大外径 265 mm のロール紙や RFID (UHF/HF) ラベルを内蔵できる。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-224",
+   "url": "https://www.latschbacher.com/en/tagging-technology/signumat-forestline/",
+   "anchor": "TYPE 01 tags are the most inexpensive way to permanently label wood.",
+   "ja": "Signumat Forestline の TYPE 01 タグは木材を恒久的に識別する最も安価な方法である。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-226",
+   "url": "https://www.aplix.co.jp/mybeacon/",
+   "anchor": "「MB004 HDBT-DR2」は「MB004 HDc-DR2」の後継機種になります。",
+   "ja": "MyBeacon Pro 防水防塵型 MB004 HDBT-DR2 は MB004 HDc-DR2 の後継機種である。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-227",
+   "url": "https://www.braveridge.com/product/archives/43",
+   "anchor": "ヒトやモノの位置検出、在室状況の把握や、勤怠状況の把握に利用できます。",
+   "ja": "キーホルダービーコンはヒト・モノの位置検出、在室状況や勤怠状況の把握に使える。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-229",
+   "url": "https://jpn.nec.com/manufacture/kensetsu/constcloud-genba/dedura/index.html",
+   "anchor": "NECの顔認証技術とGPSを活用し、建設現場での入退場を正確に記録・管理できるサービスです。",
+   "ja": "建設現場顔認証入退管理サービスは NEC の顔認証と GPS で現場の入退場を記録・管理する。",
+   "kind": "html",
+   "date": ""
+  },
+  {
+   "id": "f-iot-300",
+   "url": "https://safie.jp/pocket2/",
+   "anchor": "Safie Pocket シリーズはドコモ系MVNOのLTE回線を利用して通信します。",
+   "ja": "Safie Pocket シリーズはドコモ系 MVNO の LTE 回線で通信する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-301",
+   "url": "https://safie.jp/pocket2/",
+   "anchor": "内蔵バッテリーだけで最大8時間（Pocket2 Wideは最大6時間）の稼働ができます。",
+   "ja": "Safie Pocket2 は内蔵バッテリーのみで最大 8 時間 (Wide は 6 時間) 稼働する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-303",
+   "url": "https://safie.jp/go/",
+   "anchor": "エッジAI搭載により、屋外でも高度な人物検出が可能になります。",
+   "ja": "Safie GO PTZ AI はエッジ AI 搭載で屋外でも人物検出ができる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-304",
+   "url": "https://safie.jp/go/",
+   "anchor": "API連携で既存の工程管理システムとデータ連携が可能。",
+   "ja": "Safie GO は API 連携で既存の工程管理システムとデータ連携できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-305",
+   "url": "https://safie.jp/one/",
+   "anchor": "防犯用途を想定したAIモデルの実装により、人だけを検知する「人検知」機能を標準搭載。",
+   "ja": "Safie One は人だけを検知する「人検知」機能を標準搭載する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-306",
+   "url": "https://safie.jp/one/",
+   "anchor": "Safie One用LTEドックは、ドコモ系MVNOのLTE回線を利用して通信します。",
+   "ja": "Safie One 用 LTE ドックはドコモ系 MVNO の LTE 回線で通信する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-307",
+   "url": "https://safie.jp/one/",
+   "anchor": "SIM発行手数料3,300円（税込）を含みます。",
+   "ja": "LTE ドックの初期費用 46,860 円 (税込) には SIM 発行手数料 3,300 円 (税込) が含まれる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-308",
+   "url": "https://safie.jp/one/",
+   "anchor": "７日から365日の録画プランをご用意しています。",
+   "ja": "Safie One の月額 1,320 円〜 (税込) は 7 日〜365 日の録画プランで変わる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-309",
+   "url": "https://sora-cam.com/",
+   "anchor": "月額990円から使えるクラウド録画でいつでもどこでも映像確認が可能。",
+   "ja": "ソラカメは月額 990 円からのクラウド録画で映像を確認できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-310",
+   "url": "https://sora-cam.com/",
+   "anchor": "対応カメラ「Atom Cam 2」なら底面の内蔵マグネットで壁や天井にも簡単に設置でき",
+   "ja": "対応カメラ ATOM Cam 2 は内蔵マグネットで壁や天井に設置でき、電源と Wi-Fi があれば工事不要で使い始められる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-311",
+   "url": "https://sora-cam.com/",
+   "anchor": "クラウドライセンスには、APIを標準でご提供。",
+   "ja": "ソラカメのクラウドライセンスには API が標準で付く。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-312",
+   "url": "https://sora-cam.com/pricing/",
+   "anchor": "カメラ1台当たり 月額990円（税込） よりご利用いただけます。",
+   "ja": "ソラカメはカメラ 1 台あたり月額 990 円 (税込) から利用できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-313",
+   "url": "https://sora-cam.com/pricing/",
+   "anchor": "ATOM Cam 2 (4,730円) × 1台 = 4,730円",
+   "ja": "料金例で ATOM Cam 2 の本体価格は 1 台 4,730 円と示されている。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-314",
+   "url": "https://i-pro.com/products_and_solutions/ja/surveillance/products/wv-x15301-z1ln",
+   "anchor": "AIアプリケーションを最大9つまで搭載可能",
+   "ja": "WV-X15301-Z1LN は AI アプリケーションを最大 9 つ搭載できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-315",
+   "url": "https://i-pro.com/products_and_solutions/ja/surveillance/products/wv-x15301-z1ln",
+   "anchor": "設置現場で環境に応じた追加学習を可能にした「 AI現場学習アプリケーション 」をプリインストール。",
+   "ja": "WV-X15301-Z1LN は設置現場で追加学習できる AI 現場学習アプリケーションをプリインストールする。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-317",
+   "url": "https://www.axis.com/dam/public/a6/e6/1b/datasheet-axis-p3265-lve-dome-camera-en-US-506683.pdf",
+   "anchor": "it includes a deep learning processing unit enabling advanced features and powerful analytics based on deep learning on the edge",
+   "ja": "AXIS P3265-LVE は最新 Axis SoC のディープラーニング処理ユニットでエッジ側の高度な解析を行う。",
+   "kind": "pdf"
+  },
+  {
+   "id": "f-iot-318",
+   "url": "https://www.axis.com/dam/public/a6/e6/1b/datasheet-axis-p3265-lve-dome-camera-en-US-506683.pdf",
+   "anchor": "Power over Ethernet (PoE) IEEE 802.3af/802.3at Type 1",
+   "ja": "AXIS P3265-LVE の電源は PoE (IEEE 802.3af/802.3at Type 1) である。",
+   "kind": "pdf"
+  },
+  {
+   "id": "f-iot-319",
+   "url": "https://datasheets.raspberrypi.com/camera/ai-camera-product-brief.pdf",
+   "anchor": "The Raspberry Pi AI Camera is a compact camera module from Raspberry Pi",
+   "ja": "Raspberry Pi AI Camera は Sony IMX500 インテリジェントビジョンセンサーを使った小型カメラモジュールである。",
+   "kind": "pdf"
+  },
+  {
+   "id": "f-iot-320",
+   "url": "https://datasheets.raspberrypi.com/camera/ai-camera-product-brief.pdf",
+   "anchor": "The Raspberry Pi AI Camera will remain in production until at least January 2028",
+   "ja": "Raspberry Pi AI Camera は少なくとも 2028 年 1 月まで生産される。",
+   "kind": "pdf"
+  },
+  {
+   "id": "f-iot-322",
+   "url": "https://biodatabank.co.jp/canaria/",
+   "anchor": "通信機能（Wi-Fi / Bluetooth）を持たず、リチウム充電池も使用しないシンプル設計。",
+   "ja": "カナリア Plus は Wi-Fi / Bluetooth の通信機能を持たず、リチウム充電池も使わない。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-323",
+   "url": "https://biodatabank.co.jp/canaria/",
+   "anchor": "暑い環境での暑熱リスクの傾向を検知し、音・光・振動で 注意喚起を行うデバイスです。",
+   "ja": "カナリア Plus は暑熱リスクの傾向を検知し、音・光・振動で注意喚起するデバイスである。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-324",
+   "url": "https://workmate.ubiteq.co.jp/device-watchtype",
+   "anchor": "スマートウオッチ画面でバイタル変化とアラート内容を確認する事が可能です。",
+   "ja": "Work Mate の画面操作対応デバイスはスマートウォッチ画面でバイタル変化とアラートを確認できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-325",
+   "url": "https://workmate.ubiteq.co.jp/device-watchtype",
+   "anchor": "スマートウオッチまたは設置型ゲートウェイ、温湿度センサーから位置情報を取得するため、GPSより精度が高まります。",
+   "ja": "Work Mate はスマートウォッチ・設置型ゲートウェイ・温湿度センサーから位置情報を取得する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-326",
+   "url": "https://workmate.ubiteq.co.jp/",
+   "anchor": "Work Mateは、ツールの提供にとどまらず、「現場が迷わない」行動変容の定着を支援するサービスです。",
+   "ja": "Work Mate はデバイス提供にとどまらず現場の行動変容の定着を支援するサービスである。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-327",
+   "url": "https://workmate.ubiteq.co.jp/device-lightweight",
+   "anchor": "総重量はたったの17g。軽量リストバンド型デバイスのため、装着中のストレスを軽減※しています。",
+   "ja": "Work Mate の超軽量・小型デバイスは総重量 17g のリストバンド型である。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-328",
+   "url": "https://www.nttpc.co.jp/service/gajumaru/",
+   "anchor": "「脈拍情報」と「位置情報」で、作業者の体調変化をリアルタイムに把握することができます。",
+   "ja": "みまもりがじゅ丸は専用機器の脈拍情報と位置情報で作業者の体調変化をリアルタイムに把握する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-329",
+   "url": "https://www.ntt-tx.co.jp/products/lifesupport_solution/",
+   "anchor": "専用ベルトから取得した生体情報・環境情報を計測します。",
+   "ja": "ウェアラブル生体・環境センサー TX02 は hitoe 専用ベルトから生体情報・環境情報を計測する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-330",
+   "url": "https://www.ntt-tx.co.jp/products/lifesupport_solution/",
+   "anchor": "スマートフォンからクラウドのデータベースにアップロードすることで、リアルタイムにデータを確認することができます。",
+   "ja": "計測データはスマートフォンからクラウドにアップロードしてリアルタイムに確認できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-332",
+   "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/",
+   "anchor": "It delivers up to 67 TOPS of AI performance—a 1.7X improvement over its predecessor—to seamlessly run the most popular generative AI models",
+   "ja": "Jetson Orin Nano Super Developer Kit は最大 67 TOPS (前世代の 1.7 倍) で生成 AI モデルを実行する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-333",
+   "url": "https://www.nvidia.com/ja-jp/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/",
+   "anchor": "現在、価格は 249 ドル(米国価格)で、世界中の NVIDIA の認定販売代理店から購入できます。",
+   "ja": "Jetson Orin Nano Super 開発者キットの価格は 249 ドル (米国価格) で、NVIDIA 認定販売代理店から購入できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-335",
+   "url": "https://datasheets.raspberrypi.com/ai-hat-plus/raspberry-pi-ai-hat-plus-product-brief.pdf",
+   "anchor": "built around the Hailo-8L and Hailo-8 neural network inference accelerators",
+   "ja": "Raspberry Pi AI HAT+ は Hailo-8L (13 TOPS) と Hailo-8 (26 TOPS) の推論アクセラレーターを使う。",
+   "kind": "pdf"
+  },
+  {
+   "id": "f-iot-336",
+   "url": "https://datasheets.raspberrypi.com/ai-hat-plus/raspberry-pi-ai-hat-plus-product-brief.pdf",
+   "anchor": "The AI HAT+ communicates using Raspberry Pi 5’s PCIe Gen 3 interface.",
+   "ja": "AI HAT+ は Raspberry Pi 5 の PCIe Gen 3 インターフェースで通信する。",
+   "kind": "pdf"
+  },
+  {
+   "id": "f-iot-339",
+   "url": "https://www.siemens.com/global/en/products/automation/pc-based/iot-gateways/simatic-iot2050.html",
+   "anchor": "Achieve highest performance thanks to powerful Texas Instruments ARM processors, 2 GB DDR4-RAM memory and many interfaces",
+   "ja": "SIMATIC IOT2050 は Texas Instruments ARM プロセッサーと 2GB DDR4 メモリ、mPCIe・Gbit LAN・USB・シリアルなどのインターフェースを備える。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-340",
+   "url": "https://www.moxa.com/en/products/industrial-computing/arm-based-computers/uc-8200-series",
+   "anchor": "Integrated LTE Cat. 4 module with US/EU/APAC band support",
+   "ja": "UC-8200 シリーズは US / EU / APAC バンド対応の LTE Cat.4 モジュールを内蔵する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-341",
+   "url": "https://www.moxa.com/en/products/industrial-computing/arm-based-computers/uc-8200-series",
+   "anchor": "-40 to 85°C wide temperature range and -40 to 70°C with LTE enabled",
+   "ja": "UC-8200 の動作温度は -40〜85℃ (LTE 有効時は -40〜70℃)。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-342",
+   "url": "https://www.moxa.com/jp/products/industrial-computing/arm-based-computers/uc-8200-series",
+   "anchor": "UC-8200コンピューティングプラットフォームは、組み込みデータ収集アプリケーション向けに設計されています。",
+   "ja": "Moxa の日本語製品ページで UC-8200 は組み込みデータ収集向けと説明されている。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-343",
+   "url": "https://armadillo.atmark-techno.com/armadillo-iot-g4",
+   "anchor": "収集したデータをLTEやWLANを介しクラウドへ安全に送信します。",
+   "ja": "Armadillo-IoT G4 は収集データを LTE や WLAN でクラウドへ送信する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-344",
+   "url": "https://armadillo.atmark-techno.com/armadillo-iot-g4",
+   "anchor": "4コアのSoC「i.MX 8M Plus（NXPセミコンダクターズ製）」を搭載しています。",
+   "ja": "Armadillo-IoT G4 は NXP i.MX 8M Plus (Cortex-A53 1.6GHz 4 コア) を搭載する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-345",
+   "url": "https://www.contec.com/jp/lp/computer/ai-computer-dx-series/",
+   "anchor": "現場で安心して使用できるタフなエッジAIデバイスです。",
+   "ja": "コンテック DX シリーズは耐環境性・設置性・機能性を持つ現場向けエッジ AI デバイスである。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-346",
+   "url": "https://www.contec.com/jp/products-services/edge-computing/embedded-computers/ai-computers/dx-u2100/",
+   "anchor": "4G LTE Cat.4通信モデルを選択可能",
+   "ja": "DX-U2100 は 4G LTE Cat.4 通信モデルを選択できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-347",
+   "url": "https://www.contec.com/jp/products-services/edge-computing/embedded-computers/ai-computers/dx-u2100/",
+   "anchor": "シャットダウン不要の電源断運用を実現する「電断プロテクト®」に対応",
+   "ja": "DX-U2100 は電断プロテクトでシャットダウン不要の電源断運用ができる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-348",
+   "url": "https://www.contec.com/jp/products-services/edge-computing/embedded-computers/ai-computers/dx-u2100/",
+   "anchor": "-20～60℃ の周囲温度に対応",
+   "ja": "DX-U2100 の動作周囲温度は -20〜60℃。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-349",
+   "url": "https://i-pro.com/products_and_solutions/ja/surveillance/products/wv-x15301-z1ln",
+   "anchor": "耐衝撃保護等級で最も高いIK10に対応しており、堅牢性の面でも安心です。",
+   "ja": "WV-X15301-Z1LN は IP67/IP66 と耐衝撃 IK10 に対応する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-400",
+   "url": "https://enterprise.dji.com/jp/matrice-4-series",
+   "anchor": "Matrice 4TとMatrice 4Eがあり、レーザー距離計によるスマートな検出・測定などの先進的な機能を搭載",
+   "ja": "DJI Matrice 4 シリーズは Matrice 4T と Matrice 4E の 2 機種で、レーザー距離計によるスマートな検出・測定機能を搭載する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-401",
+   "url": "https://enterprise.dji.com/jp/matrice-350-rtk",
+   "anchor": "堅牢な設計のMatrice 350 RTKは、パワフルな推進システム、向上した保護等級、優れた飛行性能という特長を備え",
+   "ja": "Matrice 350 RTK は堅牢な設計で、パワフルな推進システム・向上した保護等級・優れた飛行性能を備える。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-402",
+   "url": "https://enterprise.dji.com/jp/zenmuse-l2",
+   "anchor": "Zenmuse L2は、フレームベースのLiDAR、独自開発の高精度IMUシステム",
+   "ja": "Zenmuse L2 はフレームベースの LiDAR と独自開発の高精度 IMU システム (および 4/3 型 CMOS RGB カメラ) を統合した空撮 LiDAR システムである。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-405",
+   "url": "https://product.acsl.co.jp/product/post-369/",
+   "anchor": "このような課題を解決できるのが、ＡＣＳＬ製の小型空撮ドローンSOTEN（蒼天）です。",
+   "ja": "ACSL 製の小型空撮ドローン SOTEN (蒼天) は、国産化・セキュリティ・耐風・防塵防水・拡張性・操作性の課題を解決する機体として位置づけられている。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-406",
+   "url": "https://leica-geosystems.com/ja-jp/products/laser-scanners/scanners/blk360",
+   "anchor": "7、13、30、または 75 秒の 4つのスキャン設定により、680,000 点/秒でデータをキャプチャ",
+   "ja": "Leica BLK360 G2 は 7・13・30・75 秒の 4 つのスキャン設定で 680,000 点/秒のデータを取得する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-409",
+   "url": "https://matterport.com/ja/pro3",
+   "anchor": "Pro3は、MatterportのフラグシップカメラであるPro2で支持されてきた特徴的な機能をさらに強化し",
+   "ja": "Matterport Pro3 はフラグシップカメラ Pro2 の特徴的な機能をさらに強化した後継スキャナーである (ページには 3,995 USD からの価格表示あり)。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-410",
+   "url": "https://geospatial.trimble.com/en/products/hardware/trimble-x9",
+   "anchor": "The X9 is a versatile reality capture solution for surveying, building construction, oil and gas, rail, forensics, monitoring, tunneling, mining and more.",
+   "ja": "Trimble X9 は測量・建築施工・石油ガス・鉄道・法科学・モニタリング・トンネル・鉱山などに使える汎用のリアリティキャプチャ (3D レーザースキャン) ソリューションである。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-412",
+   "url": "https://www2.panasonic.biz/jp/densetsu/aiseg3/",
+   "anchor": "AIが発電量や消費電力を予測し、太陽光発電や蓄電池、電気自動車など家全体の機器を最適にコントロール。",
+   "ja": "AiSEG3 は AI が発電量や消費電力を予測し、太陽光発電・蓄電池・電気自動車など家全体の機器を最適に制御する HEMS である。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-415",
+   "url": "https://nature.global/nature-remo-e/",
+   "anchor": "メーカーを選ばずECHONET Lite機器なら接続可能です。",
+   "ja": "Nature Remo E2 はメーカーを問わず ECHONET Lite 機器を接続できるスマホ HEMS で、価格は 49,940 円 (税込) と表示されている。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-416",
+   "url": "https://nature.global/nature-remo-nano/",
+   "anchor": "スマートホームの最新通信規格「Matter」に対応。手に取りやすい価格になったエントリーモデル。",
+   "ja": "Nature Remo nano は Matter に対応したエントリーモデルのスマートリモコンで、価格は 4,980 円 (税込) と表示されている。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-417",
+   "url": "https://www.switchbot.jp/products/switchbot-hub3",
+   "anchor": "付属のケーブルには温湿度センサーを搭載し、お部屋の温湿度がより精確に分かります。",
+   "ja": "SwitchBot ハブ3 は付属ケーブルに温湿度センサーを搭載し、室内の温湿度を計測して表示する (価格 16,980 円 税込)。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-419",
+   "url": "https://www.lixil.co.jp/lineup/smarthome/lifeassist2/product/homedevice/",
+   "anchor": "住宅設備や家電などの機器や各種センサ、カメラなどの対応機器と通信し、操作や制御を行うためのゲートウェイです。",
+   "ja": "LIXIL ライフアシスト2 のホームデバイスは、住宅設備・家電・各種センサ・カメラと通信して操作や制御を行うゲートウェイである。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-420",
+   "url": "https://www.sekisuihouse.co.jp/pfh/",
+   "anchor": "部屋の中と家の外の温度・湿度の変化をグラフ表示できます。",
+   "ja": "積水ハウスの PLATFORM HOUSE touch は室内と屋外の温度・湿度の変化をグラフ表示する住環境モニタリング機能を持つ (月額 2,000 円、税込 2,200 円)。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-422",
+   "url": "https://www.hakusan.co.jp/products/keisoku/su501.html",
+   "anchor": "SU201では±1.5Gに対して、本加速度センサSU501では±4Gまで計測することができます。",
+   "ja": "白山工業 SU501 (地震計センサ部) は SU201 の ±1.5G に対して ±4G まで計測できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-423",
+   "url": "https://www.oyo.co.jp/services/products-list/landslide-monitoring/clinopole-neo/",
+   "anchor": "センサーとコントローラー間はBluetooth®通信を採用、コントローラーとクラウド間はLTE-M通信により",
+   "ja": "応用地質 クリノポールNEO はセンサーとコントローラー間を Bluetooth、コントローラーとクラウド間を LTE-M で通信する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-424",
+   "url": "https://www.oyo.co.jp/services/products-list/flood-monitoring/flood-sensor/",
+   "anchor": "冠水 (水没) を検知すると、直ちに指定サーバーに冠水情報を送信し、河川や道路管理者等の早期の防災対応を支援します。",
+   "ja": "応用地質 冠すいっち は冠水を検知すると直ちに指定サーバーへ冠水情報を送信する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-425",
+   "url": "https://www.oyo.co.jp/services/products-list/landslide-monitoring/integral-water-level-meter-lite/",
+   "anchor": "SIMカードは出荷時に実装済みのため、面倒な通信会社との契約は不要。",
+   "ja": "応用地質 インテグラル水位計Lite は SIM カードが出荷時に実装済みで、通信会社との契約が不要である (通信回線 LTE-M)。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-427",
+   "url": "https://www.switchbot.jp/products/switchbot-water-leak-detector",
+   "anchor": "水位0.5㎜から検知可能で、水道管の水漏れや床の浸水などを検知すると警報が鳴ります。",
+   "ja": "SwitchBot 水漏れセンサーは水位 0.5 mm から水漏れ・浸水を検知して警報を鳴らす (価格 2,480 円 税込)。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-900",
+   "url": "https://www.tele.soumu.go.jp/j/sys/equ/tech/webapi/",
+   "anchor": "Web-APIのアーキテクチャスタイルは、REST方式です。",
+   "ja": "総務省の技適機器検索 Web-API は REST 方式で提供される。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-901",
+   "url": "https://www.tele.soumu.go.jp/j/sys/equ/tech/webapi/",
+   "anchor": "本APIを利用する際には、リクエストヘッダーに「User-Agent」を設定してください。",
+   "ja": "技適機器検索 Web-API の呼び出しには User-Agent ヘッダーの設定が求められる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-902",
+   "url": "https://www.tele.soumu.go.jp/resource/j/giteki/webapi/gk_req_conditions.pdf",
+   "anchor": "出力形式（CSV /XML /JSON ）を指定する。",
+   "ja": "リクエスト条件一覧 (Ver.1.2.0) で OF パラメーターは出力形式 CSV / XML / JSON を指定する。",
+   "kind": "pdf",
+   "date": "2025-03-26"
+  },
+  {
+   "id": "f-iot-903",
+   "url": "https://www.tele.soumu.go.jp/resource/j/giteki/webapi/gk_req_info.pdf",
+   "anchor": "各情報を取得するためのインターフェースはREST 方式として提供し、応答（返却）形式はCSV、JSON、XML",
+   "ja": "リクエスト設定方法 (Ver.1.7.0) で Web-API は REST 方式、応答形式は CSV・JSON・XML と定める。",
+   "kind": "pdf",
+   "date": "2025-03-26"
+  },
+  {
+   "id": "f-iot-904",
+   "url": "https://echonet.jp/product/echonet-lite/",
+   "anchor": "個々のコントローラは、右上の[検索]をクリックして検索できます。",
+   "ja": "エコーネットコンソーシアムの製品一覧ページは認証登録製品を検索・一覧できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-905",
+   "url": "https://csa-iot.org/csa-iot_products/",
+   "anchor": "Search the thousands of Alliance Certified Products listed.",
+   "ja": "CSA の製品ページでは数千件の認証製品を検索できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-906",
+   "url": "https://csa-iot.org/csa-iot_products/",
+   "anchor": "All End Products are tested for conformance to a Connectivity Standards Alliance Standard.",
+   "ja": "CSA 認証の End Products はすべて CSA 規格への適合試験を受けている。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-907",
+   "url": "https://wi-sun.org/certified-products-list/",
+   "anchor": "Wi-SUN Alliance has two levels of certification: Profile certification and PHY certification.",
+   "ja": "Wi-SUN Alliance の認証は Profile 認証と PHY 認証の 2 段階である。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-908",
+   "url": "https://lora-alliance.org/lorawan-certification/",
+   "anchor": "Certification ensures that devices conform to a specific set of standards and protocols, promoting interoperability between different manufacturers’ devices.",
+   "ja": "LoRaWAN 認証は機器が規格・プロトコルに適合しメーカー間で相互運用できることを保証する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-909",
+   "url": "https://aws.amazon.com/jp/partners/programs/dqp/",
+   "anchor": "すべての認定済みデバイスが AWS Partner Device Catalog にリストされています。",
+   "ja": "AWS デバイス認定プログラムで認定された機器はすべて AWS Partner Device Catalog に掲載される。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-910",
+   "url": "https://aws.amazon.com/jp/partners/programs/dqp/",
+   "anchor": "AWS デバイス認定プログラムは、AWS パートナーが AWS と連携するデバイスを認定するのに役立ちます。",
+   "ja": "AWS デバイス認定プログラムは AWS と連携する機器をパートナーが認定する仕組みである。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-911",
+   "url": "https://soracom.jp/support_partners/certified_device/",
+   "anchor": "SORACOM 認定デバイスとは、各種 SORACOM サービス動作確認済みのデバイスです。",
+   "ja": "SORACOM 認定デバイスは各種 SORACOM サービスでの動作が確認済みの機器である。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-912",
+   "url": "https://soracom.jp/store/",
+   "anchor": "「ソラカメ」は、カメラの映像をクラウドに常時録画できるクラウドカメラサービスです。",
+   "ja": "SORACOM IoT ストアのページはデバイスとサービス (ソラカメ など) を紹介する。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-913",
+   "url": "https://learn.microsoft.com/en-us/azure/certification/edge-secured-core-devices",
+   "anchor": "The Edge Secured-core certification program has been discontinued as of December 2025.",
+   "ja": "Edge Secured-core 認証プログラムは 2025 年 12 月で終了した。",
+   "kind": "html",
+   "date": "2026-01-12"
+  },
+  {
+   "id": "f-iot-914",
+   "url": "https://learn.microsoft.com/en-us/azure/certification/edge-secured-core-devices",
+   "anchor": "This page contains a list of devices that have successfully passed the Edge Secured-core certification.",
+   "ja": "このページは Edge Secured-core 認証に合格した機器の一覧を載せている。",
+   "kind": "html",
+   "date": "2026-01-12"
+  },
+  {
+   "id": "f-iot-915",
+   "url": "https://api-catalog.e-gov.go.jp/info/en/apicatalog/view/47",
+   "anchor": "技術基準適合証明等を受けた機器の検索を利用したデータを取得できるAPI",
+   "ja": "デジタル庁の e-Gov API カタログに総務省の技適機器検索 Web-API が掲載されている (応答 JSON・XML・CSV、REST)。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-916",
+   "url": "https://lora-alliance.org/lorawan-certification/",
+   "anchor": "Only LoRa Alliance members can have their end-devices LoRaWAN certified.",
+   "ja": "LoRaWAN 認証は LoRa Alliance 会員のみが取得できる。",
+   "kind": "html"
+  },
+  {
+   "id": "f-iot-917",
+   "url": "https://learn.microsoft.com/en-us/azure/certification/overview",
+   "anchor": "Edge Secured-Core is Microsoft's recommended standard for highly secured embedded devices.",
+   "ja": "旧 Azure Certified Device のページは Edge Secured-core (組み込み機器のセキュリティ標準) の説明に置き換わっている。",
+   "kind": "html",
+   "date": "2026-01-12"
+  }
+ ],
+ "notes": [
+  "verify_anchor.py --json research/out/iot-devices.json の結果: checked=134 ng=0 (2026-10-24、cwd lumber-housing-ai-simulator で実行)",
+  "件数: iotDevices 90 件 (17 カテゴリ)、deviceSources 9 件、facts 134 件 (PDF 出典 10 件)。分担調査では 128 機種の公式ページを本文照合したが、同一メーカーの派生機種・近い用途の重複など 38 件は目安 (50〜90 件) に合わせて本ファイルから外した。",
+  "Web 検索はこのターンの共有上限 (WebSearch 200 回) に途中で達したため、以降は公式サイトの直接取得 (verify_anchor.py --dump、WebFetch、curl) だけで調べた。見つけられなかった製品の一部は検索できれば補える可能性がある。",
+  "機器情報源で動いたもの (2026-10-24 に実際に呼んだ): 総務省 技適 Web-API (JSON/XML/CSV)、ECHONET Lite 認証製品一覧 (HTML 表)、CSA Certified Products (WordPress REST)、Wi-SUN Alliance (WordPress REST)、LoRa Alliance Marketplace (WordPress REST)、AWS Partner Device Catalog (Solutions Finder の devices API、JSON)、SORACOM 認定デバイス・IoT ストア (sitemap XML + HTML)、Microsoft Edge Secured-core 認定機器一覧 (HTML 表 / GitHub Markdown)。",
+  "確認できなかった機器情報源: FCC ID 検索 (apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm と www.fcc.gov/oet/ea/fccid はいずれも Akamai の 403 Access Denied で、ブラウザー相当のヘッダーでも取得できず)。Bluetooth SIG Launch Studio (launchstudio.bluetooth.com/Listings/Search は authaz.bluetooth.com のログイン画面にリダイレクトされ、認証なしでは検索できない)。Azure Certified Device カタログ (devicecatalog.azure.com は Learn の Edge Secured-core 概要へ 301 リダイレクト、プログラム自体も 2025 年 12 月終了)。SORACOM の公開 API / RSS (soracom.jp/products/device/ は 404、wp-json は 404、/feed/ はブログのみ)。LoRa Alliance の旧 URL resources.lora-alliance.org/certified-products は 404。",
+  "総務省 Web-API の注意: 一般的な HTTP クライアント (WebFetch) では HTML 仕様ページが 403 になり、ブラウザー相当の User-Agent では 200 だった。API 自体も User-Agent 必須と明記。NAM=ソラコム は 0 件で、ソラコム販売機器 (GPS マルチユニットなど) は製造元名で登録されているため TN (型番) や製造元名で引く。レート制限の数値は非公開 (429 / ER00429 のみ)。",
+  "AWS Partner Device Catalog の API (devices.api.finder.partners.aws.a2z.com) は公開仕様書がなく、画面の config.js から読み取ったもの。keyword 等のクエリでの絞り込みパラメーター名は本文で確かめられず、total は常に 379 を返した (2026-10-24)。CSA・Wi-SUN・LoRa Alliance の WordPress REST API も公式に案内された API ではなく、サイト更新で閉じられる可能性がある。",
+  "未収録 (公式ページを取得・照合できず): オムロン 2JCIE-BU01 / 2JCIE-BL01・KM-N1 / KM-N3 (components.omron.com・omron.com・fa.omron.co.jp が 403、カタログ PDF 含む)、T&D (403)、Netatmo・Advantech WISE-4000 / UNO-137・Disruptive Technologies・Milesight AM307 / UR32 (404 または JavaScript 描画)、Monnit ALTA (型番別ページを特定できず)、Quectel (403)・u-blox (TLS エラー)・Nordic nRF9151 / nRF9160 (403 が続いた)、京セラ KYW01 (製品ページを特定できず)、Teltonika FMC130 (製品ページが JavaScript 描画、wiki は 403。同機は LTE Cat 1 で LTE-M 機は FMM130)、Queclink GL320MG (URL を特定できず)、KDDI / NTT ドコモ / ソフトバンクの GPS トラッカー、HID Global EXO Tag・アルプスアルパイン 物流トラッカー (403)、CCUS 対応カードリーダー単体 (ccus.jp に機種一覧なし)、Braveridge ELTRES-GPS トラッカー (「開発中」表示)、USNR BioLuma (JavaScript 描画)、Wagner MMC220 (公式ページを特定できず)、Brunner-Hildebrand (TLS 証明書不一致)・新柴設備・飯田工業 (DNS 解決不可)、ミライト・ワン G-cam (名前解決不可)、エプソン MOVERIO (404)、Biodata Bank 通信カナリア (公式ページなし)、YKK AP スマートコントロールキー (全ページ 503)、FARO Focus (リダイレクト多重)、Qrio Lock (2026-10-22 から終了未定のメンテナンス中)、大和ハウス Daiwa Connect (URL を特定できず)、ミサワホーム GAINET (公式サイト内に記載を見つけられず)。",
+  "販売終了・後継: パナソニック エコパワーメータ KW1M〜KW9M は公式ページで全機種「(終了品)」(2026-10-24 確認) のため未収録。ケット科学研究所の HM-520 / MT-700 / HM-500 / MT-12 は【販売終了】表記、HM-530 は公式サイトで確認できず (現行 HM-540 を収録)。Delmhorst BD-2100 / RDM-4 / Navigator Pro の旧 URL は 404 (現行 JX-30 / BDX-20 / BDX-30)。FinScan (finscan.fi) は microtec.com にリダイレクト。Komatsu Forest MaxiFleet は Smart Forestry に改称 (改称時期の日付は公式本文で確認できず)。パナソニック AiSEG2 は 2026 年 9 月生産終了予定、旧 AiSEG のサーバーサービスは 2026-03-17 終了、AiSEG3 ゲートウェイ型 MKN706 は 2026-01-21 発売。",
+  "JavaScript 描画などで出典を替えたもの: Shelly 製品ページ → 公式ナレッジベース (kb.shelly.cloud、価格は本文照合できず未記入)、Axis P3265-LVE → データシート PDF、SORACOM plan-D / plan-KM1 → SORACOM Air Japan サービス契約約款 PDF (別紙1 料金表)、SORACOM Onyx → soracom.io 英語ストア、Raspberry Pi AI HAT+ / AI Camera → datasheets.raspberrypi.com の製品概要 PDF (raspberrypi.com の HTML は 403 になることがあるため HTML 出典は外した。価格 70 USD は未記入)、コマツ KOMTRAX → komatsu.com (英語)、ACSL SOTEN → product.acsl.co.jp。",
+  "技適: 公式ページ本文に技適 (技術基準適合証明・電波法認証) の記載があるのはセンチュリー・システムズ (認証番号)、村田製作所 Type 1SC (TELEC)、アプリックス MyBeacon、Braveridge キーホルダービーコンのみ。海外製 Bluetooth / Wi-Fi / LoRaWAN 機器 (Wagner・Delmhorst・Shelly・Milesight・Dragino・Teltonika・ELSYS・Impinj・Digital Matter 等) と DJI・Leica・Matterport・Nature・SwitchBot・Safie などは本文に記載がなく「不明」とした。無線機能のない機器は「なし」。総務省 Web-API で TN (型番) や製造元名を検索すれば補える。",
+  "価格: 公式ページ本文で数値を確認できたものだけ記載し、無いものは「要見積」。NVIDIA Jetson Orin Nano Super の 249 USD は米国価格 (NVIDIA 日本語ページ記載)、Matterport Pro3 は USD 表示のみ、Leica は公式ショップが 403、いすゞ MIMAMORI の料金表は画像、SORACOM GPS マルチユニット 12,100 円は税区分の記載なし、KDDI IoT アクセスは基本料のみ (従量単価の表は列の対応が取れず)、KCCS Sigfox 年額 100 円〜は税区分の記載なし、Nature Remo E2 は 49,940 円 (税込、E2 lite は 19,800 円)。",
+  "connectivity が空配列の機器は公式ページ本文に通信方式の明記がないもの (DJI 各機種は O3 Enterprise 伝送などの名称のみ、車載テレマティクス・インライン水分計・製材スキャナー・Jetson 開発者キットなど)。power「不明」も同様。",
+  "推論・未確認を含む項目: Digital Matter Oyster3 の国 (オーストラリア) は公式ページに本社所在地の明記がなく推定。Impinj R700 の 2026 年アップグレードは報道で見たのみ (公式ページは upgraded Impinj R700 と記載)。Komatsu Forest / Ponsse の StanForD 対応は公式ページで明記を確認できず (PONSSE Manager は MOM ファイル受信の記載のみ)。PONSSE Data API の anchor は本文のソフトハイフン (U+00AD) をそのまま含む。KDDI IoT アクセスの本文は語間に空白が入るが照合は空白を無視する。",
+  "分類の注記: 木材乾燥機の制御システム (Valutec Valmatics 4.0・Mühlböck K5・Lignomat LMS-16G) は含水率センサー連携として 木材水分計 に、SwitchBot 水漏れセンサーは住宅の水漏れ検知として 構造・地盤モニタリング に、KOMTRAX / ConSite / PONSSE Manager / MIMAMORI などの車載機付きサービスは 建機・車両テレマティクス に、KDDI IoT アクセス / 1NCE / KCCS Sigfox / SORACOM IoT SIM の回線サービスは 通信モジュール・SIM に分類した。",
+  "その他: i-PRO U シリーズ (2026 年 5 月発売) は URL に edge-ai とあるが本文で AI 機能を確認できず記載していない。応用地質トップページに i-SENSOR cloud の一時停止 (2026-10-22 付) の案内があるが本文は取得できず。Komatsu Forest の国はスウェーデン (Komatsu Forest AB)。fact の date はページに発表日・更新日が明記されたものだけに入れた。"
+ ]
+}

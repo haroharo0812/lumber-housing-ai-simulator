@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>LumberAiSim.Core</RootNamespace>
+    <AssemblyName>LumberAiSim.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- SQL Server へ保存・参照するときだけ読み込まれる (起動時には触らない) -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 事前調査 (2026-10-24) の定義 (版 1)。利用者が取り込んだ定義はデータフォルダ側に置く -->
+    <EmbeddedResource Include="Data\definitions.json" LogicalName="definitions.json" />
+    <EmbeddedResource Include="..\..\db\01_create_schema.sql" LogicalName="schema.sql" />
+  </ItemGroup>
+
+</Project>

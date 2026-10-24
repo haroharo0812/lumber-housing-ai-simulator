@@ -1,0 +1,43 @@
+{
+  "name": "見本: 住宅営業 RAG + 見積 AI + 現場 IoT",
+  "note": "",
+  "employees": 3000,
+  "annualHouses": 8000,
+  "materialSalesBillionJpy": 2000,
+  "offices": 60,
+  "showrooms": 80,
+  "warehouses": 10,
+  "factories": 6,
+  "activeSites": 1500,
+  "coreSystem": "オンプレ",
+  "crm": "Salesforce",
+  "m365Plan": "E3",
+  "existingCloud": "なし",
+  "cloud": "Azure",
+  "llmTier": "標準",
+  "patternIds": [
+    "pat-knowledge-rag",
+    "pat-sales-chat",
+    "pat-lumber-grading"
+  ],
+  "users": 500,
+  "queriesPerUserPerDay": 8,
+  "documentsPerMonth": 2000,
+  "pagesPerDoc": 10,
+  "imagesPerDay": 500,
+  "iotDevices": {
+    "ネットワークカメラ": 300,
+    "エッジAI計算機": 300,
+    "ゲートウェイ・ルーター": 300
+  },
+  "iotIntervalSec": 300,
+  "iotMessageBytes": 1024,
+  "availability": "単一",
+  "residencyJapan": true,
+  "hybridLink": "専用線 100Mbps",
+  "gpuNodes": 0,
+  "opsFte": 1,
+  "totalIotDevices": 900,
+  "isHybrid": true,
+  "isRedundant": false
+}

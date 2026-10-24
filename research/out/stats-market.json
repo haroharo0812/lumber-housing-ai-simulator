@@ -1,0 +1,1153 @@
+{
+  "group": "stats-market",
+  "capturedAt": "2026-10-24",
+  "stats": [
+    {
+      "id": "stat-housing-starts-2024",
+      "name": "新設住宅着工戸数 (2024 年計)",
+      "value": 792195,
+      "unit": "戸",
+      "period": "2024年",
+      "source": "国土交通省 建築着工統計調査報告 (令和6年計、2025-01-31 公表)",
+      "trend": "前年比 -3.3% (2 年連続の減少)。持家 218,175 戸 (-2.8%)、貸家 342,092 戸、分譲 225,315 戸 (-8.5%)",
+      "implication": "2025 年との比較基準になる前年値で、全国の住宅需要が 80 万戸を割った水準をシミュレーションの前提にする。",
+      "factRef": "f-stat-001",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120",
+      "factRefs": [
+        "f-stat-002"
+      ],
+      "notes": "e-Stat API は appId が必要 (statsCode 00600120 = 建築着工統計調査)。報道発表 PDF は https://www.mlit.go.jp/report/press/content/kencha<YY>.pdf (年計) / kencha<YMM>.pdf (月次)。"
+    },
+    {
+      "id": "stat-housing-starts-2025",
+      "name": "新設住宅着工戸数 (2025 年計)",
+      "value": 740667,
+      "unit": "戸",
+      "period": "2025年",
+      "source": "国土交通省 建築着工統計調査報告 (令和7年計、2026-01-30 公表)",
+      "trend": "前年比 -6.5% (3 年連続の減少)。着工床面積 56,885 千㎡ (-6.6%)",
+      "implication": "全国 74 万戸の市場で 1 社の年間引渡戸数が決まるため、営業・設計 AI の処理件数 (プラン・見積) の上限をこの規模から配分する。",
+      "factRef": "f-stat-003",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120",
+      "factRefs": [
+        "f-stat-004"
+      ],
+      "notes": "e-Stat API は appId が必要。"
+    },
+    {
+      "id": "stat-housing-starts-2025-owner",
+      "name": "新設住宅着工戸数 持家 (2025 年計)",
+      "value": 201285,
+      "unit": "戸",
+      "period": "2025年",
+      "source": "国土交通省 建築着工統計調査報告 (令和7年計)",
+      "trend": "前年比 -7.7% (4 年連続の減少)",
+      "implication": "注文住宅 (持家) は年 20 万戸で、戸建注文住宅会社の商談・プラン作成 AI の対象母数はこの範囲に収まる。",
+      "factRef": "f-stat-005",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120"
+    },
+    {
+      "id": "stat-housing-starts-2025-rental",
+      "name": "新設住宅着工戸数 貸家 (2025 年計)",
+      "value": 324991,
+      "unit": "戸",
+      "period": "2025年",
+      "source": "国土交通省 建築着工統計調査報告 (令和7年計)",
+      "trend": "前年比 -5.0% (3 年連続の減少)",
+      "implication": "貸家は着工の 44% を占める最大区分で、賃貸住宅・集合住宅向けの構造材・プレカット需要予測の入力になる。",
+      "factRef": "f-stat-006",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120"
+    },
+    {
+      "id": "stat-housing-starts-2025-forsale",
+      "name": "新設住宅着工戸数 分譲住宅 (2025 年計)",
+      "value": 208169,
+      "unit": "戸",
+      "period": "2025年",
+      "source": "国土交通省 建築着工統計調査報告 (令和7年計)",
+      "trend": "前年比 -7.6% (3 年連続の減少)。うちマンション 89,888 戸 (-12.2%)、一戸建 115,935 戸 (-4.3%)",
+      "implication": "分譲一戸建 11.6 万戸が建売 (パワービルダー) の市場規模で、画像 AI による竣工検査や広告生成の件数前提に使う。",
+      "factRef": "f-stat-007",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120",
+      "factRefs": [
+        "f-stat-008"
+      ]
+    },
+    {
+      "id": "stat-housing-starts-fy2025",
+      "name": "新設住宅着工戸数 (2025 年度計)",
+      "value": 711171,
+      "unit": "戸",
+      "period": "2025年度 (2025-04〜2026-03)",
+      "source": "国土交通省 建築着工統計調査報告 (令和7年度計、2026-04-30 公表)",
+      "trend": "前年度比 -12.9%。持家 195,111 戸 (-12.6%)、貸家 308,906 戸 (-13.5%)、分譲 200,563 戸 (-12.6%)",
+      "implication": "2025 年 4 月の改正建築基準法 (4 号特例縮小)・省エネ基準適合義務化の前に駆け込んだ反動で年度は 71 万戸に落ち、需要予測 AI の学習データは 2025 年 3〜4 月の段差を外れ値として扱う必要がある。",
+      "factRef": "f-stat-009",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120",
+      "factRefs": [
+        "f-stat-010"
+      ]
+    },
+    {
+      "id": "stat-housing-starts-2025-03-rush",
+      "name": "新設住宅着工戸数 (2025 年 3 月、法改正前の駆け込み)",
+      "value": 89802,
+      "unit": "戸",
+      "period": "2025年3月",
+      "source": "国土交通省 建築着工統計調査報告 (令和7年3月分、2025-04-30 公表)",
+      "trend": "前年同月比 +39.6%。持家 22,955 戸 (+37.9%)、貸家 42,706 戸 (+51.2%)、分譲 23,672 戸 (+23.4%)。季節調整済年率換算値 1,084 千戸",
+      "implication": "2025 年 4 月施行の法改正前に着工が 1 か月で約 9 万戸へ跳ねたため、月次の資材需要・施工負荷を予測するモデルには制度要因のダミー変数が要る。",
+      "factRef": "f-stat-014",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120",
+      "factRefs": [
+        "f-stat-015"
+      ]
+    },
+    {
+      "id": "stat-housing-starts-2026-08",
+      "name": "新設住宅着工戸数 (2026 年 8 月、月次最新値)",
+      "value": 63974,
+      "unit": "戸",
+      "period": "2026年8月",
+      "source": "国土交通省 建築着工統計調査報告 (令和8年8月分、2026-09-30 公表)",
+      "trend": "前年同月比 +6.1% (5 か月連続の増加)。季節調整済年率換算値 753 千戸 (前月比 -2.7%)。持家 17,713 戸、貸家 28,309 戸、分譲 16,838 戸",
+      "implication": "反動減の翌年で前年比はプラスだが年率 75 万戸にとどまり、2026 年の規模入力は 74〜76 万戸を基準にする。令和8年9月分は 2026-10-30 公表予定。",
+      "factRef": "f-stat-012",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00600120",
+      "factRefs": [
+        "f-stat-011",
+        "f-stat-013"
+      ]
+    },
+    {
+      "id": "stat-wood-demand-2024",
+      "name": "木材総需要量 (2024 年、丸太換算)",
+      "value": 8187.4,
+      "unit": "万m3",
+      "period": "2024年",
+      "source": "林野庁 令和6年 (2024年) 木材需給表 (2025-11-21 公表)",
+      "trend": "前年比 +196 万 m3 (+2.5%)。用材 -0.4%、燃料材 +11.0%。輸出量 400 万 3 千 m3 (+17.9%)",
+      "implication": "国内の木材流通全体 8,200 万 m3 のうち自社の取扱量の比率で、需給・価格予測 AI の対象市場の大きさを表す。",
+      "factRef": "f-stat-016",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00500217",
+      "factRefs": [
+        "f-stat-017"
+      ],
+      "notes": "需給表の元統計は農林水産省 木材統計調査 (statsCode 00500217、e-Stat API は appId が必要)。"
+    },
+    {
+      "id": "stat-wood-domestic-supply-2024",
+      "name": "国産材供給量 (国内生産量、2024 年)",
+      "value": 3480.9,
+      "unit": "万m3",
+      "period": "2024年",
+      "source": "林野庁 令和6年 (2024年) 木材需給表",
+      "trend": "前年比 +48 万 6 千 m3 (+1.4%)。用材は -2.5%、燃料材は +9.7%。輸入量は 4,706 万 5 千 m3 (+3.2%)",
+      "implication": "国産材 3,500 万 m3 が森林・原木〜製材セグメントの供給能力で、森林計測・原木流通の AI が扱う物量の上限になる。",
+      "factRef": "f-stat-018",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00500217",
+      "factRefs": [
+        "f-stat-019"
+      ]
+    },
+    {
+      "id": "stat-wood-self-sufficiency-2024",
+      "name": "木材自給率 (2024 年)",
+      "value": 42.5,
+      "unit": "%",
+      "period": "2024年",
+      "source": "林野庁 令和6年 (2024年) 木材需給表",
+      "trend": "前年比 -0.4 ポイント。建築用材等 52.9% (-2.4pt)、非建築用材等 36.5% (+0.7pt)。林野庁資料では製材用材の自給率 54%、パルプ・チップ用材 16%",
+      "implication": "建築用材の半分強が国産材で残りは輸入材のため、為替・海外相場・EUDR などの外部データを価格・調達 AI の入力に含める必要がある。",
+      "factRef": "f-stat-020",
+      "factRefs": [
+        "f-stat-021",
+        "f-stat-023"
+      ]
+    },
+    {
+      "id": "stat-precut-rate",
+      "name": "木造住宅のプレカット材利用率",
+      "value": 90,
+      "unit": "%",
+      "period": "2022年 (林野庁資料 2026年3月)",
+      "source": "林野庁 木材産業の現状と課題 (令和8年3月)、原資料: 全国木造住宅機械プレカット協会",
+      "trend": "1990 年 8% → 2000 年 52% → 2010 年 87% → 2022 年 94% (同資料グラフ)。構造材の人工乾燥 (KD) 率は 7 割",
+      "implication": "木造住宅の構造材はほぼ全量がプレカット工場を経由するため、CAD/BIM 連携や加工データ作成の AI 化はプレカット工程を標準経路として設計できる。",
+      "factRef": "f-stat-022",
+      "notes": "協会の原資料 (プレカットニュース) は本文を取得できず、林野庁 PDF の記載で確認した。"
+    },
+    {
+      "id": "stat-price-sugi-square-2026-09",
+      "name": "すぎ正角 (乾燥材) 価格 (2026 年 9 月、全国)",
+      "value": 79100,
+      "unit": "円/m3",
+      "period": "2026年9月",
+      "source": "農林水産省 木材価格統計調査 木材価格 (令和8年9月、2026-10-05 公表)",
+      "trend": "前月比 +0.5% (対前月差 +400 円)、前年同月比 103.1。規格: 厚 10.5cm×幅 10.5cm×長 3.0m",
+      "implication": "構造用柱材の仕入単価の基準値で、見積 AI の単価マスタと価格予測モデルの初期値に使う。",
+      "factRef": "f-stat-026",
+      "factRefs": [
+        "f-stat-025"
+      ],
+      "notes": "数値は同 PDF 1 ページ目の表。月次 PDF は https://www.maff.go.jp/j/tokei/kouhyou/mokuryu/kakaku/pdf/mokuzai_kakaku_<YYMM>.pdf (例 2609=令和8年9月)。統計表は e-Stat (Excel)。令和 7 年調査から調査対象を見直しており令和 6 年以前と接続しない。"
+    },
+    {
+      "id": "stat-price-hinoki-square-2026-09",
+      "name": "ひのき正角 (乾燥材) 価格 (2026 年 9 月、全国)",
+      "value": 95600,
+      "unit": "円/m3",
+      "period": "2026年9月",
+      "source": "農林水産省 木材価格統計調査 木材価格 (令和8年9月)",
+      "trend": "前月比 +0.2% (対前月差 +200 円)、前年同月比 100.1",
+      "implication": "ヒノキ柱はスギ柱より約 2 割高く、樹種別の単価差を見積・提案 AI の仕様選択ロジックに持たせる根拠になる。",
+      "factRef": "f-stat-025",
+      "notes": "表の値。ひのき中丸太は 22,400 円/m3 (前月比 +0.4%)、すぎ中丸太は 16,200 円/m3 (前月並み)。"
+    },
+    {
+      "id": "stat-import-sawn-unit-price-2026-08",
+      "name": "製材輸入平均単価 (2026 年 8 月)",
+      "value": 62896,
+      "unit": "円/m3",
+      "period": "2026年8月",
+      "source": "林野庁 木材貿易対策室 木材輸入の状況について (2026年8月実績)、財務省 貿易統計",
+      "trend": "前月比 +0%、前年同月比 +3%。カナダ材 65,186 円/m3、EU 材 55,856 円/m3",
+      "implication": "輸入材の着値はスギ正角の約 8 割の水準で、国産材との価格差を調達 AI の切替判断のしきい値に使う。",
+      "factRef": "f-stat-032",
+      "notes": "月次 PDF は林野庁「木材輸入に関する情報」ページから辿る。"
+    },
+    {
+      "id": "stat-us-ppi-lumber-2026-09",
+      "name": "米国 生産者物価指数 Lumber (WPU081、1982=100)",
+      "value": 282.34,
+      "unit": "指数",
+      "period": "2026年9月",
+      "source": "FRED (米国セントルイス連銀) / 米国労働統計局 PPI Commodity: Lumber and Wood Products: Lumber",
+      "trend": "2026 年 5 月 281.228 → 6 月 280.234 → 7 月 291.003 → 8 月 286.355 → 9 月 282.340 (CSV の直近 5 か月)",
+      "implication": "北米製材相場の月次指標で、輸入材価格の先行指標としてアプリが CSV を手動取得する。CME 木材先物の概況は公式ページが JavaScript 描画のため取得できない。",
+      "factRef": null,
+      "apiUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPU081",
+      "notes": "2026-10-24 に curl で CSV を取得して値を確認したが、verify_anchor.py (urllib) では FRED が接続を切断するため fact を付けられない。アプリ側は HttpClient で取得を試み、失敗時は手動貼付とする。"
+    },
+    {
+      "id": "stat-wood-import-value-2025",
+      "name": "木材輸入額 (2025 年)",
+      "value": 14911,
+      "unit": "億円",
+      "period": "2025年",
+      "source": "林野庁 2025年木材輸入実績 (表)、財務省 貿易統計 (第44類)",
+      "trend": "前年比 +2%。国別 1 位ベトナム 3,153 億円 (+32%)、中国 1,797 億円、EU 1,733 億円 (-5%)。2026 年 1〜8 月累計は 1 兆 449 億円 (+5%)",
+      "implication": "年 1.5 兆円の輸入のうち自社取扱分が為替・関税・EUDR 影響の対象で、調達 AI の為替感応度を試算する母数になる。",
+      "factRef": "f-stat-027",
+      "factRefs": [
+        "f-stat-031"
+      ]
+    },
+    {
+      "id": "stat-plywood-import-2025",
+      "name": "合板輸入量 (2025 年)",
+      "value": 146,
+      "unit": "万m3",
+      "period": "2025年",
+      "source": "林野庁 2025年木材輸入実績 (表)",
+      "trend": "前年比 -2%、輸入額 1,153 億円 (-5%)。インドネシア 59 万 m3 (41%)、マレーシア 58 万 m3 (39%)",
+      "implication": "合板は東南アジア 2 か国に 8 割を依存するため、調達リスク AI は産地の規制・物流遅延を監視対象にする。",
+      "factRef": "f-stat-029"
+    },
+    {
+      "id": "stat-glulam-import-2025",
+      "name": "集成材輸入量 (2025 年)",
+      "value": 64,
+      "unit": "万m3",
+      "period": "2025年",
+      "source": "林野庁 2025年木材輸入実績 (表)",
+      "trend": "前年比 -17%、輸入額 484 億円 (-13%)。構造用集成材は 53 万 m3 (-20%)。EU が 49 万 m3 (76%)",
+      "implication": "集成材は EU 依存が 76% で 2 年続きの減少であり、輸入梁材と国産集成材の切替を需給予測 AI のシナリオに置く。製材輸入量は 375 万 m3 (-6%)。",
+      "factRef": "f-stat-030",
+      "factRefs": [
+        "f-stat-028"
+      ]
+    },
+    {
+      "id": "stat-wood-export-2025",
+      "name": "木材輸出額 (2025 年)",
+      "value": 596,
+      "unit": "億円",
+      "period": "2025年",
+      "source": "林野庁 木材利用課 木材輸出をめぐる状況 (令和8年4月)",
+      "trend": "前年比 111%。林産物全体の輸出額は 735 億円。農林水産物・食品の輸出額は 1 兆 7,005 億円",
+      "implication": "輸出は輸入額の 4% にとどまるため EUDR (2026-12-30 適用開始) の直接影響は EU 向け輸出・EU 産輸入のトレーサビリティに限られ、改正クリーンウッド法 (2025-04-01 施行) の合法性確認を記録する文書 AI の方が全社的な対象になる。",
+      "factRef": "f-stat-033",
+      "factRefs": [
+        "f-stat-034",
+        "f-stat-035"
+      ]
+    },
+    {
+      "id": "stat-construction-employment-2025",
+      "name": "建設業就業者数 (2025 年平均)",
+      "value": 478,
+      "unit": "万人",
+      "period": "2025年",
+      "source": "総務省 労働力調査 (日建連 建設業ハンドブック 2026 の整理)",
+      "trend": "1997 年ピーク 685 万人の 69.8%。全産業の 7.0%。建設技能者は 296 万人 (ピーク比 63.8%)、技術職は 41 万人。国土交通省資料では 2024 年平均 477 万人",
+      "implication": "就業者 478 万人・技能者 296 万人が現場 AI (安全・進捗・施工管理) のユーザー母数で、1 人あたり削減時間×人数で効果を試算する。",
+      "factRef": "f-stat-036",
+      "apiUrl": "https://api.e-stat.go.jp/rest/3.0/app/json/getStatsList?appId=&statsCode=00200531",
+      "factRefs": [
+        "f-stat-037",
+        "f-stat-041"
+      ],
+      "notes": "総務省 年平均結果の本文には産業別の建設業の数値が文章で載らない (表のみ) ため、日建連の整理ページを出典にした。e-Stat API は appId が必要 (statsCode 00200531)。"
+    },
+    {
+      "id": "stat-construction-age55-share-2024",
+      "name": "建設業就業者の 55 歳以上比率 (2024 年平均)",
+      "value": 36.7,
+      "unit": "%",
+      "period": "2024年",
+      "source": "国土交通省 最近の建設産業行政について (令和7年9月)、総務省 労働力調査",
+      "trend": "29 歳以下は 11.7%。日建連の整理では 2025 年は 55 歳以上約 37%、29 歳以下約 12%",
+      "implication": "就業者の 3 分の 1 以上が 10 年以内に引退年齢に達するため、熟練者のノウハウを残すナレッジ AI と施工支援 AI の投資回収期間は 10 年を超えない設計にする。",
+      "factRef": "f-stat-040",
+      "factRefs": [
+        "f-stat-038"
+      ]
+    },
+    {
+      "id": "stat-carpenters-2020",
+      "name": "大工就業者数 (2020 年国勢調査)",
+      "value": 29.8,
+      "unit": "万人",
+      "period": "2020年",
+      "source": "総務省 国勢調査 (国土交通省資料を引用した鶴岡市 建設・建築審議会 資料4、2025-02-25)",
+      "trend": "1980 年ピークの約 3 分の 1。国土交通省は 2035 年前後に約 15 万人、2050 年に 10 万人程度と予測",
+      "implication": "大工が 15 年で半減する見通しのため、プレカット率向上・パネル化・施工ロボットや現場の画像 AI による省人化が住宅会社の前提になる。",
+      "factRef": "f-stat-043",
+      "factRefs": [
+        "f-stat-044"
+      ],
+      "notes": "国土交通省の懇談会資料そのものは URL を特定できず、同資料を引用した市の公開資料で確認した。2030/2040 年の推計値は確認できない。"
+    },
+    {
+      "id": "stat-forestry-workers-2020",
+      "name": "林業従事者数 (2020 年国勢調査)",
+      "value": 4.4,
+      "unit": "万人",
+      "period": "2020年",
+      "source": "林野庁 林業労働力の動向 (総務省 国勢調査)",
+      "trend": "長期減少後、2015〜2020 年は横ばい。高齢化率 (65 歳以上) 25%、若年者率 (35 歳未満) 17%",
+      "implication": "森林・原木セグメントの作業者は全国でも 4.4 万人しかおらず、ドローン・レーザー計測やスマート林業の AI は 1 人あたり管理面積を増やす方向で効果を測る。",
+      "factRef": "f-stat-042"
+    },
+    {
+      "id": "stat-wood-manufacturing-workers-2020",
+      "name": "木材・木製品製造業 (家具除く) の従事者数 (2020 年)",
+      "value": 10.3,
+      "unit": "万人",
+      "period": "2020年",
+      "source": "林野庁 木材産業の現状と課題 (令和8年3月)、厚生労働省 外国人雇用状況",
+      "trend": "約 5% (約 0.5 万人) が外国人労働者で、その約半数は技能実習生",
+      "implication": "製材・プレカット工場の人員規模から、検品・等級判定の画像 AI や乾燥工程 IoT の導入効果を 1 工場あたり数人分の省人化として試算する。",
+      "factRef": "f-stat-024"
+    },
+    {
+      "id": "stat-construction-engineer-gap-2030",
+      "name": "建設技術者の需給ギャップ (2030 年度、不足人数)",
+      "value": 7136,
+      "unit": "人",
+      "period": "2030年度 (推計)",
+      "source": "一般財団法人 建設経済研究所 建設経済レポート No.76 (2024年3月、ベースライン・2020年基準・ケース2)",
+      "trend": "不足率約 1.5%。成長実現シナリオでは 41,642 人 (約 8.0%) 不足。2035 年度までに 15% の生産性向上があれば解消",
+      "implication": "技術者 (施工管理) の不足は生産性 15% 向上で解消できる推計のため、施工管理 AI の目標 KPI を『技術者 1 人あたり業務時間 15% 削減』に置ける。",
+      "factRef": "f-stat-045",
+      "factRefs": [
+        "f-stat-046"
+      ],
+      "notes": "推計は建設技術者が対象で、技能労働者 (大工等) の不足見通しは建設業振興基金・国土交通省の公表値を確認できなかった。"
+    },
+    {
+      "id": "stat-ccus-registered-technicians-2026-04",
+      "name": "建設キャリアアップシステム (CCUS) 登録技術者数",
+      "value": 183.6,
+      "unit": "万人",
+      "period": "2026年4月",
+      "source": "日建連 建設業ハンドブック 2026 (建設キャリアアップシステム)",
+      "trend": "事業者登録は約 20.3 万社。就業履歴の蓄積は月間約 586.8 万タッチ",
+      "implication": "技能者の 6 割が CCUS に登録済みで、現場入退場 (カードリーダー・顔認証) と連携した安全・進捗 AI の ID 基盤として利用できる。",
+      "factRef": "f-stat-039"
+    },
+    {
+      "id": "stat-ai-market-2024",
+      "name": "国内 AI システム市場 (2024 年、支出額)",
+      "value": 13412,
+      "unit": "億円",
+      "period": "2024年",
+      "source": "IDC Japan プレスリリース 国内AIシステム市場予測 (2025-05-01)",
+      "trend": "前年比 +56.5%。2024〜2029 年 CAGR 25.6%、2029 年 4 兆 1,873 億円 (2024 年比 3.1 倍) 予測",
+      "implication": "国内 AI 支出は年 25% 成長が見込まれ、ベンダー価格の低下と機能拡充が続くため、構築例の費用は 1〜2 年で見直す前提にする。",
+      "factRef": "f-stat-047",
+      "factRefs": [
+        "f-stat-048"
+      ],
+      "notes": "2026 年版の IDC Japan プレスリリースは一覧ページが JavaScript 描画で特定できなかった。"
+    },
+    {
+      "id": "stat-ai-infra-market-2025",
+      "name": "国内 AI インフラ市場 (2025 年)",
+      "value": 6700,
+      "unit": "億円",
+      "period": "2025年",
+      "source": "IDC ブログ『1兆円へ向かう国内AIインフラ市場』",
+      "trend": "2030 年に 1 兆円規模へ。支出の 90.6% はサービスプロバイダー (ハイパースケーラー 58.9%、国内プロバイダー等 31.6%)、企業の直接投資は 9.4%",
+      "implication": "GPU インフラの 9 割はクラウド事業者側にあるため、自社の生成 AI・画像 AI はまず IaaS の GPU VM / マネージド API で組み、オンプレ GPU は推論専用の小規模構成に限る。",
+      "factRef": "f-stat-049",
+      "notes": "経済産業省 GENIAC/クラウドプログラム認定の GPU 規模は meti.go.jp が取得拒否 (403) で確認できなかった。"
+    },
+    {
+      "id": "stat-genai-individual-usage-2024",
+      "name": "個人の生成 AI 利用経験 (日本、2024 年度調査)",
+      "value": 26.7,
+      "unit": "%",
+      "period": "2024年度",
+      "source": "総務省 令和7年版 情報通信白書 (2025-07)",
+      "trend": "2023 年度 9.1% から約 3 倍。20 代は 44.7%。米国 68.8%、ドイツ 59.2%、中国 81.2%",
+      "implication": "住宅購入層の 4 人に 1 人しか生成 AI を使っていないため、顧客接点の AI (チャット・提案書) は人の説明と併用する導線で設計する。",
+      "factRef": "f-stat-050"
+    },
+    {
+      "id": "stat-genai-business-usage-2024",
+      "name": "業務での生成 AI 利用 (日本企業、2024 年度調査)",
+      "value": 55.2,
+      "unit": "%",
+      "period": "2024年度",
+      "source": "総務省 令和7年版 情報通信白書",
+      "trend": "「メールや議事録、資料作成等の補助」での使用は 47.3%。他国より低い水準",
+      "implication": "業務利用は半数超に広がった一方で用途は文書補助が中心で、本社・共通セグメントのバックオフィス生成 AI から着手するのが現実的である。",
+      "factRef": "f-stat-051"
+    },
+    {
+      "id": "stat-genai-adoption-tdb-2026",
+      "name": "生成 AI を業務で活用している企業 (2026 年 3 月調査)",
+      "value": 34.5,
+      "unit": "%",
+      "period": "2026年3月",
+      "source": "帝国データバンク 生成AIに関する企業の動向調査 (2026年3月、2026-05-14 公表)",
+      "trend": "大企業 46.5%、中小企業 32.4%、小規模企業 28.0%。活用企業の 86.7% が効果を実感。懸念の 1 位は情報の正確性 50.4%",
+      "implication": "活用企業の 9 割近くが効果を実感しており、PoC で終わらせず全社展開まで計画する根拠になる。",
+      "factRef": "f-stat-052",
+      "factRefs": [
+        "f-stat-054"
+      ],
+      "notes": "調査期間 2026-03-17〜31、有効回答 1 万 312 社。"
+    },
+    {
+      "id": "stat-genai-adoption-construction-tdb-2026",
+      "name": "建設業の生成 AI 活用率 (2026 年 3 月調査)",
+      "value": 26.4,
+      "unit": "%",
+      "period": "2026年3月",
+      "source": "帝国データバンク 生成AIに関する企業の動向調査 (2026年3月)",
+      "trend": "サービス 47.8%、金融 38.6%、不動産 34.9% に対し建設 26.4%、運輸・倉庫 27.5% は相対的に低い",
+      "implication": "建設・住宅業界は全産業平均より 8 ポイント低く、施工・現場セグメントでは先行事例が少ないぶん競争優位を作りやすい。",
+      "factRef": "f-stat-053"
+    },
+    {
+      "id": "stat-precut-shipments-2022",
+      "name": "プレカット製造業の製造品出荷額等 (2022 年)",
+      "value": 11358,
+      "unit": "億円",
+      "period": "2022年",
+      "source": "林野庁 令和6年度 森林・林業白書 (経済産業省 工業統計)",
+      "trend": "木材・木製品製造業全体 3 兆 7,538 億円のうち最大。製材業 8,876 億円、集成材 2,655 億円、合板・単板 5,247 億円。付加価値額はプレカット 2,671 億円",
+      "implication": "プレカット業が 1.1 兆円で製材業を上回る規模であり、製材・加工セグメントの AI 投資 (加工データ自動生成・検品) はプレカット工程を中心に組む。",
+      "factRef": "f-stat-056",
+      "factRefs": [
+        "f-stat-055"
+      ]
+    },
+    {
+      "id": "stat-industrial-electricity-increase-2010-2023",
+      "name": "産業向け電気料金平均単価の上昇率 (2010 年度→2023 年度)",
+      "value": 74,
+      "unit": "%",
+      "period": "2023年度",
+      "source": "資源エネルギー庁 電力システム改革の検証 資料3 (2024-12-25、電力取引報等)",
+      "trend": "家庭向けは約 35% 上昇。全体平均 (大手 10 社) は 2010 年度比 +7.3 円/kWh (+46%)。2023 年度は燃料価格低下と激変緩和対策で前年より低下",
+      "implication": "オンプレ/エッジ GPU の運用費は産業用電力単価の上昇をそのまま受けるため、構築例の電力費には 2010 年比 1.7 倍の単価と年数%の上振れ余地を置く。",
+      "factRef": "f-stat-057",
+      "notes": "円/kWh の絶対値は資源エネルギー庁 エネルギー動向 第14-1-8 の Excel にのみ載り、本文では確認できない。"
+    },
+    {
+      "id": "stat-sfc-sales-fy2025",
+      "name": "住友林業 連結売上高 (2025 年 12 月期)",
+      "value": 22675,
+      "unit": "億円",
+      "period": "2025年12月期",
+      "source": "住友林業 2025年12月期 決算短信 (2026-02-13)",
+      "trend": "前期比 +10.4%、営業利益 1,687 億円 (-13.3%)。住宅事業 5,853 億円 (+7.9%)、木材建材事業 2,529 億円 (-0.1%)、建築・不動産事業 1 兆 4,111 億円 (+13.8%)",
+      "implication": "木材建材流通 2,500 億円と国内住宅 5,900 億円を併せ持つ先行企業の規模で、同業態の AI 投資額の上限感 (売上比 0.1〜0.5%) を測る基準にする。",
+      "factRef": "f-stat-058"
+    },
+    {
+      "id": "stat-sfc-detached-units-fy2025",
+      "name": "住友林業 戸建注文住宅 販売棟数 (2025 年 12 月期)",
+      "value": 7772,
+      "unit": "棟",
+      "period": "2025年12月期",
+      "source": "住友林業 2025年12月期 決算概要 (2026-02-13)",
+      "trend": "前期 7,551 棟 (+2.9%)。受注棟数 8,357 棟 (+3.1%)、販売単価 48.7 百万円 (+4.3%)。2026 年は受注 8,200 棟計画",
+      "implication": "年 7,800 棟・単価 4,900 万円が国内戸建注文住宅の先行企業の規模で、営業・設計 AI の処理件数 (商談は受注の数倍) をこの比率で見積もる。",
+      "factRef": "f-stat-059",
+      "notes": "棟数は決算概要 PDF p.7 の表の値。本文の一節には数値が含まれない。"
+    },
+    {
+      "id": "stat-sekisui-sales-fy2025",
+      "name": "積水ハウス 連結売上高 (2026 年 1 月期)",
+      "value": 41979,
+      "unit": "億円",
+      "period": "2026年1月期 (2025-02〜2026-01)",
+      "source": "積水ハウス 2026年1月期 決算短信 (2026-03-05)",
+      "trend": "前期比 +3.4%、営業利益 3,414 億円 (+3.0%)。戸建住宅事業 4,789 億円 (0.0% 減)、2026 年度予想 売上 4 兆 3,530 億円",
+      "implication": "売上 4.2 兆円の先行企業でも国内戸建事業は 4,800 億円規模で、戸建部門単体の AI 投資は年数億円の桁になる。",
+      "factRef": "f-stat-060",
+      "factRefs": [
+        "f-stat-061"
+      ],
+      "notes": "2026-09-10 に決算短信の一部訂正が公表されている (t20260305_10.pdf)。"
+    },
+    {
+      "id": "stat-sekisui-detached-units-2025",
+      "name": "積水ハウス 戸建住宅 (請負) 国内建築戸数 (2025 年度)",
+      "value": 7891,
+      "unit": "戸",
+      "period": "2025年度",
+      "source": "積水ハウス 2025年度 Fact Book (2026-03-05、9月10日修正版)",
+      "trend": "2023 年 8,967 戸 → 2024 年 8,273 戸 → 2025 年 7,891 戸、2026 年予想 7,800 戸。分譲住宅は 268 戸。米国事業の引渡は 11,712 戸",
+      "implication": "先行企業の国内戸建は年 8 千戸弱で推移しており、1 社あたりの設計・見積 AI の年間処理量の上限感を示す。",
+      "factRef": "f-stat-062",
+      "notes": "戸数は Fact Book の表の値 (当社住宅建築戸数 国内)。"
+    },
+    {
+      "id": "stat-ichijo-sales-fy2025",
+      "name": "一条工務店 売上高 (グループ、2026 年 3 月 31 日現在)",
+      "value": 6251,
+      "unit": "億円",
+      "period": "2025年度",
+      "source": "一条工務店 会社概要 (公式サイト)",
+      "trend": "経常利益 約 454 億円、従業員数 約 7,600 名、全国約 520 拠点・50 工場・物流拠点",
+      "implication": "非上場の先行企業は売上 6,000 億円超で、工場生産 (自社工場 50 か所) を軸にした AI 活用の規模感を示す。年間引渡棟数は公式サイトに載らない。",
+      "factRef": "f-stat-063",
+      "notes": "会社概要の値は表形式で、注記の一節を anchor にした。"
+    },
+    {
+      "id": "stat-ick-sales-fy2025",
+      "name": "伊藤忠建材 売上高 連結 (2026 年 3 月期)",
+      "value": 2333,
+      "unit": "億円",
+      "period": "2026年3月期",
+      "source": "伊藤忠建材 会社概要 (公式サイト)",
+      "trend": "単体 1,844 億円",
+      "implication": "建材商社の先行企業は売上 2,000 億円台で、流通・物流セグメントの需要予測・EDI 連携 AI の取扱高の規模感になる。",
+      "factRef": "f-stat-064",
+      "notes": "ナイス (2026 年 3 月期 決算短信 PDF を IR ページ 1 ページ目で特定できず)、ジューテックホールディングス (ドメイン不明)、大和ハウス工業・飯田グループホールディングス (IR サイトが 403) は確認できなかった。"
+    },
+    {
+      "id": "stat-wti-2026-high-value-work",
+      "name": "AI 利用者のうち高付加価値業務に時間を使えるようになった割合",
+      "value": 66,
+      "unit": "%",
+      "period": "2026年2〜4月調査",
+      "source": "Microsoft 2026 Work Trend Index (2026-05-05)",
+      "trend": "58% は 1 年前には作れなかった成果物を作っていると回答。日本を含む 10 市場の AI 利用ナレッジワーカー 20,000 人。2023 年の Copilot 初期ユーザー調査ではタスクが 29% 速く、70% が生産性向上を回答",
+      "implication": "効果の相場は『時間創出 (3 人に 2 人)』『タスク 3 割高速化』であり、ビジネスケースの削減時間は保守的に 1 人週 1〜2 時間から置く。",
+      "factRef": "f-stat-065",
+      "factRefs": [
+        "f-stat-066",
+        "f-stat-067",
+        "f-stat-068"
+      ],
+      "notes": "2026 年版の本文に時間数 (時間/週) の数値はなく、割合のみ。"
+    },
+    {
+      "id": "stat-genai-roi-idc-2024",
+      "name": "生成 AI の投資収益率 (ROI、投資 1 ドルあたり)",
+      "value": 3.7,
+      "unit": "倍",
+      "period": "2024年調査",
+      "source": "IDC The Business Opportunity of AI (Microsoft 委託、2024-11-12 公表)",
+      "trend": "先行企業は 10.3 倍。AI 展開は平均 8 か月未満、価値の実現は 13 か月以内",
+      "implication": "投資回収の相場は 13 か月以内・ROI 3.7 倍で、構築例の月額費用に対して年間削減額が 3 倍以上になるかを採否の目安にする。",
+      "factRef": "f-stat-069",
+      "factRefs": [
+        "f-stat-070"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-stat-001",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha24.pdf",
+      "anchor": "令和6年の新設住宅着工戸数は  792,195戸。",
+      "ja": "2024 年の新設住宅着工戸数は 792,195 戸である。",
+      "kind": "pdf",
+      "date": "2025-01-31"
+    },
+    {
+      "id": "f-stat-002",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha24.pdf",
+      "anchor": "令和6年の持家は  218,175戸（前年比  2.8％減，  3年連続の減少）",
+      "ja": "2024 年の持家は 218,175 戸で前年比 2.8% 減である。",
+      "kind": "pdf",
+      "date": "2025-01-31"
+    },
+    {
+      "id": "f-stat-003",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha25.pdf",
+      "anchor": "令和7年の新設住宅着工戸数は  740,667戸。",
+      "ja": "2025 年の新設住宅着工戸数は 740,667 戸である。",
+      "kind": "pdf",
+      "date": "2026-01-30"
+    },
+    {
+      "id": "f-stat-004",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha25.pdf",
+      "anchor": "前年比では6.5％減となり、3年連続の減少。",
+      "ja": "2025 年の着工戸数は前年比 6.5% 減で 3 年連続の減少である。",
+      "kind": "pdf",
+      "date": "2026-01-30"
+    },
+    {
+      "id": "f-stat-005",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha25.pdf",
+      "anchor": "令和7年の持家は  201,285戸（前年比  7.7％減，  4年連続の減少）",
+      "ja": "2025 年の持家は 201,285 戸で前年比 7.7% 減、4 年連続の減少である。",
+      "kind": "pdf",
+      "date": "2026-01-30"
+    },
+    {
+      "id": "f-stat-006",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha25.pdf",
+      "anchor": "令和7年の貸家は  324,991戸（前年比  5.0％減，  3年連続の減少）",
+      "ja": "2025 年の貸家は 324,991 戸で前年比 5.0% 減である。",
+      "kind": "pdf",
+      "date": "2026-01-30"
+    },
+    {
+      "id": "f-stat-007",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha25.pdf",
+      "anchor": "令和7年の分譲住宅は 208,169戸（前年比  7.6％減，3年連続の減少）",
+      "ja": "2025 年の分譲住宅は 208,169 戸で前年比 7.6% 減である。",
+      "kind": "pdf",
+      "date": "2026-01-30"
+    },
+    {
+      "id": "f-stat-008",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha25.pdf",
+      "anchor": "一戸建住宅は 115,935戸（同    4.3％減，  3年連続の減少）",
+      "ja": "2025 年の分譲一戸建住宅は 115,935 戸で前年比 4.3% 減である。",
+      "kind": "pdf",
+      "date": "2026-01-30"
+    },
+    {
+      "id": "f-stat-009",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha714.pdf",
+      "anchor": "7年度の新設住宅着工戸数は711,171戸。",
+      "ja": "2025 年度 (2025-04〜2026-03) の新設住宅着工戸数は 711,171 戸である。",
+      "kind": "pdf",
+      "date": "2026-04-30"
+    },
+    {
+      "id": "f-stat-010",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha714.pdf",
+      "anchor": "前年度比では  12.9％減となり，昨年度の増加から再びの減少。",
+      "ja": "2025 年度の着工戸数は前年度比 12.9% 減である。",
+      "kind": "pdf",
+      "date": "2026-04-30"
+    },
+    {
+      "id": "f-stat-011",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha808.pdf",
+      "anchor": "8月の新設住宅着工は，持家，貸家，分譲住宅が増加したため，全体で前年同月比6.1％の増加となった。",
+      "ja": "2026 年 8 月の新設住宅着工は持家・貸家・分譲すべて増え、前年同月比 6.1% 増である。",
+      "kind": "pdf",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "f-stat-012",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha808.pdf",
+      "anchor": "新設住宅着工戸数は   63,974戸。",
+      "ja": "2026 年 8 月の新設住宅着工戸数は 63,974 戸である。",
+      "kind": "pdf",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "f-stat-013",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha808.pdf",
+      "anchor": "季節調整済年率換算値では   753千戸。",
+      "ja": "2026 年 8 月の季節調整済年率換算値は 753 千戸である。",
+      "kind": "pdf",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "f-stat-014",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha703.pdf",
+      "anchor": "3月の新設住宅着工は，持家，貸家,分譲住宅が増加したため，全体で前年同月比39.6％の増加となった。",
+      "ja": "2025 年 3 月の新設住宅着工は前年同月比 39.6% 増で、2025 年 4 月の改正建築基準法・改正建築物省エネ法施行前の駆け込みが表れた。",
+      "kind": "pdf",
+      "date": "2025-04-30"
+    },
+    {
+      "id": "f-stat-015",
+      "url": "https://www.mlit.go.jp/report/press/content/kencha703.pdf",
+      "anchor": "新設住宅着工戸数は 89,802戸。",
+      "ja": "2025 年 3 月の新設住宅着工戸数は 89,802 戸である。",
+      "kind": "pdf",
+      "date": "2025-04-30"
+    },
+    {
+      "id": "f-stat-016",
+      "url": "https://www.rinya.maff.go.jp/j/press/kikaku/251121.html",
+      "anchor": "令和6年（2024年）の木材の総需要量は8,187万4千立方メートルとなりました。",
+      "ja": "2024 年の木材総需要量は 8,187 万 4 千 m3 である。",
+      "kind": "html",
+      "date": "2025-11-21"
+    },
+    {
+      "id": "f-stat-017",
+      "url": "https://www.rinya.maff.go.jp/j/press/kikaku/251121.html",
+      "anchor": "前年と比較すると 196 万立方メートル（ 2.5 %）増加しました。",
+      "ja": "2024 年の総需要量は前年比 196 万 m3 (2.5%) 増である。",
+      "kind": "html",
+      "date": "2025-11-21"
+    },
+    {
+      "id": "f-stat-018",
+      "url": "https://www.rinya.maff.go.jp/j/press/kikaku/251121.html",
+      "anchor": "令和6年（2024年）の国内生産量は、3,480万9千立方メートルとなりました。",
+      "ja": "2024 年の国産材供給量 (国内生産量) は 3,480 万 9 千 m3 である。",
+      "kind": "html",
+      "date": "2025-11-21"
+    },
+    {
+      "id": "f-stat-019",
+      "url": "https://www.rinya.maff.go.jp/j/press/kikaku/251121.html",
+      "anchor": "令和6年（2024年）の輸入量は、4,706万5千立方メートルとなりました。",
+      "ja": "2024 年の木材輸入量は 4,706 万 5 千 m3 である。",
+      "kind": "html",
+      "date": "2025-11-21"
+    },
+    {
+      "id": "f-stat-020",
+      "url": "https://www.rinya.maff.go.jp/j/press/kikaku/251121.html",
+      "anchor": "令和6年（2024年）の木材自給率は42.5%となりました。",
+      "ja": "2024 年の木材自給率は 42.5% である。",
+      "kind": "html",
+      "date": "2025-11-21"
+    },
+    {
+      "id": "f-stat-021",
+      "url": "https://www.rinya.maff.go.jp/j/press/kikaku/251121.html",
+      "anchor": "建築用材等の自給率は52.9%で前年と比較すると2.4ポイント減少",
+      "ja": "2024 年の建築用材等の自給率は 52.9% で前年比 2.4 ポイント低下である。",
+      "kind": "html",
+      "date": "2025-11-21"
+    },
+    {
+      "id": "f-stat-022",
+      "url": "https://www.rinya.maff.go.jp/j/kouhou/bunyabetsu/attach/pdf/index-12.pdf",
+      "anchor": "大工の減少等に伴い、現場施工が容易なプレカット材の利用率は９割。",
+      "ja": "木造住宅のプレカット材利用率は 9 割である (原資料は全国木造住宅機械プレカット協会、グラフは 2022 年 94%)。",
+      "kind": "pdf",
+      "date": "2026-03"
+    },
+    {
+      "id": "f-stat-023",
+      "url": "https://www.rinya.maff.go.jp/j/kouhou/bunyabetsu/attach/pdf/index-12.pdf",
+      "anchor": "自給率を用途別にみると、製材用材は54％にのぼる一方、パルプ・チップ用材は16％に留まる。",
+      "ja": "用途別の自給率は製材用材 54%、パルプ・チップ用材 16% である。",
+      "kind": "pdf",
+      "date": "2026-03"
+    },
+    {
+      "id": "f-stat-024",
+      "url": "https://www.rinya.maff.go.jp/j/kouhou/bunyabetsu/attach/pdf/index-12.pdf",
+      "anchor": "木材・木製品製造業（家具除く）では、すでに従事者数（令和2年で10.3万人）の約５％（約0.5万人）が外国人労働者。",
+      "ja": "木材・木製品製造業 (家具除く) の従事者数は 2020 年で 10.3 万人、約 5% が外国人労働者である。",
+      "kind": "pdf",
+      "date": "2026-03"
+    },
+    {
+      "id": "f-stat-025",
+      "url": "https://www.maff.go.jp/j/tokei/kouhyou/mokuryu/kakaku/pdf/mokuzai_kakaku_2609.pdf",
+      "anchor": "令和８年９月の木材全国価格（主要品目）の概要は、以下のとおりである。",
+      "ja": "2026 年 9 月の木材価格 (全国・主要品目) の概要を示す資料で、表にすぎ中丸太 16,200 円/m3・ひのき中丸太 22,400 円/m3・すぎ正角 (乾燥材) 79,100 円/m3・ひのき正角 (乾燥材) 95,600 円/m3 が載る。",
+      "kind": "pdf",
+      "date": "2026-10-05"
+    },
+    {
+      "id": "f-stat-026",
+      "url": "https://www.maff.go.jp/j/tokei/kouhyou/mokuryu/kakaku/pdf/mokuzai_kakaku_2609.pdf",
+      "anchor": "すぎ正角（乾燥材）は対前月0.5％上昇",
+      "ja": "2026 年 9 月のすぎ正角 (乾燥材) 価格は前月比 0.5% 上昇である。",
+      "kind": "pdf",
+      "date": "2026-10-05"
+    },
+    {
+      "id": "f-stat-027",
+      "url": "https://www.rinya.maff.go.jp/j/boutai/attach/pdf/mokuzai_yunyuu_genjou-136.pdf",
+      "anchor": "2025 年の木材輸入額は、前年比＋２％増の１兆4,911 億円となった。",
+      "ja": "2025 年の木材輸入額は前年比 2% 増の 1 兆 4,911 億円である。",
+      "kind": "pdf"
+    },
+    {
+      "id": "f-stat-028",
+      "url": "https://www.rinya.maff.go.jp/j/boutai/attach/pdf/mokuzai_yunyuu_genjou-136.pdf",
+      "anchor": "2025 年の製材輸入量は、前年比▲６％減の375 万m3、輸入額は同▲２％減の2,261 億円となった。",
+      "ja": "2025 年の製材輸入量は 375 万 m3 (前年比 6% 減)、輸入額 2,261 億円である。",
+      "kind": "pdf"
+    },
+    {
+      "id": "f-stat-029",
+      "url": "https://www.rinya.maff.go.jp/j/boutai/attach/pdf/mokuzai_yunyuu_genjou-136.pdf",
+      "anchor": "2025 年の合板輸入量は、前年比▲２％減の146 万m3、輸入額は同▲５％減の1,153 億円となった。",
+      "ja": "2025 年の合板輸入量は 146 万 m3 (前年比 2% 減)、輸入額 1,153 億円である。",
+      "kind": "pdf"
+    },
+    {
+      "id": "f-stat-030",
+      "url": "https://www.rinya.maff.go.jp/j/boutai/attach/pdf/mokuzai_yunyuu_genjou-136.pdf",
+      "anchor": "2025 年の集成材輸入量は、前年比▲17％減の64 万m3、輸入額は同▲13％減の484 億円となった。",
+      "ja": "2025 年の集成材輸入量は 64 万 m3 (前年比 17% 減)、輸入額 484 億円である。",
+      "kind": "pdf"
+    },
+    {
+      "id": "f-stat-031",
+      "url": "https://www.rinya.maff.go.jp/j/boutai/attach/pdf/mokuzai_yunyuu_genjou-160.pdf",
+      "anchor": "2026年１月～８月の木材輸入額累計は、前年同期比＋５％の１兆449億円。",
+      "ja": "2026 年 1〜8 月の木材輸入額累計は前年同期比 5% 増の 1 兆 449 億円である。",
+      "kind": "pdf"
+    },
+    {
+      "id": "f-stat-032",
+      "url": "https://www.rinya.maff.go.jp/j/boutai/attach/pdf/mokuzai_yunyuu_genjou-160.pdf",
+      "anchor": "2026年８月の製材輸入平均単価（総輸入額／総輸入量）は、前月比＋０％の62,896円/ m3 （前年同月比＋３％増）。",
+      "ja": "2026 年 8 月の製材輸入平均単価は 62,896 円/m3 (前年同月比 3% 増) である。",
+      "kind": "pdf"
+    },
+    {
+      "id": "f-stat-033",
+      "url": "https://www.rinya.maff.go.jp/j/riyou/yusyutu/attach/pdf/mokuzai-yusyutsu-42.pdf",
+      "anchor": "⽊材輸出額は増加傾向で推移しており、2025年は596億円（前年⽐111％）となった。",
+      "ja": "2025 年の木材輸出額は 596 億円 (前年比 111%) である (PDF の「木」「比」は康熙部首の字形で収録されている)。",
+      "kind": "pdf",
+      "date": "2026-04"
+    },
+    {
+      "id": "f-stat-034",
+      "url": "https://www.rinya.maff.go.jp/j/boutai/mokuzai_yunyuu_genjou.html",
+      "anchor": "同規則は 2026 年 12 月 30 日から適用開始し、 EUTR を代替する予定となっています。",
+      "ja": "EU 森林破壊防止規則 (EUDR) は 2026 年 12 月 30 日から適用開始の予定である。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-035",
+      "url": "https://www.rinya.maff.go.jp/j/riyou/goho/",
+      "anchor": "改正クリーンウッド法が令和7年4月1日に施行されますが、掲載している手引き等は現行制度に対応したものです。",
+      "ja": "改正クリーンウッド法は 2025 年 4 月 1 日に施行された。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-036",
+      "url": "https://www.nikkenren.com/publication/handbook/chart6-4/index.html",
+      "anchor": "2025年における建設業就業者数は478万人、産業全体に占める割合は7.0％である。",
+      "ja": "2025 年の建設業就業者数は 478 万人で全産業の 7.0% である (総務省 労働力調査を日建連が整理)。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-037",
+      "url": "https://www.nikkenren.com/publication/handbook/chart6-4/index.html",
+      "anchor": "そのうち、建設技能者はピーク時（1997年464万人）比63.8％の296万人である。",
+      "ja": "2025 年の建設技能者は 296 万人でピーク時の 63.8% である。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-038",
+      "url": "https://www.nikkenren.com/publication/handbook/chart6-4/index.html",
+      "anchor": "建設業就業者は、2025年には55歳以上が約37％、29歳以下が約12％となり",
+      "ja": "2025 年の建設業就業者は 55 歳以上が約 37%、29 歳以下が約 12% である。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-039",
+      "url": "https://www.nikkenren.com/publication/handbook/chart6-4/index.html",
+      "anchor": "2026年4月時点の登録数は、技術者は約183.6万人、事業者は約20.3万社となっており",
+      "ja": "建設キャリアアップシステム (CCUS) の登録は 2026 年 4 月時点で技術者約 183.6 万人・事業者約 20.3 万社である。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-040",
+      "url": "https://www.mhlw.go.jp/content/11600000/001566406.pdf",
+      "anchor": "建設業就業者は、55歳以上が36.7％、29歳以下が11.7%と高齢化が進行し、次世代への技術承継が大きな課題。",
+      "ja": "2024 年 (暦年平均) の建設業就業者は 55 歳以上 36.7%、29 歳以下 11.7% である (国土交通省資料、総務省 労働力調査)。",
+      "kind": "pdf",
+      "date": "2025-09"
+    },
+    {
+      "id": "f-stat-041",
+      "url": "https://www.mhlw.go.jp/content/11600000/001566406.pdf",
+      "anchor": "建設業就業者：  685万人（H9）→504万人（H22）→477万人（R6）",
+      "ja": "建設業就業者は 1997 年 685 万人、2010 年 504 万人、2024 年 477 万人と推移した。",
+      "kind": "pdf",
+      "date": "2025-09"
+    },
+    {
+      "id": "f-stat-042",
+      "url": "https://www.rinya.maff.go.jp/j/routai/doukou/index.html",
+      "anchor": "林業従事者の数は長期的に減少傾向で推移しており、令和2年（2020年）には4万4千人となっています。",
+      "ja": "2020 年国勢調査の林業従事者数は 4 万 4 千人である。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-043",
+      "url": "https://www.city.tsuruoka.lg.jp/shisei/koutyou/shingikai/kensetsu/kenthikuR70225.files/dai15kaisiryou4.pdf",
+      "anchor": "大工就業者は2020 年時点で約29 万8 千人。",
+      "ja": "2020 年国勢調査の大工就業者は約 29 万 8 千人である (国土交通省資料を引用した鶴岡市審議会資料)。",
+      "kind": "pdf",
+      "date": "2025-02-25"
+    },
+    {
+      "id": "f-stat-044",
+      "url": "https://www.city.tsuruoka.lg.jp/shisei/koutyou/shingikai/kensetsu/kenthikuR70225.files/dai15kaisiryou4.pdf",
+      "anchor": "国土交通省では、2035 年前後に約15 万人となり、2050 年には10 万人程度となると予測している。",
+      "ja": "国土交通省は大工就業者が 2035 年前後に約 15 万人、2050 年に 10 万人程度になると予測している。",
+      "kind": "pdf",
+      "date": "2025-02-25"
+    },
+    {
+      "id": "f-stat-045",
+      "url": "https://www.rice.or.jp/wp-content/uploads/2024/03/76-3-9.pdf",
+      "anchor": "2030 年度では7,136 人（不足率：約1.5%）の不足が発生し、その後、2035 年度には不足が解消され、充足している。",
+      "ja": "建設経済研究所の推計 (ベースライン・2020 年基準・ケース 2) では建設技術者が 2030 年度に 7,136 人 (約 1.5%) 不足する。",
+      "kind": "pdf",
+      "date": "2024-03"
+    },
+    {
+      "id": "f-stat-046",
+      "url": "https://www.rice.or.jp/wp-content/uploads/2024/03/76-3-9.pdf",
+      "anchor": "2030 年度で41,642 人（不足率：約8.0%）、2035 年度で31,571 人（不足率：約6.3%）の不足が発生する。",
+      "ja": "成長実現シナリオでは建設技術者が 2030 年度に 41,642 人 (約 8.0%) 不足する。",
+      "kind": "pdf",
+      "date": "2024-03"
+    },
+    {
+      "id": "f-stat-047",
+      "url": "https://my.idc.com/getdoc.jsp?containerId=prJPJ53362125",
+      "anchor": "2024年の国内AIシステム市場は、前年比56.5％増の1兆3,412億円（支出額ベース）となりました。",
+      "ja": "IDC Japan による 2024 年の国内 AI システム市場は前年比 56.5% 増の 1 兆 3,412 億円 (支出額) である。",
+      "kind": "html",
+      "date": "2025-05-01"
+    },
+    {
+      "id": "f-stat-048",
+      "url": "https://my.idc.com/getdoc.jsp?containerId=prJPJ53362125",
+      "anchor": "2029年の市場規模は2024年比で3.1倍の4兆1,873億円になるとIDCは予測しています。",
+      "ja": "IDC Japan は 2029 年の国内 AI システム市場を 4 兆 1,873 億円 (2024〜2029 年 CAGR 25.6%) と予測する。",
+      "kind": "html",
+      "date": "2025-05-01"
+    },
+    {
+      "id": "f-stat-049",
+      "url": "https://www.idc.com/resource-center/blog/japan-ai-infra-market-outlook/",
+      "anchor": "2025年、国内市場は6,700億円に達しました。",
+      "ja": "IDC による 2025 年の国内 AI インフラ市場は 6,700 億円である。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-050",
+      "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112210.html",
+      "anchor": "生成AIサービスを「使っている（過去使ったことがある）」と回答した割合は、2024年度調査では26.7%であった。",
+      "ja": "総務省 令和 7 年版情報通信白書: 日本の個人の生成 AI 利用経験は 2024 年度調査で 26.7% (2023 年度 9.1%) である。",
+      "kind": "html",
+      "date": "2025-07"
+    },
+    {
+      "id": "f-stat-051",
+      "url": "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r07/html/nd112220.html",
+      "anchor": "何らかの業務で生成AIを利用していると回答した割合は、日本で55.2％（「業務で使用中」と回答した割合）であった",
+      "ja": "総務省 令和 7 年版情報通信白書: 何らかの業務で生成 AI を利用している企業の割合は日本で 55.2% である。",
+      "kind": "html",
+      "date": "2025-07"
+    },
+    {
+      "id": "f-stat-052",
+      "url": "https://www.tdb.co.jp/report/economic/20260514-genai/",
+      "anchor": "生成AIを業務で『活用している』（「非常に活用している」＋「やや活用している」）企業は、全体の34.5％だった",
+      "ja": "帝国データバンク 2026 年 3 月調査: 生成 AI を業務で活用している企業は 34.5% である。",
+      "kind": "html",
+      "date": "2026-05-14"
+    },
+    {
+      "id": "f-stat-053",
+      "url": "https://www.tdb.co.jp/report/economic/20260514-genai/",
+      "anchor": "他方、『建設』（26.4％）や『運輸・倉庫』（27.5％）は相対的に低い。",
+      "ja": "同調査で建設業の生成 AI 活用率は 26.4% と相対的に低い。",
+      "kind": "html",
+      "date": "2026-05-14"
+    },
+    {
+      "id": "f-stat-054",
+      "url": "https://www.tdb.co.jp/report/economic/20260514-genai/",
+      "anchor": "大企業では『活用している』が46.5％であるのに対し、中小企業は32.4％、小規模企業は28.0％であった",
+      "ja": "同調査で大企業 46.5%、中小企業 32.4%、小規模企業 28.0% が生成 AI を活用している。",
+      "kind": "html",
+      "date": "2026-05-14"
+    },
+    {
+      "id": "f-stat-055",
+      "url": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r6hakusyo_h/all/chap3_3_1.html",
+      "anchor": "木材・木製品製造業の製造品出荷額等でみると、令和4（2022）年は3兆7,538億円であった。",
+      "ja": "2022 年の木材・木製品製造業の製造品出荷額等は 3 兆 7,538 億円である (令和 6 年度 森林・林業白書)。",
+      "kind": "html",
+      "date": "2025-06-03"
+    },
+    {
+      "id": "f-stat-056",
+      "url": "https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r6hakusyo_h/all/chap3_3_1.html",
+      "anchor": "繊維板製造業は680億円、プレカット製造業は1兆1,358億円となっている（資料3－32）。",
+      "ja": "2022 年のプレカット製造業の製造品出荷額等は 1 兆 1,358 億円である。",
+      "kind": "html",
+      "date": "2025-06-03"
+    },
+    {
+      "id": "f-stat-057",
+      "url": "https://www.meti.go.jp/shingikai/enecho/denryoku_gas/denryoku_gas/pdf/084_03_00.pdf",
+      "anchor": "震災前と比べると、2023年度の平均単価は、家庭向けは約35％、産業向けは約74％上昇。",
+      "ja": "資源エネルギー庁: 2023 年度の電気料金平均単価は震災前 (2010 年度) 比で家庭向け約 35%、産業向け約 74% 上昇した。",
+      "kind": "pdf",
+      "date": "2024-12-25"
+    },
+    {
+      "id": "f-stat-058",
+      "url": "https://sfc.jp/information/ir/library/statements/pdf/2025-4q_ren.pdf",
+      "anchor": "売上高は２兆2,675億77百万円（前期比10.4％増）、営業利益は1,687億24百万円（同13.3％減）",
+      "ja": "住友林業の 2025 年 12 月期連結売上高は 2 兆 2,675 億 77 百万円 (前期比 10.4% 増) である。",
+      "kind": "pdf",
+      "date": "2026-02-13"
+    },
+    {
+      "id": "f-stat-059",
+      "url": "https://sfc.jp/information/ir/library/statements/pdf/2025-4q_gaiyo.pdf",
+      "anchor": "前年の好調な受注を反映し、戸建注文住宅事業は販売金額・販売棟数・単価とも前期を上回り、経常利益率も上昇。",
+      "ja": "住友林業の 2025 年 12 月期決算概要: 戸建注文住宅の販売棟数は 7,772 棟 (前期 7,551 棟)、受注棟数 8,357 棟、販売単価 48.7 百万円 (同資料 p.7 の表)。",
+      "kind": "pdf",
+      "date": "2026-02-13"
+    },
+    {
+      "id": "f-stat-060",
+      "url": "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/_227230/2025_kessan/t20260305.pdf",
+      "anchor": "売上高は４兆1,979億２千２百万円(前期比3.4％増)、営業利益は3,414億２百万円(前期比3.0％増)",
+      "ja": "積水ハウスの 2026 年 1 月期連結売上高は 4 兆 1,979 億円 (前期比 3.4% 増) である。",
+      "kind": "pdf",
+      "date": "2026-03-05"
+    },
+    {
+      "id": "f-stat-061",
+      "url": "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/_227230/2025_kessan/t20260305.pdf",
+      "anchor": "当事業の当期における売上高は4,789億５千２百万円(前期比0.0％減)",
+      "ja": "積水ハウスの戸建住宅事業の 2026 年 1 月期売上高は 4,789 億円 (前期比 0.0% 減) である。",
+      "kind": "pdf",
+      "date": "2026-03-05"
+    },
+    {
+      "id": "f-stat-062",
+      "url": "https://www.sekisuihouse.co.jp/company/financial/library/ir_document/_227230/2025_kessan/f20260305_10.pdf",
+      "anchor": "Number of Houses Built by Sekisui House in Japan (Units)",
+      "ja": "積水ハウス 2025 年度 Fact Book の国内住宅建築戸数の表: 戸建住宅 (請負) は 2024 年 8,273 戸・2025 年 7,891 戸・2026 年予想 7,800 戸。",
+      "kind": "pdf",
+      "date": "2026-03-05"
+    },
+    {
+      "id": "f-stat-063",
+      "url": "https://www.ichijo.co.jp/corporate/outline/",
+      "anchor": "※上記は、株式会社一条工務店だけでなくグループ関連企業なども含めた、2026年3月31日現在の数字です。",
+      "ja": "一条工務店の会社概要 (2026 年 3 月 31 日現在、グループ関連企業を含む) に売上高 約 6,251 億円・経常利益 約 454 億円・従業員数 約 7,600 名が載る。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-064",
+      "url": "https://www.ick.co.jp/company/profile.html",
+      "anchor": "単体：1,844億円/連結：2,333億円（2026年3月期 実績）",
+      "ja": "伊藤忠建材の 2026 年 3 月期売上高は単体 1,844 億円・連結 2,333 億円である。",
+      "kind": "html"
+    },
+    {
+      "id": "f-stat-065",
+      "url": "https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
+      "anchor": "AI has allowed them to spend more time on high-value work and 58% say they’re producing work they couldn’t have a year ago",
+      "ja": "Microsoft 2026 Work Trend Index: AI 利用者の 66% が高付加価値業務に時間を使えるようになったと回答し、58% が 1 年前には作れなかった成果物を作っていると回答した。",
+      "kind": "html",
+      "date": "2026-05-05"
+    },
+    {
+      "id": "f-stat-066",
+      "url": "https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
+      "anchor": "among 20,000 full-time employed or self-employed knowledge workers who use AI at work across 10 markets",
+      "ja": "同調査は日本を含む 10 市場の AI 利用ナレッジワーカー 20,000 人を対象に 2026 年 2〜4 月に実施した。",
+      "kind": "html",
+      "date": "2026-05-05"
+    },
+    {
+      "id": "f-stat-067",
+      "url": "https://news.microsoft.com/ja-jp/features/231124-copilots-earliest-users-teach-us-about-generative-ai-at-work/",
+      "anchor": "全体的にユーザーは、検索や文書作成、要約といった一連のタスクが 29% 速くなりました。",
+      "ja": "Microsoft の Copilot 初期ユーザー調査 (2023 年) では検索・文書作成・要約などのタスクが 29% 速くなった。",
+      "kind": "html",
+      "date": "2023-11-24"
+    },
+    {
+      "id": "f-stat-068",
+      "url": "https://news.microsoft.com/ja-jp/features/231124-copilots-earliest-users-teach-us-about-generative-ai-at-work/",
+      "anchor": "Copilot ユーザーの 70% が生産性が向上したと回答し、 68% が仕事の質が改善したと回答しています。",
+      "ja": "同調査で Copilot ユーザーの 70% が生産性向上、68% が仕事の質の改善を回答した。",
+      "kind": "html",
+      "date": "2023-11-24"
+    },
+    {
+      "id": "f-stat-069",
+      "url": "https://blogs.microsoft.com/blog/2024/11/12/idcs-2024-ai-opportunity-study-top-five-ai-trends-to-watch/",
+      "anchor": "For every $1 a company invests in generative AI, the ROI is $3.7x.",
+      "ja": "IDC 調査 (Microsoft 委託、2024 年 11 月): 生成 AI への投資 1 ドルあたりの ROI は 3.7 倍である。",
+      "kind": "html",
+      "date": "2024-11-12"
+    },
+    {
+      "id": "f-stat-070",
+      "url": "https://blogs.microsoft.com/blog/2024/11/12/idcs-2024-ai-opportunity-study-top-five-ai-trends-to-watch/",
+      "anchor": "On average, AI deployments are taking less than 8 months and organizations are realizing value within 13 months.",
+      "ja": "同調査で AI の展開は平均 8 か月未満、価値の実現 (投資回収の目安) は 13 か月以内である。",
+      "kind": "html",
+      "date": "2024-11-12"
+    }
+  ],
+  "notes": [
+    "verify_anchor.py --json の結果 (2026-10-24): checked=70 ng=0",
+    "FRED の WPU081 (米国 PPI Lumber) は curl で CSV を取得して 2026-09 の 282.340 を確認したが、verify_anchor.py (urllib) では FRED 側が接続を切断するため fact を付けられず、stat-us-ppi-lumber-2026-09 は factRef null・apiUrl のみ。CME 木材先物の公式ページは JavaScript 描画で出典にできない。",
+    "木造率 (新設住宅着工戸数のうち木造の割合) は建築着工統計の報道発表 PDF と林野庁 森林・林業白書の HTML 本文に見つからず (e-Stat の構造別統計表のみ) 未収録。",
+    "プレカット率は全国木造住宅機械プレカット協会の原資料 (プレカットニュース) の本文を取得できず、林野庁「木材産業の現状と課題 (令和8年3月)」の記載 (9 割、グラフは 2022 年 94%) で代替した。",
+    "大工就業者数と将来推計は国土交通省の懇談会資料の URL を特定できず、同資料を引用した鶴岡市 建設・建築審議会 資料4 (2025-02-25) を出典にした (confidence は推論)。2030/2040 年の推計値は確認できず、2035 年前後 約 15 万人・2050 年 10 万人程度のみ。",
+    "総務省 労働力調査 2025 年平均の報道資料 (PDF) には建設業の数値が表としてしか載らず文章がないため、同調査を整理した日建連 建設業ハンドブック 2026 のページを出典にした (478 万人)。国土交通省資料の 2024 年平均 477 万人も併記。",
+    "技能労働者の不足見通し (国土交通省・建設業振興基金) は公表値を確認できず、建設経済研究所の建設技術者の需給ギャップ推計 (2030 年度 7,136 人不足) で代替した。",
+    "経済産業省 GENIAC/クラウドプログラム認定の GPU 規模は meti.go.jp が 403 を返し、geniac.go.jp は JavaScript 描画のため確認できず未収録。IDC の国内 AI インフラ市場 (2025 年 6,700 億円) で代替。",
+    "産業用電気料金の円/kWh の絶対値は資源エネルギー庁 エネルギー動向 第14-1-8 の Excel にのみ載り本文にないため、2010→2023 年度の上昇率 (産業向け約 74%) のみ収録。",
+    "IoT 機器数は令和7年版 情報通信白書の本文 (HTML 全章を走査) に数値がなくデータ集の Excel のみ、国内 IoT 市場の IDC Japan 2026 年プレスリリースは一覧が JavaScript 描画で特定できず、いずれも未収録。IDC Japan の国内 AI システム市場も 2026 年版は特定できず 2025-05-01 公表分。",
+    "矢野経済研究所・富士キメラ総研の生成 AI 市場プレスリリースは URL を特定できなかった (Web 検索の回数上限に達し、後半は既知 URL の直接取得のみで調べた)。",
+    "大和ハウス工業・飯田グループホールディングスの IR サイトは 403 (bot 対策)、ナイスは 2026 年 3 月期 決算短信 PDF を IR 一覧の 1 ページ目で特定できず、ジューテックホールディングスは公式ドメインを特定できず、いずれも未収録。一条工務店の年間引渡棟数は公式サイトに掲載がない。",
+    "住友林業の販売棟数 7,772 棟、積水ハウスの建築戸数 7,891 戸、木材価格の円/m3、一条工務店・伊藤忠建材の売上高は PDF/HTML の表の値で、anchor は同じ資料の本文一節 (数値を含まないものがある) にした。",
+    "クリーンウッド法の登録木材関連事業者数は登録一覧 PDF (2026-09-30 現在) に総数の記載がなく、Web の件数表示は JavaScript 描画のため未収録 (改正法の施行日 2025-04-01 は fact に収録)。",
+    "2025 年 4 月分 建築着工統計の報道発表 PDF (kencha704.pdf) は本文を抽出できず、法改正後の反動は 2025 年度計 (711,171 戸、-12.9%) と 2025 年計で示した。",
+    "製材用材の自給率 54% の年次は林野庁資料の文脈 (令和 6 年 42.5% の直後) から 2024 年と読んだが資料に明記はない。2025 年木材輸入実績 PDF と 2026 年 8 月輸入状況 PDF の公表日は本文に記載がない。",
+    "e-Stat API は appId が必須。statsCode は e-Stat で確認: 00600120 建築着工統計調査、00200531 労働力調査、00500217 木材統計調査。木材価格統計調査の statsCode は未確認。農林水産省 木材価格の月次 PDF は https://www.maff.go.jp/j/tokei/kouhyou/mokuryu/kakaku/pdf/mokuzai_kakaku_<YYMM>.pdf、国土交通省 建築着工統計の報道発表 PDF は https://www.mlit.go.jp/report/press/content/kencha<YY|YMM>.pdf の規則で取得できる。",
+    "積水ハウスの 2026 年 1 月期 決算短信は 2026-09-10 に一部訂正版 (t20260305_10.pdf) が出ているが、本文確認は原本 (t20260305.pdf) で行った。"
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "_note": "構築パターン (構築例の型)。variants の archId は research/out/usecases-arch.json の architectures[].id を指し、経路 (hops)・構築手順・対策・リスク・IaaS 連携の文を自動で取り込む。components は mixins (共通の束) + 固有の部品。",
+  "serviceMap": {
+    "Bedrock Knowledge": "cmp-aws-opensearch-serverless", "Knowledge Bases": "cmp-aws-opensearch-serverless", "OpenSearch": "cmp-aws-opensearch-serverless",
+    "Bedrock Data Automation": "cmp-aws-bda-docs", "Data Automation": "cmp-aws-bda-docs", "Textract": "cmp-aws-bda-docs",
+    "Bedrock Guardrails": "cmp-aws-guardrails", "Guardrails": "cmp-aws-guardrails",
+    "AgentCore": "cmp-aws-llm-std-in", "Bedrock": "cmp-aws-llm-std-in",
+    "Kendra": "cmp-aws-kendra", "Amazon Q": "cmp-aws-q-business", "Quick": "cmp-aws-q-business",
+    "SageMaker": "cmp-aws-sagemaker-endpoint", "Rekognition": "cmp-aws-rekognition", "Kinesis Video": "cmp-aws-kinesis", "Kinesis": "cmp-aws-kinesis",
+    "IoT Core": "cmp-aws-iot-core-msgs", "Greengrass": "cmp-aws-greengrass", "SiteWise": "cmp-aws-iot-sitewise", "TwinMaker": "cmp-aws-iot-sitewise",
+    "Timestream": "cmp-aws-s3", "Amazon S3": "cmp-aws-s3", "S3": "cmp-aws-s3", "Glue": "cmp-aws-lambda", "Redshift": "cmp-aws-redshift-serverless", "Athena": "cmp-aws-redshift-serverless",
+    "Step Functions": "cmp-aws-lambda", "Lambda": "cmp-aws-lambda", "API Gateway": "cmp-aws-apigw", "Fargate": "cmp-aws-fargate", "ECS": "cmp-aws-fargate", "App Runner": "cmp-aws-fargate",
+    "Aurora": "cmp-aws-rds", "RDS": "cmp-aws-rds", "DynamoDB": "cmp-aws-rds",
+    "Direct Connect": "cmp-aws-dx-hosted-100m", "Site-to-Site VPN": "cmp-aws-vpn", "PrivateLink": "cmp-aws-privatelink", "Transit Gateway": "cmp-aws-tgw",
+    "IAM Identity Center": "cmp-aws-iam-identity-center", "CloudWatch": "cmp-aws-cloudwatch", "CloudTrail": "cmp-aws-cloudwatch", "GuardDuty": "cmp-aws-guardduty", "Macie": "cmp-aws-guardduty", "WAF": "cmp-aws-waf",
+    "Location Service": "cmp-aws-lambda", "Amazon Connect": "cmp-aws-lambda", "Transcribe": "cmp-aws-llm-low-in", "Outposts": "cmp-onprem-core", "EC2": "cmp-aws-gpu-g6e",
+    "Azure OpenAI": "cmp-az-llm-std-in", "Foundry Models": "cmp-az-llm-std-in", "Foundry Agent": "cmp-az-llm-std-in", "Microsoft Foundry": "cmp-az-llm-std-in",
+    "Azure AI Search": "cmp-az-search-s1", "Document Intelligence": "cmp-az-docint-prebuilt", "Content Understanding": "cmp-az-vision-custom", "Custom Vision": "cmp-az-vision-custom", "Video Indexer": "cmp-az-vision-custom", "Azure AI Vision": "cmp-az-vision-custom",
+    "Content Safety": "cmp-az-content-safety", "Blob": "cmp-az-blob", "Data Lake": "cmp-az-blob", "Logic Apps": "cmp-az-functions", "Functions": "cmp-az-functions", "Durable": "cmp-az-functions",
+    "API Management": "cmp-az-apim", "App Service": "cmp-az-app-service", "Container Apps": "cmp-az-app-service", "Teams": "cmp-az-app-service", "Communication Services": "cmp-line-official",
+    "Entra": "cmp-az-entra-p1", "ExpressRoute": "cmp-az-er-100m", "VPN Gateway": "cmp-az-vpn-gw", "Private Link": "cmp-az-private-link", "Private Endpoint": "cmp-az-private-link",
+    "Device Provisioning": "cmp-az-iot-dps", "IoT Hub": "cmp-az-iot-hub-s1", "IoT Edge": "cmp-az-iot-edge", "IoT Operations": "cmp-az-iot-edge", "Event Hubs": "cmp-az-eventhubs", "Stream Analytics": "cmp-az-eventhubs", "Event Grid": "cmp-az-functions",
+    "Fabric": "cmp-az-fabric-f8", "Digital Twins": "cmp-az-fabric-f8", "Machine Learning": "cmp-az-ml-endpoint", "SQL": "cmp-az-sql", "Cosmos": "cmp-az-sql",
+    "Log Analytics": "cmp-az-monitor", "Monitor": "cmp-az-monitor", "Defender": "cmp-az-defender", "Firewall": "cmp-az-firewall", "Purview": "cmp-ai-governance", "Azure Arc": "cmp-onprem-core", "Azure Maps": "cmp-az-functions", "Speech": "cmp-az-llm-low-in",
+    "Copilot Studio": "cmp-copilot-studio", "Microsoft Copilot": "cmp-m365-copilot", "Microsoft 365 Copilot": "cmp-m365-copilot", "Power": "cmp-power-platform", "Dataverse": "cmp-power-platform", "SharePoint": "cmp-m365-copilot",
+    "Gemini": "cmp-domestic-llm", "Vertex": "cmp-domestic-llm",
+    "LINE": "cmp-line-official", "ANDPAD": "cmp-saas-construction", "SpiderPlus": "cmp-saas-construction", "施工管理": "cmp-saas-construction",
+    "ドローン": "cmp-iot-drone", "LiDAR": "cmp-iot-scanner", "360": "cmp-iot-scanner", "スキャナ": "cmp-iot-scanner", "カメラ": "cmp-iot-camera", "ウェアラブル": "cmp-iot-wearable", "水分計": "cmp-iot-moisture",
+    "センサー": "cmp-iot-env-sensor", "ゲートウェイ": "cmp-iot-gateway", "GPS": "cmp-iot-gps", "RFID": "cmp-iot-rfid", "Jetson": "cmp-iot-edge-ai", "エッジ": "cmp-iot-edge-ai", "HEMS": "cmp-iot-hems", "SAP": "cmp-onprem-core", "基幹": "cmp-onprem-core", "GPU サーバー": "cmp-local-gpu-server", "Ollama": "cmp-local-llm-software", "vLLM": "cmp-local-llm-software"
+  },
+  "mixins": {
+    "az-common": [
+      {"ref": "cmp-az-entra-p1", "qtyRule": "users", "condition": "no-m365", "note": "Microsoft 365 E3/E5 が無い場合だけ"},
+      {"ref": "cmp-az-monitor", "qtyRule": "fixed", "factor": 50, "note": "ログ 50 GB/月"},
+      {"ref": "cmp-az-private-link", "qtyRule": "hours", "factor": 2, "note": "OpenAI・Search/Storage の 2 エンドポイント"},
+      {"ref": "cmp-az-content-safety", "qtyRule": "queries", "factor": 0.001, "note": "全問合せの入出力を検査"},
+      {"ref": "cmp-az-defender", "qtyRule": "hours", "factor": 2, "note": "2 ノード相当"},
+      {"ref": "cmp-ai-governance", "qtyRule": "ops-fte", "factor": 0.2},
+      {"ref": "cmp-ops-engineer", "qtyRule": "ops-fte"},
+      {"ref": "cmp-training", "qtyRule": "users"},
+      {"ref": "cmp-onprem-core", "qtyRule": "fixed", "condition": "hybrid"}
+    ],
+    "az-hybrid": [
+      {"ref": "cmp-az-er-50m", "qtyRule": "fixed", "condition": "hybrid-50m"},
+      {"ref": "cmp-az-er-100m", "qtyRule": "fixed", "condition": "hybrid-100m"},
+      {"ref": "cmp-az-er-1g", "qtyRule": "fixed", "condition": "hybrid-1g"},
+      {"ref": "cmp-az-er-gw", "qtyRule": "hours", "condition": "hybrid-line"},
+      {"ref": "cmp-az-vpn-gw", "qtyRule": "hours", "condition": "hybrid-vpn"},
+      {"ref": "cmp-az-firewall", "qtyRule": "hours", "condition": "hybrid & redundant", "note": "冗長構成ではハブ VNet に Firewall を置く"}
+    ],
+    "az-llm": [
+      {"ref": "cmp-az-llm-std-in", "qtyRule": "tokens-in", "condition": "llm-standard"},
+      {"ref": "cmp-az-llm-std-out", "qtyRule": "tokens-out", "condition": "llm-standard"},
+      {"ref": "cmp-az-llm-high-in", "qtyRule": "tokens-in", "condition": "llm-high"},
+      {"ref": "cmp-az-llm-high-out", "qtyRule": "tokens-out", "condition": "llm-high"},
+      {"ref": "cmp-az-llm-low-in", "qtyRule": "tokens-in", "condition": "llm-low"},
+      {"ref": "cmp-az-llm-low-out", "qtyRule": "tokens-out", "condition": "llm-low"},
+      {"ref": "cmp-domestic-llm", "qtyRule": "fixed", "condition": "llm-domestic", "note": "国産 LLM は要見積 (③の公表価格を参照)"},
+      {"ref": "cmp-az-gpu-a100", "qtyRule": "gpu-hours", "condition": "llm-local", "note": "Azure 上でオープンモデルを自社運用"},
+      {"ref": "cmp-local-llm-software", "qtyRule": "fixed", "condition": "llm-local"}
+    ],
+    "az-app": [
+      {"ref": "cmp-az-app-service", "qtyRule": "hours-ha"},
+      {"ref": "cmp-az-functions", "qtyRule": "fixed"},
+      {"ref": "cmp-az-apim", "qtyRule": "fixed"},
+      {"ref": "cmp-az-sql", "qtyRule": "hours-ha", "factor": 2, "note": "2 vCore"},
+      {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 100, "note": "基本 100 GB + 文書・IoT の蓄積"}
+    ],
+    "aws-common": [
+      {"ref": "cmp-aws-iam-identity-center", "qtyRule": "fixed"},
+      {"ref": "cmp-aws-cloudwatch", "qtyRule": "fixed"},
+      {"ref": "cmp-aws-privatelink", "qtyRule": "hours", "factor": 3, "note": "Bedrock・S3・Secrets の 3 エンドポイント"},
+      {"ref": "cmp-aws-guardrails", "qtyRule": "queries", "factor": 0.001},
+      {"ref": "cmp-aws-guardduty", "qtyRule": "fixed"},
+      {"ref": "cmp-aws-waf", "qtyRule": "fixed"},
+      {"ref": "cmp-ai-governance", "qtyRule": "ops-fte", "factor": 0.2},
+      {"ref": "cmp-ops-engineer", "qtyRule": "ops-fte"},
+      {"ref": "cmp-training", "qtyRule": "users"},
+      {"ref": "cmp-onprem-core", "qtyRule": "fixed", "condition": "hybrid"}
+    ],
+    "aws-hybrid": [
+      {"ref": "cmp-aws-dx-hosted-100m", "qtyRule": "hours", "condition": "hybrid-50m|hybrid-100m"},
+      {"ref": "cmp-aws-dx-1g", "qtyRule": "hours", "condition": "hybrid-1g"},
+      {"ref": "cmp-aws-tgw", "qtyRule": "hours", "condition": "hybrid-line"},
+      {"ref": "cmp-aws-vpn", "qtyRule": "hours", "condition": "hybrid-vpn"}
+    ],
+    "aws-llm": [
+      {"ref": "cmp-aws-llm-std-in", "qtyRule": "tokens-in", "condition": "llm-standard"},
+      {"ref": "cmp-aws-llm-std-out", "qtyRule": "tokens-out", "condition": "llm-standard"},
+      {"ref": "cmp-aws-llm-high-in", "qtyRule": "tokens-in", "condition": "llm-high"},
+      {"ref": "cmp-aws-llm-high-out", "qtyRule": "tokens-out", "condition": "llm-high"},
+      {"ref": "cmp-aws-llm-low-in", "qtyRule": "tokens-in", "condition": "llm-low"},
+      {"ref": "cmp-aws-llm-low-out", "qtyRule": "tokens-out", "condition": "llm-low"},
+      {"ref": "cmp-domestic-llm", "qtyRule": "fixed", "condition": "llm-domestic"},
+      {"ref": "cmp-aws-gpu-g6e", "qtyRule": "gpu-hours", "condition": "llm-local", "note": "AWS 上でオープンモデルを自社運用"},
+      {"ref": "cmp-local-llm-software", "qtyRule": "fixed", "condition": "llm-local"}
+    ],
+    "aws-app": [
+      {"ref": "cmp-aws-fargate", "qtyRule": "fixed"},
+      {"ref": "cmp-aws-lambda", "qtyRule": "fixed"},
+      {"ref": "cmp-aws-apigw", "qtyRule": "fixed"},
+      {"ref": "cmp-aws-rds", "qtyRule": "hours-ha"},
+      {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 100}
+    ],
+    "iot-az": [
+      {"ref": "cmp-az-iot-hub-s1", "qtyRule": "iot-hub-units", "condition": "iot"},
+      {"ref": "cmp-az-iot-dps", "qtyRule": "iot-devices", "factor": 0.002, "condition": "iot", "note": "1 台あたり 2 操作/月"},
+      {"ref": "cmp-az-eventhubs", "qtyRule": "hours-ha", "condition": "iot"},
+      {"ref": "cmp-az-fabric-f8", "qtyRule": "hours", "condition": "iot", "note": "Real-Time Intelligence + Lakehouse"},
+      {"ref": "cmp-az-ml-endpoint", "qtyRule": "hours", "condition": "iot"}
+    ],
+    "iot-aws": [
+      {"ref": "cmp-aws-iot-core-msgs", "qtyRule": "iot-msgs", "condition": "iot"},
+      {"ref": "cmp-aws-iot-core-conn", "qtyRule": "iot-conn-minutes", "condition": "iot"},
+      {"ref": "cmp-aws-iot-core-rules", "qtyRule": "iot-msgs", "condition": "iot"},
+      {"ref": "cmp-aws-iot-core-shadow", "qtyRule": "iot-msgs", "factor": 0.1, "condition": "iot"},
+      {"ref": "cmp-aws-kinesis", "qtyRule": "hours", "factor": 2, "condition": "iot"},
+      {"ref": "cmp-aws-redshift-serverless", "qtyRule": "fixed", "condition": "iot"},
+      {"ref": "cmp-aws-sagemaker-endpoint", "qtyRule": "hours", "condition": "iot"},
+      {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 200}
+    ],
+    "iot-field": [
+      {"ref": "cmp-iot-gateway", "qtyRule": "iot-gateways", "factor": 50, "note": "50 台に 1 台"},
+      {"ref": "cmp-installation", "qtyRule": "iot-devices"},
+      {"ref": "cmp-sim-ltem", "qtyRule": "sims", "note": "LPWA/LTE-M 回線 (Wi-Fi 接続の機器は不要)"}
+    ]
+  },
+  "phases": {
+    "standard": [
+      {"name": "PoC (3 か月)", "months": 3, "roles": [{"role": "PM", "fte": 0.3}, {"role": "AI エンジニア", "fte": 1.0}, {"role": "業務担当", "fte": 0.3}], "deliverables": ["対象業務と評価指標の確定", "検証環境と試作", "効果と課題の報告"]},
+      {"name": "パイロット (3 か月)", "months": 3, "roles": [{"role": "PM", "fte": 0.3}, {"role": "AI エンジニア", "fte": 1.0}, {"role": "インフラ", "fte": 0.5}, {"role": "業務担当", "fte": 0.5}], "deliverables": ["部門限定の本番相当環境", "利用規程・運用手順", "KPI の実測"]},
+      {"name": "本番構築 (3 か月)", "months": 3, "roles": [{"role": "PM", "fte": 0.5}, {"role": "AI エンジニア", "fte": 1.5}, {"role": "インフラ", "fte": 1.0}, {"role": "セキュリティ", "fte": 0.3}, {"role": "業務担当", "fte": 0.5}], "deliverables": ["全社展開の環境 (冗長・監視・バックアップ)", "基幹・CRM 連携", "教育と展開計画"]},
+      {"name": "定着 (3 か月)", "months": 3, "roles": [{"role": "PM", "fte": 0.2}, {"role": "業務担当", "fte": 0.5}, {"role": "情報システム", "fte": 0.3}], "deliverables": ["利用率と効果の確認", "改善の継続 (プロンプト・索引・モデル更新)"]}
+    ],
+    "iot": [
+      {"name": "機器選定・現場検証 (3 か月)", "months": 3, "roles": [{"role": "PM", "fte": 0.3}, {"role": "IoT エンジニア", "fte": 1.0}, {"role": "現場担当", "fte": 0.5}], "deliverables": ["機器候補の選定 (技適・電源・通信)", "1 拠点での計測と通信の確認", "データ項目と送信間隔の確定"]},
+      {"name": "PoC 分析 (3 か月)", "months": 3, "roles": [{"role": "PM", "fte": 0.3}, {"role": "データ/AI エンジニア", "fte": 1.0}, {"role": "現場担当", "fte": 0.3}], "deliverables": ["取り込み基盤と可視化", "異常検知/予測モデルの試作", "効果の報告"]},
+      {"name": "本番構築・設置 (4 か月)", "months": 4, "roles": [{"role": "PM", "fte": 0.5}, {"role": "IoT エンジニア", "fte": 1.0}, {"role": "データ/AI エンジニア", "fte": 1.0}, {"role": "設置工事", "fte": 1.0}, {"role": "セキュリティ", "fte": 0.3}], "deliverables": ["全拠点への設置", "機器管理 (登録・証明書・更新) の運用", "監視とアラート"]},
+      {"name": "定着 (3 か月)", "months": 3, "roles": [{"role": "PM", "fte": 0.2}, {"role": "現場担当", "fte": 0.5}, {"role": "情報システム", "fte": 0.3}], "deliverables": ["しきい値の調整", "機器の保守計画"]}
+    ]
+  },
+  "patterns": [
+    {"id": "pat-knowledge-rag", "name": "社内ナレッジ RAG (施工マニュアル・商品・規程)", "useCaseRefs": ["uc-knowledge-rag"], "summary": "社内文書を取り込んで索引を作り、LLM が出典付きで答える。全社員が使う最初の一歩。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 3000, "note": "上位 5 チャンク + 質問"}, {"key": "outputTokensPerQuery", "value": 500}, {"key": "tokensPerPage", "value": 1500}],
+     "hoursSavedPerUserPerMonth": 4, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Microsoft Foundry + Azure AI Search", "archId": "arch-knowledge-rag-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-embed", "qtyRule": "tokens-in-docs", "note": "毎月の取り込み分をベクトル化"}, {"ref": "cmp-az-search-s1", "qtyRule": "hours-ha", "note": "冗長はレプリカ 2"}, {"ref": "cmp-az-docint-prebuilt", "qtyRule": "pages", "note": "取り込み時の OCR・レイアウト解析"}]},
+       {"cloud": "AWS", "name": "Amazon Bedrock Knowledge Bases + OpenSearch Serverless", "archId": "arch-knowledge-rag-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-embed", "qtyRule": "tokens-in-docs"}, {"ref": "cmp-aws-opensearch-serverless", "qtyRule": "hours", "factor": 4, "note": "索引 2 + 検索 2 OCU"}, {"ref": "cmp-aws-bda-docs", "qtyRule": "pages"}]}
+     ]},
+    {"id": "pat-sales-chat", "name": "営業チャット / LINE 接客・来場予約", "useCaseRefs": ["uc-sales-chat"], "summary": "見込み客・施主からの問合せに LINE や Web チャットで一次対応し、来場予約と担当への引き継ぎを行う。CRM と連携。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 1500}, {"key": "outputTokensPerQuery", "value": 400}, {"key": "tokensPerPage", "value": 1500}],
+     "hoursSavedPerUserPerMonth": 3, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Foundry Agent Service + LINE Messaging API", "archId": "arch-sales-chat-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-line-official", "qtyRule": "fixed"}, {"ref": "cmp-az-search-s1", "qtyRule": "hours-ha", "note": "商品・展示場・FAQ の索引"}, {"ref": "cmp-crm-ai-addon", "qtyRule": "fixed", "condition": "crm:Salesforce|crm:Dynamics 365"}, {"ref": "cmp-kintone", "qtyRule": "users", "factor": 0.5, "condition": "crm:kintone"}]},
+       {"cloud": "AWS", "name": "API Gateway + Lambda + Bedrock Agents + LINE", "archId": "arch-sales-chat-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-line-official", "qtyRule": "fixed"}, {"ref": "cmp-aws-opensearch-serverless", "qtyRule": "hours", "factor": 2}, {"ref": "cmp-crm-ai-addon", "qtyRule": "fixed", "condition": "crm:Salesforce|crm:Dynamics 365"}, {"ref": "cmp-kintone", "qtyRule": "users", "factor": 0.5, "condition": "crm:kintone"}]}
+     ]},
+    {"id": "pat-contact-center", "name": "コールセンター要約・アフター問合せ対応", "useCaseRefs": ["uc-contact-center"], "summary": "通話の文字起こしと要約、問合せの分類と回答案、修繕依頼の起票を自動化する。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 2500, "note": "1 通話の文字起こし"}, {"key": "outputTokensPerQuery", "value": 300}],
+     "hoursSavedPerUserPerMonth": 5, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Azure Speech + Foundry Models (バッチ)", "archId": "arch-contact-center-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-search-s1", "qtyRule": "hours", "note": "FAQ・修繕履歴の索引"}]},
+       {"cloud": "AWS", "name": "Amazon Connect + Transcribe + Bedrock", "archId": "arch-contact-center-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-opensearch-serverless", "qtyRule": "hours", "factor": 2}]}
+     ]},
+    {"id": "pat-estimate-ai", "name": "見積・積算 AI (図面・拾い出し)", "useCaseRefs": ["uc-estimate-ai"], "summary": "図面と仕様書から数量を拾い、単価マスタと過去見積を参照して見積原案を作る。人が確認して確定。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 6000, "note": "図面の注記 + 単価表の抜粋 (1 見積依頼あたり)"}, {"key": "outputTokensPerQuery", "value": 1500}, {"key": "tokensPerPage", "value": 1200}],
+     "hoursSavedPerUserPerMonth": 6, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Document Intelligence + Foundry Models + 基幹の単価マスタ", "archId": "arch-estimate-ai-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-docint-prebuilt", "qtyRule": "pages"}, {"ref": "cmp-az-docint-custom", "qtyRule": "pages", "factor": 0.5, "note": "自社の見積書式は半分がカスタム抽出"}, {"ref": "cmp-saas-design", "qtyRule": "fixed", "note": "CAD 連携の積算 SaaS を併用する場合"}]},
+       {"cloud": "AWS", "name": "Bedrock Data Automation + Bedrock + 基幹の単価マスタ", "archId": "arch-estimate-ai-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-bda-docs", "qtyRule": "pages"}, {"ref": "cmp-saas-design", "qtyRule": "fixed"}]}
+     ]},
+    {"id": "pat-plan-generation", "name": "間取り・設計自動化 (生成設計・BIM 連携)", "useCaseRefs": ["uc-plan-generation"], "summary": "敷地条件と要望から間取り案を生成し、構造・省エネの事前チェックを通して営業提案に使う。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 2500}, {"key": "outputTokensPerQuery", "value": 1200}],
+     "hoursSavedPerUserPerMonth": 3, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Azure Machine Learning GPU + Foundry Models + 設計 SaaS", "archId": "arch-plan-generation-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-gpu-a100", "qtyRule": "fixed", "factor": 200, "note": "学習・バッチ生成 200 時間/月"}, {"ref": "cmp-saas-design", "qtyRule": "fixed"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 500}]},
+       {"cloud": "AWS", "name": "SageMaker AI GPU + Bedrock + 設計 SaaS", "archId": "arch-plan-generation-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-gpu-g6e", "qtyRule": "fixed", "factor": 200}, {"ref": "cmp-saas-design", "qtyRule": "fixed"}, {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 500}]}
+     ]},
+    {"id": "pat-permit-docs", "name": "建築確認・長期優良住宅申請の文書 AI", "useCaseRefs": ["uc-permit-docs"], "summary": "申請図書の不足・不整合を事前にチェックし、様式への転記と差戻し対応を支援する (国の AI 事前チェックと併用)。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 8000}, {"key": "outputTokensPerQuery", "value": 2000}, {"key": "tokensPerPage", "value": 1200}],
+     "hoursSavedPerUserPerMonth": 4, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Document Intelligence + Durable Functions + Foundry Models", "archId": "arch-permit-docs-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-docint-prebuilt", "qtyRule": "pages"}, {"ref": "cmp-az-docint-custom", "qtyRule": "pages", "factor": 0.3}]},
+       {"cloud": "AWS", "name": "Bedrock Data Automation + Step Functions + Bedrock", "archId": "arch-permit-docs-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-bda-docs", "qtyRule": "pages"}]}
+     ]},
+    {"id": "pat-invoice-ocr", "name": "請求書・契約書 OCR と 3 点照合 (経理・購買)", "useCaseRefs": ["uc-invoice-contract-ocr"], "summary": "仕入先の請求書を読み取り、発注・検収と照合して仕訳候補を作る。電子帳簿保存法の要件に沿って保存。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 3000}, {"key": "outputTokensPerQuery", "value": 600}, {"key": "tokensPerPage", "value": 1000}],
+     "hoursSavedPerUserPerMonth": 8, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Document Intelligence プレビルト (請求書) + 基幹照合", "archId": "arch-invoice-ocr-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-docint-prebuilt", "qtyRule": "pages"}]},
+       {"cloud": "AWS", "name": "Bedrock Data Automation + 基幹照合", "archId": "arch-invoice-ocr-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-bda-docs", "qtyRule": "pages"}]}
+     ]},
+    {"id": "pat-legal-review", "name": "契約レビュー AI (請負契約・下請契約・約款)", "useCaseRefs": ["uc-legal-review"], "summary": "契約書の条項を抽出し、自社ひな形との差分とリスク条項を指摘する。国内リージョン限定で処理。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 30000, "note": "契約書 1 通 (約 40 頁)"}, {"key": "outputTokensPerQuery", "value": 3000}, {"key": "tokensPerPage", "value": 1200}],
+     "hoursSavedPerUserPerMonth": 3, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Foundry Models (リージョン限定) + Document Intelligence", "archId": "arch-legal-review-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-docint-prebuilt", "qtyRule": "pages"}]},
+       {"cloud": "AWS", "name": "Bedrock (東京) + Bedrock Data Automation", "archId": "arch-legal-review-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-bda-docs", "qtyRule": "pages"}]}
+     ]},
+    {"id": "pat-demand-forecast", "name": "建材需要予測・在庫最適化・調達 AI", "useCaseRefs": ["uc-demand-forecast", "uc-procurement-pricing"], "summary": "出荷実績・着工予定・木材価格から拠点別 SKU 別の需要を予測し、発注量と安全在庫を提案する。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 2000, "note": "予測結果の説明・調達メモ"}, {"key": "outputTokensPerQuery", "value": 500}, {"key": "tokensPerPage", "value": 1500}],
+     "hoursSavedPerUserPerMonth": 2, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Microsoft Fabric + Azure Machine Learning", "archId": "arch-demand-forecast-azure", "use": ["az-common", "az-hybrid", "az-llm"],
+        "components": [{"ref": "cmp-az-fabric-f8", "qtyRule": "hours"}, {"ref": "cmp-az-ml-endpoint", "qtyRule": "hours"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 500}, {"ref": "cmp-az-functions", "qtyRule": "fixed"}, {"ref": "cmp-az-docint-prebuilt", "qtyRule": "pages", "note": "輸入材の契約書・船積書類"}]},
+       {"cloud": "AWS", "name": "S3 + Glue + Redshift + SageMaker", "archId": "arch-demand-forecast-aws", "use": ["aws-common", "aws-hybrid", "aws-llm"],
+        "components": [{"ref": "cmp-aws-redshift-serverless", "qtyRule": "fixed"}, {"ref": "cmp-aws-sagemaker-endpoint", "qtyRule": "hours"}, {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 500}, {"ref": "cmp-aws-lambda", "qtyRule": "fixed"}, {"ref": "cmp-aws-bda-docs", "qtyRule": "pages"}]}
+     ]},
+    {"id": "pat-lumber-grading", "name": "木材検品・等級判定 (画像・エッジ AI)", "useCaseRefs": ["uc-lumber-grading"], "summary": "製材ラインのカメラ画像をエッジで推論して節・割れ・曲がりを判定し、結果と代表画像をクラウドへ送って再学習に使う。", "iot": true, "iotDeviceCategories": ["ネットワークカメラ", "エッジAI計算機", "ゲートウェイ・ルーター"],
+     "assumptions": [{"key": "messageUnitBytes", "value": 4096}, {"key": "inputTokensPerQuery", "value": 1000}, {"key": "outputTokensPerQuery", "value": 200}],
+     "hoursSavedPerUserPerMonth": 2, "phases": "iot",
+     "variants": [
+       {"cloud": "Azure", "name": "Azure IoT Edge + Azure ML (画像) + IoT Hub", "archId": "arch-lumber-grading-azure", "use": ["az-common", "az-hybrid", "iot-az", "iot-field"],
+        "components": [{"ref": "cmp-iot-camera", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-iot-edge-ai", "qtyRule": "iot-devices:エッジAI計算機"}, {"ref": "cmp-sim-lte-video", "qtyRule": "iot-devices:ネットワークカメラ", "note": "工場 LAN があれば不要"}, {"ref": "cmp-az-vision-custom", "qtyRule": "images", "note": "クラウド側の再判定・学習データ"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 500}, {"ref": "cmp-az-iot-edge", "qtyRule": "fixed"}]},
+       {"cloud": "AWS", "name": "AWS IoT Greengrass エッジ推論 + SageMaker + IoT Core", "archId": "arch-lumber-grading-aws", "use": ["aws-common", "aws-hybrid", "iot-aws", "iot-field"],
+        "components": [{"ref": "cmp-iot-camera", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-iot-edge-ai", "qtyRule": "iot-devices:エッジAI計算機"}, {"ref": "cmp-sim-lte-video", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-aws-rekognition", "qtyRule": "images"}, {"ref": "cmp-aws-greengrass", "qtyRule": "iot-gateways", "factor": 50}]}
+     ]},
+    {"id": "pat-factory-iot", "name": "乾燥工程・プレカット工場の IoT (異常検知・予知保全)", "useCaseRefs": ["uc-kiln-iot", "uc-precut-pdm"], "summary": "乾燥室の含水率・温湿度と加工機の振動・電流を集め、異常検知と予知保全で停止と不良を減らす。", "iot": true, "iotDeviceCategories": ["温湿度・環境センサー", "木材水分計", "ゲートウェイ・ルーター"],
+     "assumptions": [{"key": "messageUnitBytes", "value": 4096}, {"key": "inputTokensPerQuery", "value": 1500}, {"key": "outputTokensPerQuery", "value": 300}],
+     "hoursSavedPerUserPerMonth": 1.5, "phases": "iot",
+     "variants": [
+       {"cloud": "Azure", "name": "IoT Hub + Event Hubs + Fabric Real-Time Intelligence + Azure ML", "archId": "arch-kiln-iot-azure", "use": ["az-common", "az-hybrid", "iot-az", "iot-field"],
+        "components": [{"ref": "cmp-iot-env-sensor", "qtyRule": "iot-devices:温湿度・環境センサー"}, {"ref": "cmp-iot-moisture", "qtyRule": "iot-devices:木材水分計"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 200}, {"ref": "cmp-az-iot-edge", "qtyRule": "fixed", "note": "工場は Azure IoT Operations (OPC UA) も選べる"}]},
+       {"cloud": "AWS", "name": "AWS IoT Core + Kinesis + SiteWise + SageMaker", "archId": "arch-kiln-iot-aws", "use": ["aws-common", "aws-hybrid", "iot-aws", "iot-field"],
+        "components": [{"ref": "cmp-iot-env-sensor", "qtyRule": "iot-devices:温湿度・環境センサー"}, {"ref": "cmp-iot-moisture", "qtyRule": "iot-devices:木材水分計"}, {"ref": "cmp-aws-iot-sitewise", "qtyRule": "iot-msgs", "note": "設備モデルと可視化"}, {"ref": "cmp-aws-greengrass", "qtyRule": "iot-gateways", "factor": 50}]}
+     ]},
+    {"id": "pat-logistics", "name": "倉庫・物流・巡回点検の最適化 (GPS・RFID)", "useCaseRefs": ["uc-logistics", "uc-inspection-planning"], "summary": "配送車の位置と資材の入出庫を追跡し、配送ルートと定期点検の巡回を最適化する。", "iot": true, "iotDeviceCategories": ["GPS・位置トラッカー", "RFID・バーコード", "通信モジュール・SIM"],
+     "assumptions": [{"key": "messageUnitBytes", "value": 4096}, {"key": "inputTokensPerQuery", "value": 1500}, {"key": "outputTokensPerQuery", "value": 500}],
+     "hoursSavedPerUserPerMonth": 2, "phases": "iot",
+     "variants": [
+       {"cloud": "Azure", "name": "Azure Maps + IoT Hub + Fabric", "archId": "arch-logistics-azure", "use": ["az-common", "az-hybrid", "az-llm", "iot-az", "az-app"],
+        "components": [{"ref": "cmp-iot-gps", "qtyRule": "iot-devices:GPS・位置トラッカー"}, {"ref": "cmp-iot-rfid", "qtyRule": "iot-devices:RFID・バーコード"}, {"ref": "cmp-sim-ltem", "qtyRule": "iot-devices:GPS・位置トラッカー"}, {"ref": "cmp-installation", "qtyRule": "iot-devices"}]},
+       {"cloud": "AWS", "name": "Amazon Location Service + AWS IoT Core + Redshift", "archId": "arch-logistics-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "iot-aws", "aws-app"],
+        "components": [{"ref": "cmp-iot-gps", "qtyRule": "iot-devices:GPS・位置トラッカー"}, {"ref": "cmp-iot-rfid", "qtyRule": "iot-devices:RFID・バーコード"}, {"ref": "cmp-sim-ltem", "qtyRule": "iot-devices:GPS・位置トラッカー"}, {"ref": "cmp-installation", "qtyRule": "iot-devices"}]}
+     ]},
+    {"id": "pat-site-safety", "name": "現場安全 (カメラ・ウェアラブル・熱中症)", "useCaseRefs": ["uc-site-safety"], "summary": "現場カメラの映像をエッジで解析して危険行動を検知し、ウェアラブルで体調と位置を見守る。個人情報の扱いを規程化。", "iot": true, "iotDeviceCategories": ["ネットワークカメラ", "ウェアラブル・安全", "温湿度・環境センサー", "エッジAI計算機", "ゲートウェイ・ルーター"],
+     "assumptions": [{"key": "messageUnitBytes", "value": 4096}, {"key": "inputTokensPerQuery", "value": 1000}, {"key": "outputTokensPerQuery", "value": 300}],
+     "hoursSavedPerUserPerMonth": 1, "phases": "iot",
+     "variants": [
+       {"cloud": "Azure", "name": "エッジ映像 AI + IoT Hub + Video Indexer", "archId": "arch-site-safety-azure", "use": ["az-common", "iot-az", "iot-field"],
+        "components": [{"ref": "cmp-iot-camera", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-iot-camera-saas", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-sim-lte-video", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-iot-wearable", "qtyRule": "iot-devices:ウェアラブル・安全"}, {"ref": "cmp-iot-env-sensor", "qtyRule": "iot-devices:温湿度・環境センサー"}, {"ref": "cmp-iot-edge-ai", "qtyRule": "iot-devices:エッジAI計算機"}, {"ref": "cmp-az-vision-custom", "qtyRule": "images"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 1000}]},
+       {"cloud": "AWS", "name": "Kinesis Video Streams + Rekognition + AWS IoT Core", "archId": "arch-site-safety-aws", "use": ["aws-common", "iot-aws", "iot-field"],
+        "components": [{"ref": "cmp-iot-camera", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-iot-camera-saas", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-sim-lte-video", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-iot-wearable", "qtyRule": "iot-devices:ウェアラブル・安全"}, {"ref": "cmp-iot-env-sensor", "qtyRule": "iot-devices:温湿度・環境センサー"}, {"ref": "cmp-iot-edge-ai", "qtyRule": "iot-devices:エッジAI計算機"}, {"ref": "cmp-aws-rekognition", "qtyRule": "images"}, {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 1000}]}
+     ]},
+    {"id": "pat-site-progress", "name": "施工進捗・品質判定と施工管理エージェント", "useCaseRefs": ["uc-site-progress", "uc-site-agent"], "summary": "現場写真・360 度画像を AI が判定して BIM/工程表と比べ、日報・是正指示・写真台帳を自動で作る。", "iot": true, "iotDeviceCategories": ["3Dスキャナー・計測", "ドローン"],
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 4000, "note": "日報 1 件 (写真の説明を含む)"}, {"key": "outputTokensPerQuery", "value": 1200}],
+     "hoursSavedPerUserPerMonth": 5, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Content Understanding + Foundry Agent Service + 施工管理 SaaS", "archId": "arch-site-progress-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-iot-scanner", "qtyRule": "iot-devices:3Dスキャナー・計測"}, {"ref": "cmp-iot-drone", "qtyRule": "iot-devices:ドローン"}, {"ref": "cmp-az-vision-custom", "qtyRule": "images"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 2000}, {"ref": "cmp-saas-construction", "qtyRule": "fixed"}]},
+       {"cloud": "AWS", "name": "Bedrock Data Automation + Bedrock AgentCore + 施工管理 SaaS", "archId": "arch-site-progress-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-iot-scanner", "qtyRule": "iot-devices:3Dスキャナー・計測"}, {"ref": "cmp-iot-drone", "qtyRule": "iot-devices:ドローン"}, {"ref": "cmp-aws-rekognition", "qtyRule": "images"}, {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 2000}, {"ref": "cmp-saas-construction", "qtyRule": "fixed"}]}
+     ]},
+    {"id": "pat-home-iot", "name": "住宅 IoT・予兆保全 (HEMS・給湯器・雨漏り・地震後点検)", "useCaseRefs": ["uc-home-iot"], "summary": "引渡し住宅の機器データを集めて故障予兆と点検時期を判定し、オーナー アプリとアフター部門に知らせる。", "iot": true, "iotDeviceCategories": ["スマートホーム・HEMS", "温湿度・環境センサー", "構造・地盤モニタリング"],
+     "assumptions": [{"key": "messageUnitBytes", "value": 4096}, {"key": "inputTokensPerQuery", "value": 1200}, {"key": "outputTokensPerQuery", "value": 300}],
+     "hoursSavedPerUserPerMonth": 1, "phases": "iot",
+     "variants": [
+       {"cloud": "Azure", "name": "IoT Hub + DPS + Fabric/Digital Twins + オーナー アプリ", "archId": "arch-home-iot-azure", "use": ["az-common", "az-hybrid", "az-llm", "iot-az", "az-app"],
+        "components": [{"ref": "cmp-iot-hems", "qtyRule": "houses", "note": "年間引渡戸数ぶんの機器 (初期費)"}, {"ref": "cmp-iot-env-sensor", "qtyRule": "iot-devices:温湿度・環境センサー"}, {"ref": "cmp-iot-structure", "qtyRule": "iot-devices:構造・地盤モニタリング"}, {"ref": "cmp-installation", "qtyRule": "houses"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 500}]},
+       {"cloud": "AWS", "name": "AWS IoT Core + フリートプロビジョニング + TwinMaker + オーナー アプリ", "archId": "arch-home-iot-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "iot-aws", "aws-app"],
+        "components": [{"ref": "cmp-iot-hems", "qtyRule": "houses"}, {"ref": "cmp-iot-env-sensor", "qtyRule": "iot-devices:温湿度・環境センサー"}, {"ref": "cmp-iot-structure", "qtyRule": "iot-devices:構造・地盤モニタリング"}, {"ref": "cmp-installation", "qtyRule": "houses"}]}
+     ]},
+    {"id": "pat-forest-sensing", "name": "森林計測とカーボン・トレーサビリティ", "useCaseRefs": ["uc-forest-sensing", "uc-carbon-trace"], "summary": "ドローン/LiDAR で森林資源を把握し、原木から住宅までのロットを追跡して合法性と CO2 固定量を証明する。", "iot": true, "iotDeviceCategories": ["ドローン", "GPS・位置トラッカー", "RFID・バーコード"],
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 3000, "note": "合法性確認・輸入書類の読み取り"}, {"key": "outputTokensPerQuery", "value": 500}, {"key": "tokensPerPage", "value": 1200}],
+     "hoursSavedPerUserPerMonth": 2, "phases": "iot",
+     "variants": [
+       {"cloud": "Azure", "name": "Azure ML GPU 点群処理 + Fabric + Purview + Document Intelligence", "archId": "arch-forest-sensing-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-iot-drone", "qtyRule": "iot-devices:ドローン"}, {"ref": "cmp-iot-gps", "qtyRule": "iot-devices:GPS・位置トラッカー"}, {"ref": "cmp-iot-rfid", "qtyRule": "iot-devices:RFID・バーコード"}, {"ref": "cmp-az-gpu-a100", "qtyRule": "fixed", "factor": 60, "note": "点群処理 60 時間/月"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 3000}, {"ref": "cmp-az-fabric-f8", "qtyRule": "hours"}, {"ref": "cmp-az-docint-prebuilt", "qtyRule": "pages"}]},
+       {"cloud": "AWS", "name": "S3 + SageMaker 点群処理 + Athena + Bedrock Data Automation", "archId": "arch-forest-sensing-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-iot-drone", "qtyRule": "iot-devices:ドローン"}, {"ref": "cmp-iot-gps", "qtyRule": "iot-devices:GPS・位置トラッカー"}, {"ref": "cmp-iot-rfid", "qtyRule": "iot-devices:RFID・バーコード"}, {"ref": "cmp-aws-gpu-g6e", "qtyRule": "fixed", "factor": 60}, {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 3000}, {"ref": "cmp-aws-redshift-serverless", "qtyRule": "fixed"}, {"ref": "cmp-aws-bda-docs", "qtyRule": "pages"}]}
+     ]},
+    {"id": "pat-prefab-robotics", "name": "パネル工場のライン制御・デジタルツイン", "useCaseRefs": ["uc-prefab-robotics"], "summary": "プレカット・パネル化ラインの設備データを OPC UA で集め、稼働率とボトルネックをデジタルツインで把握する。", "iot": true, "iotDeviceCategories": ["エッジAI計算機", "ゲートウェイ・ルーター", "ネットワークカメラ"],
+     "assumptions": [{"key": "messageUnitBytes", "value": 4096}],
+     "hoursSavedPerUserPerMonth": 1, "phases": "iot",
+     "variants": [
+       {"cloud": "Azure", "name": "Azure IoT Operations + Digital Twins + Fabric", "archId": "arch-prefab-robotics-azure", "use": ["az-common", "az-hybrid", "iot-az", "iot-field"],
+        "components": [{"ref": "cmp-iot-edge-ai", "qtyRule": "iot-devices:エッジAI計算機"}, {"ref": "cmp-iot-camera", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 500}, {"ref": "cmp-az-iot-edge", "qtyRule": "fixed"}]},
+       {"cloud": "AWS", "name": "SiteWise + Greengrass + TwinMaker", "archId": "arch-prefab-robotics-aws", "use": ["aws-common", "aws-hybrid", "iot-aws", "iot-field"],
+        "components": [{"ref": "cmp-iot-edge-ai", "qtyRule": "iot-devices:エッジAI計算機"}, {"ref": "cmp-iot-camera", "qtyRule": "iot-devices:ネットワークカメラ"}, {"ref": "cmp-aws-iot-sitewise", "qtyRule": "iot-msgs"}, {"ref": "cmp-aws-greengrass", "qtyRule": "iot-gateways", "factor": 50}]}
+     ]},
+    {"id": "pat-backoffice-copilot", "name": "バックオフィス生成 AI (Microsoft Copilot / Amazon Quick) と人事・採用", "useCaseRefs": ["uc-backoffice-copilot", "uc-hr-recruit"], "summary": "作り込みをせず、Microsoft 365 / AWS の SaaS 型 AI を全社員に配り、統制 (Purview・IAM) を整える。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 1500}, {"key": "outputTokensPerQuery", "value": 500}],
+     "hoursSavedPerUserPerMonth": 4, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Microsoft 365 Copilot + Copilot Studio + Purview", "archId": "arch-backoffice-m365-copilot", "use": [],
+        "components": [{"ref": "cmp-m365-copilot", "qtyRule": "users"}, {"ref": "cmp-copilot-studio", "qtyRule": "queries", "factor": 2, "note": "生成回答 1 回 2 クレジット"}, {"ref": "cmp-power-platform", "qtyRule": "users", "factor": 0.2, "note": "承認フローを作る 2 割の利用者"}, {"ref": "cmp-az-entra-p1", "qtyRule": "users", "condition": "no-m365"}, {"ref": "cmp-ai-governance", "qtyRule": "ops-fte", "factor": 0.3}, {"ref": "cmp-ops-engineer", "qtyRule": "ops-fte", "factor": 0.5}, {"ref": "cmp-training", "qtyRule": "users"}]},
+       {"cloud": "AWS", "name": "Amazon Quick (Q Business) + Kendra + IAM Identity Center", "archId": "arch-backoffice-aws-quick", "use": ["aws-common"],
+        "components": [{"ref": "cmp-aws-q-business", "qtyRule": "users"}, {"ref": "cmp-aws-kendra", "qtyRule": "hours"}, {"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 200}, {"ref": "cmp-ops-engineer", "qtyRule": "ops-fte", "factor": 0.5}]}
+     ]},
+    {"id": "pat-bim-cad", "name": "BIM/CAD 連携 AI (属性チェック・数量・干渉)", "useCaseRefs": ["uc-bim-cad-ai"], "summary": "IFC/CAD データの属性不足や干渉を自動で点検し、数量を積算と連携する。2026 年の BIM 図面審査に備える。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 6000}, {"key": "outputTokensPerQuery", "value": 1500}],
+     "hoursSavedPerUserPerMonth": 3, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "Functions + Foundry Models + Blob + 設計 SaaS", "archId": "arch-bim-cad-azure", "use": ["az-common", "az-hybrid", "az-llm", "az-app"],
+        "components": [{"ref": "cmp-az-blob", "qtyRule": "storage-gb", "factor": 1000}, {"ref": "cmp-saas-design", "qtyRule": "fixed"}]},
+       {"cloud": "AWS", "name": "Lambda + Bedrock + S3 + 設計 SaaS", "archId": "arch-estimate-ai-aws", "use": ["aws-common", "aws-hybrid", "aws-llm", "aws-app"],
+        "components": [{"ref": "cmp-aws-s3", "qtyRule": "storage-gb", "factor": 1000}, {"ref": "cmp-saas-design", "qtyRule": "fixed"}], "notes": "AWS 版は見積 AI の参照アーキを流用"}
+     ]},
+    {"id": "pat-local-llm", "name": "ローカル LLM (オンプレ GPU + クラウド管理) のナレッジ RAG", "useCaseRefs": ["uc-knowledge-rag"], "summary": "社外に出せない文書を、社内の GPU サーバーで動くオープンモデルで扱う。管理・監視だけ Azure Arc / AWS Systems Manager で行う。", "iot": false,
+     "assumptions": [{"key": "inputTokensPerQuery", "value": 3000}, {"key": "outputTokensPerQuery", "value": 500}],
+     "hoursSavedPerUserPerMonth": 3, "phases": "standard",
+     "variants": [
+       {"cloud": "Azure", "name": "オンプレ GPU + Ollama/vLLM + Azure Arc", "archId": "arch-knowledge-rag-hybrid-arc", "use": [],
+        "components": [{"ref": "cmp-local-gpu-server", "qtyRule": "fixed", "factor": 1}, {"ref": "cmp-local-llm-software", "qtyRule": "fixed"}, {"ref": "cmp-local-power-rack", "qtyRule": "fixed", "factor": 1}, {"ref": "cmp-az-monitor", "qtyRule": "fixed", "factor": 20}, {"ref": "cmp-az-entra-p1", "qtyRule": "users", "condition": "no-m365"}, {"ref": "cmp-ai-governance", "qtyRule": "ops-fte", "factor": 0.2}, {"ref": "cmp-ops-engineer", "qtyRule": "ops-fte", "factor": 1.5, "note": "GPU サーバーの運用を含む"}, {"ref": "cmp-training", "qtyRule": "users"}, {"ref": "cmp-onprem-core", "qtyRule": "fixed"}]},
+       {"cloud": "AWS", "name": "オンプレ GPU + Ollama/vLLM + AWS Systems Manager", "archId": "arch-knowledge-rag-hybrid-arc", "use": [],
+        "components": [{"ref": "cmp-local-gpu-server", "qtyRule": "fixed", "factor": 1}, {"ref": "cmp-local-llm-software", "qtyRule": "fixed"}, {"ref": "cmp-local-power-rack", "qtyRule": "fixed", "factor": 1}, {"ref": "cmp-aws-cloudwatch", "qtyRule": "fixed"}, {"ref": "cmp-aws-iam-identity-center", "qtyRule": "fixed"}, {"ref": "cmp-ai-governance", "qtyRule": "ops-fte", "factor": 0.2}, {"ref": "cmp-ops-engineer", "qtyRule": "ops-fte", "factor": 1.5}, {"ref": "cmp-training", "qtyRule": "users"}, {"ref": "cmp-onprem-core", "qtyRule": "fixed"}], "notes": "参照アーキは Azure Arc 版を流用 (AWS は Systems Manager ハイブリッド アクティベーションで同等)"}
+     ]}
+  ]
+}

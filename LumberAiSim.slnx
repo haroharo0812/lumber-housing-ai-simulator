@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LumberAiSim.Core/LumberAiSim.Core.csproj" />
+    <Project Path="src/LumberAiSim.App/LumberAiSim.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LumberAiSim.Tests/LumberAiSim.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>LumberAiSim.App</RootNamespace>
+    <AssemblyName>LumberAiSim</AssemblyName>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AssemblyTitle>木材建材・住宅 AI 構築シミュレーター</AssemblyTitle>
+    <Product>木材建材・住宅 AI 構築シミュレーター</Product>
+    <Version>1.0.0</Version>
+    <SatelliteResourceLanguages>ja;en</SatelliteResourceLanguages>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- 低スペック PC 向け: GC はワークステーション・非同時、起動はティア 0 + PGO、発行時は ReadyToRun -->
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+    <TieredCompilation>true</TieredCompilation>
+    <TieredPGO>true</TieredPGO>
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LumberAiSim.Core\LumberAiSim.Core.csproj" />
+  </ItemGroup>
+
+</Project>

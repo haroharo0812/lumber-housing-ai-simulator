@@ -1,0 +1,28 @@
+{
+  "formatVersion": "v1.0",
+  "disclaimer": "test",
+  "offerCode": "AWSIoT",
+  "version": "20261003053120",
+  "publicationDate": "2026-10-03T05:31:20Z",
+  "products": {
+    "ATPK68NV2RUEFYG6": {"sku": "ATPK68NV2RUEFYG6", "productFamily": "AWSIoT", "attributes": {"servicecode": "AWSIoT", "location": "Asia Pacific (Tokyo)", "locationType": "AWS Region", "usagetype": "APN1-Messages", "operation": "", "protocol": "Any", "regionCode": "ap-northeast-1", "servicename": "AWS IoT"}},
+    "KVSBWUFBUZP3AX82": {"sku": "KVSBWUFBUZP3AX82", "productFamily": "AWSIoT", "attributes": {"servicecode": "AWSIoT", "location": "Asia Pacific (Tokyo)", "locationType": "AWS Region", "usagetype": "APN1-ConnectionMinutes", "operation": "", "regionCode": "ap-northeast-1", "servicename": "AWS IoT"}}
+  },
+  "terms": {
+    "OnDemand": {
+      "ATPK68NV2RUEFYG6": {
+        "ATPK68NV2RUEFYG6.JRTCKXETXF": {"offerTermCode": "JRTCKXETXF", "sku": "ATPK68NV2RUEFYG6", "effectiveDate": "2026-10-01T00:00:00Z",
+          "priceDimensions": {
+            "ATPK68NV2RUEFYG6.JRTCKXETXF.A": {"rateCode": "ATPK68NV2RUEFYG6.JRTCKXETXF.A", "description": "$1.20 per million messages up to 1 billion in Asia Pacific (Tokyo)", "beginRange": "0", "endRange": "1000000000", "unit": "Messages", "pricePerUnit": {"USD": "0.0000012000"}, "appliesTo": []},
+            "ATPK68NV2RUEFYG6.JRTCKXETXF.B": {"rateCode": "ATPK68NV2RUEFYG6.JRTCKXETXF.B", "description": "$0.96 per million messages next 4 billion in Asia Pacific (Tokyo)", "beginRange": "1000000000", "endRange": "5000000000", "unit": "Messages", "pricePerUnit": {"USD": "0.0000009600"}, "appliesTo": []}
+          }, "termAttributes": {}}
+      },
+      "KVSBWUFBUZP3AX82": {
+        "KVSBWUFBUZP3AX82.JRTCKXETXF": {"offerTermCode": "JRTCKXETXF", "sku": "KVSBWUFBUZP3AX82", "effectiveDate": "2026-10-01T00:00:00Z",
+          "priceDimensions": {
+            "KVSBWUFBUZP3AX82.JRTCKXETXF.C": {"rateCode": "KVSBWUFBUZP3AX82.JRTCKXETXF.C", "description": "$0.096 per million minutes of connection in Asia Pacific (Tokyo)", "beginRange": "0", "endRange": "Inf", "unit": "Minutes", "pricePerUnit": {"USD": "0.0000000960"}, "appliesTo": []}
+          }, "termAttributes": {}}
+      }
+    }
+  }
+}
