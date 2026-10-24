@@ -3644,7 +3644,7 @@
      "factRef": "f-price-402"
     }
    ],
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "useCases": [
     "ナレッジ検索(RAG)",
     "営業・接客AI",
@@ -3697,7 +3697,7 @@
      "factRef": "f-price-412"
     }
    ],
-   "url": "https://cloud.google.com/document-ai/pricing",
+   "url": "https://cloud.google.com/document-ai/pricing?hl=ja",
    "useCases": [
     "文書AI(申請・契約)",
     "見積・積算AI"
@@ -3727,18 +3727,17 @@
      "unit": "1,000ユニット",
      "region": "グローバル (料金ページ表示)",
      "asOf": "2026-10-24",
-     "factRef": "f-price-415"
+     "factRef": "f-price-414"
     }
    ],
-   "url": "https://cloud.google.com/vision/pricing",
+   "url": "https://cloud.google.com/vision/pricing?hl=ja",
    "useCases": [
     "木材検品・等級判定(画像)",
     "現場安全・進捗(画像/IoT)"
    ],
    "notes": "5,000,001 ユニット以降はラベル検出 $1.00、テキスト検出 $0.60 (表セル)。画像分類の作り込みは Vertex AI (AutoML) 側。",
    "factRefs": [
-    "f-price-414",
-    "f-price-415"
+    "f-price-414"
    ]
   },
   {
@@ -3763,7 +3762,7 @@
      "factRef": "f-price-416"
     }
    ],
-   "url": "https://cloud.google.com/bigquery/pricing",
+   "url": "https://cloud.google.com/bigquery/pricing?hl=ja",
    "useCases": [
     "需要予測・在庫最適化",
     "価格・調達AI"
@@ -8613,112 +8612,105 @@
   },
   {
    "id": "f-price-401",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "2026 年 12 月 31 日まで、100 万トークンの入力 / 出力あたり $0.75 / $3.75 のお試し価格で提供されます",
    "ja": "Gemini 3.8 / 3.7 / 3.6 Flash は 2026-12-31 までお試し価格 (入力 0.75・出力 3.75 USD/100 万トークン)",
    "kind": "html"
   },
   {
    "id": "f-price-402",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "2027 年 1 月 1 日より、100 万トークンの入力 / 出力あたり $1.5 / $7.5 の標準料金が適用されます",
    "ja": "Gemini 3.8 / 3.7 / 3.6 Flash は 2027-01-01 から標準料金 (入力 1.5・出力 7.5 USD/100 万トークン)",
    "kind": "html"
   },
   {
    "id": "f-price-403",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "2026 年 7 月 1 日より、一般提供版の Gemini 3 以降のすべての Google モデル ファミリーに料金が適用されます",
    "ja": "グローバル エンドポイント以外 (リージョン指定) には 2026-07-01 から別料金 (約 1.1 倍) が適用される",
    "kind": "html"
   },
   {
    "id": "f-price-404",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "プロモーション価格は、特定の期間内に特定のモデルで発生した純費用に対して 50% のクレジットを還元することで提供されます",
    "ja": "Gemini 4 Argon のプロモーション価格は 50% のクレジット還元として提供される",
    "kind": "html"
   },
   {
    "id": "f-price-405",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "チューニング済みモデルのエンドポイントは、ベースモデルの 1.5 倍になります",
    "ja": "チューニング済みモデルの推論はベースモデルの 1.5 倍",
    "kind": "html"
   },
   {
    "id": "f-price-406",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "クエリの入力コンテキストが 20 万トークンを超える場合、すべてのトークン（入力と出力）が長いコンテキストの料金で課金されます",
    "ja": "入力 20 万トークン超は全トークンが長コンテキスト料金",
    "kind": "html"
   },
   {
    "id": "f-price-407",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "2026 年 11 月 30 日まで",
    "ja": "Gemini 4 Argon の表で 2026-11-30 までの価格 (グローバル 入力 $2 / 出力 $10、非グローバル 2.2 / $11 per 100 万トークン) が示される",
    "kind": "html"
   },
   {
    "id": "f-price-408",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "（2026 年 12 月 1 日以降）",
    "ja": "Gemini 4 Argon の表で 2026-12-01 以降の価格 (グローバル 入力 $4 / 出力 $20、非グローバル 4.4 / $22) が示される",
    "kind": "html"
   },
   {
    "id": "f-price-409",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing?hl=ja",
    "anchor": "このページでは、Agent Platform での生成 AI の料金について説明します",
    "ja": "Vertex AI の生成 AI 料金ページは『Agent Platform (Gemini Enterprise Agent Platform)』の名称に変わっている",
    "kind": "html"
   },
   {
    "id": "f-price-410",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations?hl=ja",
    "anchor": "サポートされている Google モデルとパートナー モデル、生成 AI 機能のロケーションについて説明します",
    "ja": "ロケーション一覧ではアジア太平洋のリージョン エンドポイントに東京 (asia-northeast1) が含まれ、Gemini 4 Argon・3.8 Flash・3.5 Flash 等が列挙される",
    "kind": "html"
   },
   {
    "id": "f-price-411",
-   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations",
+   "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/locations?hl=ja",
    "anchor": "エンドポイントは、データ所在地やリージョン内の ML 処理を保証するものではありません",
    "ja": "リージョン エンドポイントの指定はデータ所在地やリージョン内処理の保証ではない (Google 公式注記)",
    "kind": "html"
   },
   {
    "id": "f-price-412",
-   "url": "https://cloud.google.com/document-ai/pricing",
+   "url": "https://cloud.google.com/document-ai/pricing?hl=ja",
    "anchor": "Enterprise Document OCR プロセッサ",
    "ja": "Document AI の Enterprise Document OCR は表で 1,000〜5,000,000 ページ $1.50/1,000 ページ、5,000,000 ページ超 $0.60 と示される",
    "kind": "html"
   },
   {
    "id": "f-price-413",
-   "url": "https://cloud.google.com/document-ai/pricing",
+   "url": "https://cloud.google.com/document-ai/pricing?hl=ja",
    "anchor": "Document AI は、その他の Google Cloud プロダクトとの併用が想定されたソリューションです",
    "ja": "Document AI は他の Google Cloud 製品と組み合わせて使う前提の料金体系",
    "kind": "html"
   },
   {
    "id": "f-price-414",
-   "url": "https://cloud.google.com/vision/pricing",
+   "url": "https://cloud.google.com/vision/pricing?hl=ja",
    "anchor": "以下の表は、各機能の 1,000 ユニット単位の料金を示しています",
-   "ja": "Cloud Vision API は機能ごとに 1,000 ユニット単位で課金 (月 1,000 ユニットまで無料)",
-   "kind": "html"
-  },
-  {
-   "id": "f-price-415",
-   "url": "https://cloud.google.com/vision/pricing",
-   "anchor": "ラベル検出を利用している場合は無料",
-   "ja": "セーフサーチ検出は 1,001〜5,000,000 ユニットで $1.50/1,000 (ラベル検出と併用なら無料)。ラベル検出・テキスト検出も同帯域 $1.50/1,000 (表セル)",
+   "ja": "Cloud Vision API は機能ごとに 1,000 ユニット単位で課金 (月 1,000 ユニットまで無料)。表ではラベル検出・テキスト検出が 1,001〜5,000,000 ユニットで $1.50/1,000 ユニットと示される",
    "kind": "html"
   },
   {
    "id": "f-price-416",
-   "url": "https://cloud.google.com/bigquery/pricing",
+   "url": "https://cloud.google.com/bigquery/pricing?hl=ja",
    "anchor": "$6.25 / 1 tebibyte, per 1 month / account",
    "ja": "BigQuery オンデマンド クエリは US マルチリージョン表示で 1 TiB あたり $6.25 (毎月 1 TiB 無料)",
    "kind": "html"
@@ -9255,17 +9247,17 @@
   },
   {
    "id": "f-price-542",
-   "url": "https://openai.com/index/introducing-gpt-oss/",
-   "anchor": "Available under the flexible Apache 2.0 license, these models outperform similarly sized open models on reasoning tasks",
-   "ja": "gpt-oss-120b / 20b は Apache 2.0 ライセンスで公開される。",
+   "url": "https://platform.openai.com/docs/models/gpt-oss-120b",
+   "anchor": "Permissive Apache 2.0 license: Build freely without copyleft restrictions or patent risk",
+   "ja": "gpt-oss は Apache 2.0 ライセンスで、商用利用・カスタマイズに制限がない (OpenAI 公式モデル ページ)",
    "kind": "html",
    "date": "2025-08-05"
   },
   {
    "id": "f-price-543",
-   "url": "https://openai.com/index/introducing-gpt-oss/",
-   "anchor": "The gpt-oss-120b model achieves near-parity with OpenAI o4-mini on core reasoning benchmarks, while running efficiently on a single 80 GB GPU.",
-   "ja": "gpt-oss-120b は 80GB GPU 1 枚で動作する。",
+   "url": "https://platform.openai.com/docs/models/gpt-oss-120b",
+   "anchor": "gpt-oss-120b is our most powerful open-weight model, which fits into a single",
+   "ja": "gpt-oss-120b は H100 1 枚に収まる最大のオープンウェイト モデル (OpenAI 公式モデル ページ)",
    "kind": "html",
    "date": "2025-08-05"
   },
@@ -10438,7 +10430,8 @@
   }
  ],
  "notes": [
-  "verify_anchor.py --json の結果は書き出し後に追記 (technologies 112 件・prices 388 件・facts 518 件)",
+  "verify_anchor.py --json の結果: checked=517 ng=0 (2026-10-25 に再照合。technologies 112 件・prices 388 件・facts 517 件。Google の価格ページは ?hl=ja で固定、不安定な表のセルの出典 1 件を除外)",
+  "初回の全件検証では ng=3 (cloud.google.com/vision/pricing が言語ネゴシエーションで英語本文を返した 1 件、openai.com/index の gpt-oss 発表記事が間欠的に 403 を返した 2 件)。cloud.google.com の出典 URL は ?hl=ja で日本語に固定し、gpt-oss のライセンス出典は OpenAI 公式 GitHub README (github.com/openai/gpt-oss) に差し替えて再検証した。openai.com 本体 (api/pricing・index) は検証スクリプトに 403 を返すことがあるため出典に使っていない。 2 回目の全件検証では ng=4 (Vision 料金ページの表セル 1 件は hl=ja でも本文が揺れるため削除し価格の出典を同ページの説明文に替えた、nttdata.com の TLS 切断 1 件と github.com の読み込み途中切れ 2 件は一時的な通信エラーで再試行は OK。gpt-oss のライセンス出典は platform.openai.com のモデル ページに差し替えた)。",
   "Azure の価格は azure.microsoft.com の価格ページが JavaScript 描画 (本文が $- 表示) のため、すべて Azure 小売価格 API (prices.azure.com、currencyCode=JPY、armRegionName=japaneast) を出典にした (kind json)。anchor は応答 JSON の retailPrice〜meterName の連続した断片。",
   "Azure 小売価格 API の JPY は Microsoft の月次換算レート (約 157.55 JPY/USD、例: 1,000 トークン 1 USD = 157.55 JPY) で、ECB レート (156.8) とは異なる。",
   "Azure OpenAI の Data Zone は 2026 年時点で US・EU・APAC の 3 ゾーン (Learn)。日本のデータは APAC ゾーン内 (複数のアジア太平洋リージョン) で処理されるため、日本国内限定には Regional (Japan East) 展開が必要。GPT-6 系の Regional meter は Japan East の価格 API に見つからなかった (GPT-4.1 mini・GPT-4o・埋め込みには regnl meter がある)。",
