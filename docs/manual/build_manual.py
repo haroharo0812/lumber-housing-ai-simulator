@@ -1,9 +1,12 @@
-"""機能説明書 (A4 の PDF) の HTML を作る。
-    python docs/manual/build_manual.py   → docs/manual/manual.html と titles.json
+"""機能説明書 (A4 の PDF) を作る。
+    python docs/manual/build_manual.py   → docs/機能説明書.pdf
+HTML を作り Edge で PDF にし、見出しのページ番号を読み取って目次に入れて作り直し、しおりを付ける。
 """
 import html
 import json
 import os
+import re
+import subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 E = html.escape
@@ -120,55 +123,192 @@ SECTIONS = [
       ("HTML 報告書", "前提、構成図、構成要素と経路、費用 (部品表と単価の出所)、導入工程、効果試算、セキュリティ対策、リスク、規制、先行企業事例、IoT 機器候補、構築手順、出典を 1 ファイルにまとめる。外部リンクは新しいタブで開く。")]),
 ]
 
-TOTAL = len(SECTIONS)
+
+SYSTEM = "木材建材・住宅 AI 構築シミュレーター"
+EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+TITLES = {0: "画面構成と共通操作", 11: "コマンドライン機能と出力物"}
 
 CSS = """
-@page { size: A4; margin: 16mm 15mm 16mm 15mm;
-  @bottom-center { content: counter(page) " / " counter(pages); font-size: 8pt; color: #7b8794; } }
+@page { size: A4; margin: 18mm 16mm 18mm 16mm;
+  @top-right { content: "SYSTEM_NAME 機能説明書"; font-size: 7.5pt; color: #7b8794; }
+  @bottom-center { content: counter(page); font-size: 8pt; color: #52606d; } }
+@page :first { @top-right { content: none; } @bottom-center { content: none; } }
 * { box-sizing: border-box; }
-body { font-family: 'Yu Gothic UI','Meiryo',sans-serif; color: #1f2933; font-size: 10pt; line-height: 1.6; margin: 0; }
-.cover { height: 255mm; display: flex; flex-direction: column; justify-content: center; text-align: center; }
-.cover h1 { font-size: 26pt; color: #1e5aa8; margin: 0 0 8pt; line-height: 1.35; }
-.cover .sub { font-size: 12pt; color: #52606d; }
-.cover img { width: 100%; border: 1px solid #d9dee5; margin: 20pt 0 14pt; }
-.toc { page-break-before: always; }
-.toc h2, section h2 { font-size: 15pt; color: #fff; background: #1e5aa8; padding: 5pt 10pt; border-radius: 4pt; margin: 0 0 8pt; }
-.toc ol { padding-left: 20pt; columns: 2; } .toc li { margin: 4pt 0; font-size: 11pt; }
-section { page-break-before: always; }
-.kicker { font-size: 8.5pt; color: #7b8794; margin-bottom: 2pt; }
-.lead { background: #eef2f7; border-left: 4pt solid #1e5aa8; padding: 6pt 10pt; margin: 0 0 10pt; }
-figure { margin: 0 0 10pt; break-inside: avoid; }
-figure img { width: 100%; border: 1px solid #c9d1db; border-radius: 3pt; }
-figcaption { font-size: 9pt; color: #52606d; text-align: center; margin-top: 2pt; }
-.items { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt; margin: 4pt 0 10pt; }
-.item { border: 1px solid #d9dee5; border-radius: 4pt; padding: 5pt 8pt; break-inside: avoid; font-size: 9.5pt; }
-.item b { color: #1e5aa8; display: block; font-size: 10pt; }
-.pair { display: grid; grid-template-columns: 1fr; gap: 0; }
-"""
+body { font-family: 'Yu Gothic UI','Meiryo',sans-serif; color: #1f2933; font-size: 10pt; line-height: 1.65; margin: 0; }
+.cover { }
+.cover .band { background: #1e5aa8; height: 6mm; margin-top: 55mm; }
+.cover h1 { font-size: 26pt; margin: 18mm 0 4mm; color: #1f2933; }
+.cover .doc { font-size: 34pt; font-weight: bold; color: #1e5aa8; letter-spacing: 4pt; }
+.cover table { margin: 85mm 0 0 auto; border-collapse: collapse; font-size: 10.5pt; }
+.cover td { padding: 3pt 10pt; border-bottom: 1px solid #c9d1db; }
+.cover td:first-child { color: #52606d; }
+.page { page-break-before: always; }
+h1.ch { font-size: 17pt; border-bottom: 2.5pt solid #1e5aa8; padding-bottom: 3pt; margin: 0 0 10pt; color: #1e5aa8; page-break-before: always; }
+h2 { font-size: 13pt; border-left: 5pt solid #1e5aa8; padding-left: 7pt; margin: 14pt 0 6pt; }
+h3 { font-size: 11pt; margin: 10pt 0 4pt; color: #2f4f9a; }
+p { margin: 0 0 6pt; }
+table.grid { width: 100%; border-collapse: collapse; margin: 4pt 0 10pt; font-size: 9.5pt; }
+table.grid th, table.grid td { border: 1px solid #b8c2cc; padding: 4pt 6pt; vertical-align: top; text-align: left; }
+table.grid th { background: #e6edf7; }
+table.grid td.no { width: 8mm; text-align: center; }
+table.grid td.name { width: 44mm; font-weight: bold; }
+tr { break-inside: avoid; }
+figure { margin: 4pt 0 12pt; break-inside: avoid; }
+figure img { width: 100%; border: 1px solid #b8c2cc; }
+figcaption { font-size: 9pt; text-align: center; margin-top: 3pt; }
+.toc-title { font-size: 17pt; color: #1e5aa8; border-bottom: 2.5pt solid #1e5aa8; margin: 0 0 10pt; padding-bottom: 3pt; }
+.toc div { display: flex; font-size: 10.5pt; margin: 3pt 0; }
+.toc div.l2 { padding-left: 14pt; font-size: 10pt; }
+.toc div.l1 { font-weight: bold; margin-top: 7pt; }
+.toc .t { white-space: nowrap; } .toc .dots { flex: 1; border-bottom: 1px dotted #7b8794; margin: 0 4pt 4pt; } .toc .p { width: 18pt; text-align: right; }
+""".replace("SYSTEM_NAME", SYSTEM)
+
+
+def items_table(items, head="機能"):
+    rows = "".join(f"<tr><td class='no'>{n}</td><td class='name'>{E(k)}</td><td>{E(v)}</td></tr>" for n, (k, v) in enumerate(items, 1))
+    return f"<table class='grid'><tr><th>No</th><th>{head}</th><th>説明</th></tr>{rows}</table>"
+
+
+def build_html(pages):
+    toc = []
+    body = []
+    fig = {"n": 0}
+
+    def figure(chap, img, cap):
+        fig["n"] += 1
+        return f"<figure><img src='img/{img}'><figcaption>図 {chap}-{fig['n']} {E(cap)}</figcaption></figure>"
+
+    def h1(text):
+        toc.append((1, text))
+        return f"<h1 class='ch'>{E(text)}</h1>"
+
+    def h2(text):
+        toc.append((2, text))
+        return f"<h2>{E(text)}</h2>"
+
+    body.append(h1("1. はじめに"))
+    body.append(h2("1.1 本書の目的"))
+    body.append(f"<p>本書は、{E(SYSTEM)} (以下「本システム」) の画面構成と各画面の機能を説明する。</p>")
+    body.append(h2("1.2 システムの概要"))
+    body.append("<p>本システムは、木材・建材の販売と住宅販売を行う企業が AI システム (生成 AI・文書 AI・画像認識・予測・IoT 分析) を検討するための Windows アプリケーションである。主な機能は次のとおり。</p>")
+    body.append(items_table([
+        ("情報の参照", "国内外の AI/IoT 活用事例、技術・製品と公表価格、IoT 機器 (製品名)、規制・制度、業界統計を、出典付きで参照する。"),
+        ("情報の手動収集と記録", "クラウド・AI ベンダー・官公庁の更新情報、価格表、為替、IoT 機器名、論文、モデル情報を利用者の操作で取得し、ファイルと SQL Server に履歴付きで記録する。"),
+        ("構築例のシミュレーション", "会社の規模・既存 IT・構築の選択から、構成図・部品表・費用・導入工程・効果試算・セキュリティ対策・関係する規制と事例を作成し、保存・比較・報告書出力を行う。"),
+        ("定義の管理", "本システムが保持する知識 (定義) を版で管理し、取り込み・修正・復元を行う。"),
+    ]))
+    body.append(h2("1.3 動作環境"))
+    body.append(items_table([
+        ("OS", "Windows 10 / 11 (64 ビット)"),
+        ("ランタイム", ".NET 10 デスクトップ ランタイム"),
+        ("データベース", "SQL Server 2022 (Express 可)。既定の接続先は .\\SQLEXPRESS、データベース名 LumberAiSimDb"),
+        ("ファイル保存先", "既定は ドキュメント\\LumberAiSim"),
+    ], head="項目"))
+    body.append(h2("1.4 用語"))
+    body.append(items_table([
+        ("定義", "本システムが保持する事例・技術・IoT 機器・規制・統計・部品・構築パターン・情報源・出典の一式。"),
+        ("出典", "定義の各項目の根拠となる公開ページと、そのページ本文の一節。"),
+        ("情報源", "手動収集の取得先 (RSS・価格 API・機器カタログなど)。"),
+        ("構築パターン", "AI ユースケースを実現する構成の型。Azure 版と AWS 版を持つ。"),
+        ("部品", "構築例を構成するサービス・機器・回線・人員。単価と数量の決め方を持つ。"),
+        ("シナリオ", "構築例の入力 (会社の規模・既存 IT・構築の選択) と計算結果。"),
+    ], head="用語"))
+
+    body.append(h1("2. 画面構成"))
+    body.append(h2("2.1 画面一覧"))
+    rows = "".join(f"<tr><td class='no'>{i}</td><td class='name'>{E(SECTIONS[i][0])}</td><td>{E(SECTIONS[i][1])}</td></tr>" for i in range(1, 11))
+    body.append(f"<p>本システムは 1 つのメイン画面に 10 個のタブを持つ。</p><table class='grid'><tr><th>No</th><th>画面 (タブ)</th><th>概要</th></tr>{rows}</table>")
+    _, lead0, imgs0, items0 = SECTIONS[0]
+    body.append(h2("2.2 共通操作"))
+    fig["n"] = 0
+    body.append(f"<p>{E(lead0)}</p>")
+    body.append(figure(2, imgs0[0][0], "メイン画面"))
+    body.append(items_table(items0))
+
+    body.append(h1("3. 各画面の機能"))
+    fig["n"] = 0
+    for i in range(1, 11):
+        title, lead, imgs, items = SECTIONS[i]
+        if i > 1:
+            body.append("<div class='page'></div>")
+        body.append(h2(f"3.{i} {title}"))
+        body.append("<h3>(1) 概要</h3>" + f"<p>{E(lead)}</p>")
+        body.append("<h3>(2) 画面イメージ</h3>" + figure(3, imgs[0][0], f"{title}: {imgs[0][1]}"))
+        body.append("<h3>(3) 機能一覧</h3>" + items_table(items))
+        if len(imgs) > 1:
+            body.append("<h3>(4) 関連する画面</h3>")
+            for img, cap in imgs[1:]:
+                body.append(figure(3, img, f"{title}: {cap}"))
+
+    _, lead, imgs, items = SECTIONS[11]
+    body.append(h1("4. コマンドライン機能と出力物"))
+    fig["n"] = 0
+    body.append(h2("4.1 概要"))
+    body.append(f"<p>{E(lead)}</p>")
+    body.append(h2("4.2 機能一覧"))
+    body.append(items_table(items))
+    body.append(h2("4.3 出力例"))
+    body.append(figure(4, imgs[0][0], imgs[0][1]))
+
+    toc_html = "".join(f"<div class='l{lv}'><span class='t'>{E(text)}</span><span class='dots'></span><span class='p'>{pages.get(text, '')}</span></div>" for lv, text in toc)
+    cover = (f"<div class='cover'><div class='band'></div><h1>{E(SYSTEM)}</h1><div class='doc'>機能説明書</div>"
+             "<table><tr><td>版数</td><td>第 1.0 版</td></tr><tr><td>発行日</td><td>2026 年 10 月 25 日</td></tr>"
+             "<tr><td>対象</td><td>本システム v1.0.0 (定義 v1)</td></tr></table></div>")
+    front = ("<div class='page'><div class='toc-title'>改訂履歴</div><table class='grid'><tr><th>版数</th><th>発行日</th><th>内容</th></tr>"
+             "<tr><td>第 1.0 版</td><td>2026-10-25</td><td>初版</td></tr></table>"
+             f"<div class='toc-title' style='margin-top:16pt'>目次</div><div class='toc'>{toc_html}</div></div>")
+    doc = (f"<!doctype html><html lang='ja'><head><meta charset='utf-8'><title>{E(SYSTEM)} 機能説明書</title><style>{CSS}</style></head><body>"
+           + cover + front + "".join(body) + "</body></html>")
+    return doc, toc
+
+
+def print_pdf(html_path, pdf_path):
+    url = "file:///" + html_path.replace("\\", "/")
+    subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf_path}", url],
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def page_map(pdf_path, toc):
+    import pypdfium2 as pdfium
+    doc = pdfium.PdfDocument(pdf_path)
+    texts = [re.sub(r"\s+", "", doc[i].get_textpage().get_text_range()) for i in range(len(doc))]
+    doc.close()
+    found = {}
+    for _, text in toc:
+        key = re.sub(r"\s+", "", text)
+        for i in range(2, len(texts)):
+            if key in texts[i]:
+                found[text] = i + 1
+                break
+    return found, len(texts)
 
 
 def main():
-    parts = [f"<!doctype html><html lang='ja'><head><meta charset='utf-8'><title>木材建材・住宅 AI 構築シミュレーター 機能説明書</title><style>{CSS}</style></head><body>"]
-    parts.append("<div class='cover'><h1>木材建材・住宅<br>AI 構築シミュレーター<br>機能説明書</h1>"
-                 "<div class='sub'>画面ごとにできること</div><img src='img/tab06.png'>"
-                 "<div class='sub'>定義 v1 (出典確認 2026-10-24)<br>2026-10-25 版</div></div>")
-    parts.append("<div class='toc'><h2>目次</h2><ol>" + "".join(f"<li>{E(s[0])}</li>" for s in SECTIONS) + "</ol>"
-                 "<div class='lead'>このアプリは、木材・建材の販売と住宅販売を手がける企業が AI システムを検討するための情報 (事例・技術と価格・IoT 機器・規制・統計) を手動で集めて SQL Server とファイルに記録し、現実的な構築例 (構成図・部品表・費用・工程・効果) を試算する。</div></div>")
-    for n, (title, lead, images, items) in enumerate(SECTIONS, start=1):
-        parts.append(f"<section><div class='kicker'>CH{n:02d} 画面 {n} / {TOTAL}</div><h2>{E(title)}</h2><div class='lead'>{E(lead)}</div>")
-        for img, cap in images[:1]:
-            parts.append(f"<figure><img src='img/{img}'><figcaption>{E(cap)}</figcaption></figure>")
-        parts.append("<div class='items'>" + "".join(f"<div class='item'><b>{E(k)}</b>{E(v)}</div>" for k, v in items) + "</div>")
-        rest = images[1:]
-        for j in range(0, len(rest), 2):
-            parts.append("<div class='pair'>" + "".join(f"<figure><img src='img/{img}'><figcaption>{E(cap)}</figcaption></figure>" for img, cap in rest[j:j + 2]) + "</div>")
-        parts.append("</section>")
-    parts.append("</body></html>")
-    open(os.path.join(HERE, "manual.html"), "w", encoding="utf-8").write("".join(parts))
-    titles = {"total": TOTAL, "doc_title": "木材建材・住宅 AI 構築シミュレーター 機能説明書", "toc_marker": "目次",
-              "titles": {str(i + 1): s[0] for i, s in enumerate(SECTIONS)}}
-    json.dump(titles, open(os.path.join(HERE, "titles.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("ok", TOTAL)
+    html_path = os.path.join(HERE, "manual.html")
+    raw = os.path.join(HERE, "raw.pdf")
+    out = os.path.join(os.path.dirname(HERE), "機能説明書.pdf")
+    pages = {}
+    for _ in range(2):
+        doc, toc = build_html(pages)
+        open(html_path, "w", encoding="utf-8").write(doc)
+        print_pdf(html_path, raw)
+        pages, n = page_map(raw, toc)
+    from pypdf import PdfReader, PdfWriter
+    w = PdfWriter(clone_from=PdfReader(raw))
+    w.add_outline_item("表紙", 0)
+    w.add_outline_item("改訂履歴・目次", 1)
+    parent = None
+    for lv, text in toc:
+        if text not in pages:
+            continue
+        if lv == 1:
+            parent = w.add_outline_item(text, pages[text] - 1)
+        else:
+            w.add_outline_item(text, pages[text] - 1, parent=parent)
+    w.add_metadata({"/Title": f"{SYSTEM} 機能説明書"})
+    w.write(out)
+    os.remove(raw)
+    print("pages", n, "toc", len(toc), "missing", [t for _, t in toc if t not in pages], "->", out)
 
 
 if __name__ == "__main__":
