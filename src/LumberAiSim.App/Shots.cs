@@ -61,6 +61,10 @@ public static partial class Shots
                 {
                     inner[t].SelectedIndex = k;
                     Pump();
+                    // 読み取り専用の文字欄はタブ切り替えで全文選択になるので、選択を外してから撮る
+                    foreach (var tb in Descendants(inner[t].SelectedTab!).OfType<TextBox>()) tb.Select(0, 0);
+                    form.Tabs.Focus();
+                    Pump();
                     Capture(form, Path.Combine(dir, $"tab{i + 1:00}_{t + 1}_{k + 1:00}.png"));
                     n++;
                 }

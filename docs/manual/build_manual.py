@@ -1,4 +1,4 @@
-"""機能説明書 (iPhone 縦向き 1 ファイル PDF) の HTML を作る。
+"""機能説明書 (A4 の PDF) の HTML を作る。
     python docs/manual/build_manual.py   → docs/manual/manual.html と titles.json
 """
 import html
@@ -123,26 +123,27 @@ SECTIONS = [
 TOTAL = len(SECTIONS)
 
 CSS = """
-@page { size: 420pt 910pt; margin: 22pt 16pt 26pt 16pt;
+@page { size: A4; margin: 16mm 15mm 16mm 15mm;
   @bottom-center { content: counter(page) " / " counter(pages); font-size: 8pt; color: #7b8794; } }
 * { box-sizing: border-box; }
-body { font-family: 'Yu Gothic UI','Meiryo',sans-serif; color: #1f2933; font-size: 10.5pt; line-height: 1.6; margin: 0; }
-.cover { height: 860pt; display: flex; flex-direction: column; justify-content: center; text-align: center; }
-.cover h1 { font-size: 21pt; color: #1e5aa8; margin: 0 0 10pt; line-height: 1.35; }
+body { font-family: 'Yu Gothic UI','Meiryo',sans-serif; color: #1f2933; font-size: 10pt; line-height: 1.6; margin: 0; }
+.cover { height: 255mm; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.cover h1 { font-size: 26pt; color: #1e5aa8; margin: 0 0 8pt; line-height: 1.35; }
 .cover .sub { font-size: 12pt; color: #52606d; }
-.cover img { width: 100%; border: 1px solid #d9dee5; margin: 22pt 0 14pt; }
+.cover img { width: 100%; border: 1px solid #d9dee5; margin: 20pt 0 14pt; }
 .toc { page-break-before: always; }
-.toc h2, section h2 { font-size: 14.5pt; color: #fff; background: #1e5aa8; padding: 6pt 10pt; border-radius: 4pt; margin: 0 0 8pt; }
-.toc ol { padding-left: 18pt; } .toc li { margin: 5pt 0; font-size: 11pt; }
+.toc h2, section h2 { font-size: 15pt; color: #fff; background: #1e5aa8; padding: 5pt 10pt; border-radius: 4pt; margin: 0 0 8pt; }
+.toc ol { padding-left: 20pt; columns: 2; } .toc li { margin: 4pt 0; font-size: 11pt; }
 section { page-break-before: always; }
 .kicker { font-size: 8.5pt; color: #7b8794; margin-bottom: 2pt; }
-.lead { background: #eef2f7; border-left: 4pt solid #1e5aa8; padding: 6pt 9pt; margin: 0 0 10pt; }
+.lead { background: #eef2f7; border-left: 4pt solid #1e5aa8; padding: 6pt 10pt; margin: 0 0 10pt; }
 figure { margin: 0 0 10pt; break-inside: avoid; }
 figure img { width: 100%; border: 1px solid #c9d1db; border-radius: 3pt; }
 figcaption { font-size: 9pt; color: #52606d; text-align: center; margin-top: 2pt; }
-.items { margin-top: 6pt; }
-.item { border: 1px solid #d9dee5; border-radius: 4pt; padding: 6pt 9pt; margin: 0 0 6pt; break-inside: avoid; }
-.item b { color: #1e5aa8; display: block; font-size: 10.5pt; }
+.items { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt; margin: 4pt 0 10pt; }
+.item { border: 1px solid #d9dee5; border-radius: 4pt; padding: 5pt 8pt; break-inside: avoid; font-size: 9.5pt; }
+.item b { color: #1e5aa8; display: block; font-size: 10pt; }
+.pair { display: grid; grid-template-columns: 1fr; gap: 0; }
 """
 
 
@@ -158,8 +159,9 @@ def main():
         for img, cap in images[:1]:
             parts.append(f"<figure><img src='img/{img}'><figcaption>{E(cap)}</figcaption></figure>")
         parts.append("<div class='items'>" + "".join(f"<div class='item'><b>{E(k)}</b>{E(v)}</div>" for k, v in items) + "</div>")
-        for img, cap in images[1:]:
-            parts.append(f"<figure><img src='img/{img}'><figcaption>{E(cap)}</figcaption></figure>")
+        rest = images[1:]
+        for j in range(0, len(rest), 2):
+            parts.append("<div class='pair'>" + "".join(f"<figure><img src='img/{img}'><figcaption>{E(cap)}</figcaption></figure>" for img, cap in rest[j:j + 2]) + "</div>")
         parts.append("</section>")
     parts.append("</body></html>")
     open(os.path.join(HERE, "manual.html"), "w", encoding="utf-8").write("".join(parts))
