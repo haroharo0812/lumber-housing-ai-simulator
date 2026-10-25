@@ -53,6 +53,19 @@ public static partial class Shots
             }
             Capture(form, Path.Combine(dir, $"tab{i + 1:00}.png"));
             n++;
+            // タブの中の小タブ (サブ画面) も 1 枚ずつ保存する
+            var inner = Descendants(form.Tabs.SelectedTab!).OfType<TabControl>().ToList();
+            for (var t = 0; t < inner.Count; t++)
+            {
+                for (var k = 1; k < inner[t].TabPages.Count; k++)
+                {
+                    inner[t].SelectedIndex = k;
+                    Pump();
+                    Capture(form, Path.Combine(dir, $"tab{i + 1:00}_{t + 1}_{k + 1:00}.png"));
+                    n++;
+                }
+                inner[t].SelectedIndex = 0;
+            }
         }
         form.Close();
 
@@ -65,6 +78,15 @@ public static partial class Shots
         File.WriteAllText(Path.Combine(sample, "scenario.json"), state.Scenario.ToJson(), new UTF8Encoding(false));
         Console.WriteLine($"saved {n} screenshots + sample to {dir}");
         return 0;
+    }
+
+    private static IEnumerable<Control> Descendants(Control c)
+    {
+        foreach (Control x in c.Controls)
+        {
+            yield return x;
+            foreach (var y in Descendants(x)) yield return y;
+        }
     }
 
     private static void Pump()
